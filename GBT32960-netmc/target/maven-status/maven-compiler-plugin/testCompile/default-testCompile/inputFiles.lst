@@ -1,0 +1,12 @@
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\codec\MyMessageDecoder.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\codec\MyMessageEncoder.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\endpoint\MyEndpoint.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\endpoint\MyHandlerInterceptor.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\handler\HeaderDelimiterBasedFrameDecoderTest.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\handler\LengthFieldBasedHeaderDelimiterDecoderTest.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\model\MyHeader.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\model\MyMessage.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\MonoTest.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\QuickStart.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\StressTest.java
+D:\work\GBT32960-server\GBT32960-netmc\src\test\java\org\alwayssuper\netmc\Test.java

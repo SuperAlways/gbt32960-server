@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="GBT32960-netmc" />
+        <module name="GBT32960-protocol" />
+        <module name="commons" />
+        <module name="GBT32960-server" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="GBT32960-netmc" options="-parameters" />
+      <module name="GBT32960-protocol" options="-parameters" />
+      <module name="GBT32960-server" options="-parameters" />
+      <module name="commons" options="-parameters" />
+    </option>
+  </component>
+</project>
