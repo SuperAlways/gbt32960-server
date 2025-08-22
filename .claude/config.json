@@ -1,0 +1,113 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens": 8000,
+  "temperature": 0.3,
+  "auto_approve": false,
+  "git_integration": true,
+  "project": {
+    "name": "GBT32960重构项目",
+    "description": "基于JT808参考架构重构的GBT32960新能源汽车远程监测协议服务端",
+    "type": "protocol_server",
+    "framework": "netmc + protostar + Spring Boot"
+  },
+  "excluded_files": [
+    "node_modules/**",
+    ".git/**",
+    "*.log",
+    "dist/**",
+    "target/**",
+    "*.class",
+    "协议文档/**",
+    "发包工具.exe"
+  ],
+  "language_preferences": {
+    "documentation": "zh-CN",
+    "code_comments": "zh-CN"
+  },
+  "development_rules": [
+    "优先使用已有的netmc框架和protostar序列化库进行开发",
+    "保持与JT808参考项目的架构一致性",
+    "支持GBT32960-2016和GBT32960-2025双版本兼容",
+    "使用@Field注解定义协议字段序列化",
+    "使用@Endpoint和@Mapping注解实现消息路由",
+    "遵循模块化设计原则，保持各模块职责单一",
+    "优先考虑性能优化和内存管理",
+    "编写单元测试验证协议解析正确性",
+    "所有协议消息类继承GBTMessage基类",
+    "使用SchemaManager管理多版本协议Schema"
+  ],
+  "architecture": {
+    "base_framework": "netmc (基于Netty的MVC框架)",
+    "serialization": "protostar (注解驱动的字节流序列化)",
+    "protocol": "GBT32960 (中国新能源汽车远程监测协议)",
+    "versions": ["GBT32960-2016", "GBT32960-2025"],
+    "core_classes": ["GBTMessage", "Message", "Session", "RuntimeSchema"],
+    "key_annotations": ["@Field", "@Endpoint", "@Mapping", "@AsyncBatch", "@Message"]
+  },
+  "modules": {
+    "commons": {
+      "description": "公共工具和基础组件",
+      "package": "org.alwayssuper.commons",
+      "key_classes": ["APICode", "R", "DateUtils", "EncryptUtils", "JsonUtils", "CoordTransform"]
+    },
+    "GBT32960-netmc": {
+      "description": "netmc网络框架模块",
+      "package": "org.alwayssuper.netmc",
+      "key_classes": ["Server", "TCPServer", "MessageDecoder", "MessageEncoder", "SessionManager", "HandlerMapping"]
+    },
+    "GBT32960-protocol": {
+      "description": "GBT32960协议实现",
+      "package": "org.alwayssuper.protocol",
+      "key_classes": ["GBTMessage", "GBTMessageDecoder", "GBTMessageEncoder", "VersionType", "RealTimeConverter"]
+    },
+    "GBT32960-server": {
+      "description": "主应用服务模块",
+      "package": "org.alwayssuper",
+      "key_classes": ["GBT32960Application", "MessageManager"]
+    }
+  },
+  "build_system": {
+    "tool": "Maven",
+    "java_version": "17",
+    "spring_boot_version": "3.3.10",
+    "netty_version": "4.1.119.Final",
+    "commands": {
+      "compile": "mvn clean compile",
+      "package": "mvn clean package",
+      "test": "mvn test -DskipTests=false",
+      "run": "cd GBT32960-server && mvn spring-boot:run"
+    }
+  },
+  "protocol_support": {
+    "GBT32960": {
+      "standards": ["GBT32960-2016", "GBT32960-2025"],
+      "message_types": {
+        "0x01": "登入",
+        "0x02": "实时信息上报",
+        "0x03": "补发信息上报", 
+        "0x04": "登出",
+        "0x05": "平台登入",
+        "0x06": "平台登出"
+      },
+      "version_handling": "通过VersionType枚举和@Field注解的version参数实现多版本兼容"
+    }
+  },
+  "performance_optimization": {
+    "memory": "使用Netty PooledByteBufAllocator进行内存池管理",
+    "concurrency": "基于Reactor的异步处理 + @AsyncBatch批处理",
+    "networking": "TCP长连接管理 + 心跳保活机制",
+    "serialization": "protostar零拷贝字节流处理 + Schema缓存"
+  },
+  "testing_strategy": {
+    "unit_tests": "协议解析和序列化正确性测试",
+    "integration_tests": "使用发包工具.exe进行端到端测试",
+    "performance_tests": "StressTest压力测试验证并发性能",
+    "debug_tools": ["ByteBufUtil.hexDump", "protostar Explain", "详细日志输出"]
+  },
+  "code_quality": {
+    "naming_convention": "驼峰命名法，类名首字母大写，方法和变量首字母小写",
+    "documentation": "使用中文注释说明协议字段含义和业务逻辑",
+    "error_handling": "统一异常处理和API响应格式",
+    "logging": "使用SLF4J + Log4j2进行分级日志记录"
+  }
+}

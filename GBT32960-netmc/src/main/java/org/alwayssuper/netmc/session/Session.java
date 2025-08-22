@@ -17,6 +17,8 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.BiConsumer;
 import java.util.function.Function;
 import java.util.function.IntUnaryOperator;
+import java.time.LocalDate;
+import java.time.ZoneId;
 
 /**
  * @author yezhihao
@@ -154,9 +156,25 @@ public class Session {
 
     private static final IntUnaryOperator UNARY_OPERATOR = prev -> prev >= 0xFFFF ? 0 : prev + 1;
 
+    private volatile long lastResetTime = System.currentTimeMillis();
+    private volatile int lastResetDay = LocalDate.now().getDayOfYear();
+
     public int nextSerialNo() {
+        // 检查是否需要重置序列号（每天重置）
+        int currentDay = LocalDate.now().getDayOfYear();
+        if (currentDay != lastResetDay) {
+            synchronized (this) {
+                // 双重检查，避免重复重置
+                if (currentDay != lastResetDay) {
+                    serialNo.set(0);
+                    lastResetTime = System.currentTimeMillis();
+                    lastResetDay = currentDay;
+                }
+            }
+        }
         return serialNo.getAndUpdate(UNARY_OPERATOR);
     }
+
 
     public void invalidate() {
         if (isRegistered() && sessionManager != null)

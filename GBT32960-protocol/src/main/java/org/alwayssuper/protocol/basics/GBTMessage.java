@@ -21,7 +21,7 @@ public class GBTMessage implements Message {
     protected int messageId;
 
     @Field(length = 1, desc = "应答标识")
-    protected int responseTag;
+    protected int responseType;
 
     @Field(length = 17, charset = "ASCII", desc = "唯一识别码")
     protected String clientId;
@@ -42,8 +42,18 @@ public class GBTMessage implements Message {
     @JsonIgnore
     protected transient ByteBuf payload;
 
+    public GBTMessage copyBy(GBTMessage that){
+        this.setMessageId(that.getMessageId());
+        this.setClientId(that.getClientId());
+        this.setEncryptionType(that.getEncryptionType());
+        this.setProtocolVersion(that.getProtocolVersion());
+        return this;
+    }
+
     @Override
     public int getSerialNo() {
         return 0;
     }
+    /** 下行消息的流水号设置 */
+    public void setSerialNo(Integer serialNo) {}
 }

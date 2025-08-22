@@ -1,0 +1,40 @@
+{
+  "build_commands": {
+    "compile_all": "mvn clean compile",
+    "package_all": "mvn clean package",
+    "test_all": "mvn test -DskipTests=false",
+    "install_all": "mvn clean install",
+    "run_server": "cd GBT32960-server && mvn spring-boot:run"
+  },
+  "module_commands": {
+    "compile_protocol": "mvn clean compile -pl GBT32960-protocol",
+    "compile_netmc": "mvn clean compile -pl GBT32960-netmc", 
+    "compile_server": "mvn clean compile -pl GBT32960-server",
+    "compile_commons": "mvn clean compile -pl commons"
+  },
+  "test_commands": {
+    "test_decoder": "cd GBT32960-protocol && mvn test -Dtest=GBTMessageDecoderTest -DskipTests=false",
+    "test_encoder": "cd GBT32960-protocol && mvn test -Dtest=GBTMessageEncoderTest -DskipTests=false",
+    "test_netmc": "cd GBT32960-netmc && mvn test -Dtest=QuickStart -DskipTests=false",
+    "stress_test": "cd GBT32960-netmc && mvn test -Dtest=StressTest -DskipTests=false"
+  },
+  "debug_commands": {
+    "hex_dump": "使用ByteBufUtil.hexDump(buffer)查看字节流",
+    "explain_serialization": "设置protostar的Explain.ENABLE=true开启序列化详情",
+    "protocol_analysis": "使用发包工具.exe进行协议分析和测试"
+  },
+  "common_patterns": {
+    "create_message_class": {
+      "description": "创建新的协议消息类",
+      "template": "@Message(0x##)\npublic class G## extends GBTMessage {\n    @Field(length = ?, desc = \"字段描述\")\n    private Type field;\n}"
+    },
+    "create_endpoint_method": {
+      "description": "创建新的消息处理方法",
+      "template": "@Mapping(types = 0x##, desc = \"消息描述\")\npublic void handleMessage(GBTMessage message, Session session) {\n    // 处理逻辑\n}"
+    },
+    "version_compatible_field": {
+      "description": "创建版本兼容字段",
+      "template": "@Field(length = 2, desc = \"字段\", version = 0)\n@Field(length = 4, desc = \"字段\", version = 1)\nprivate int field;"
+    }
+  }
+}
