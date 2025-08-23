@@ -60,10 +60,7 @@ public class TCPServer extends Server {
 
     private ByteToMessageDecoder frameDecoder() {
         if (config.lengthField != null) {
-            //处理基于头部分隔符和长度字段的帧解码器  处理GBT32960协议
-            if(config.headerLength != null){
-                return new LengthFieldBasedHeaderDelimiterDecoder(config.maxFrameLength, config.headerLength, config.bodyLengthFieldStartPos, config.bodyLengthFieldEndPos, config.delimiters);
-            }
+
             if (config.delimiters != null) {
                 return new LengthFieldAndDelimiterFrameDecoder(config.maxFrameLength, config.lengthField, config.delimiters);
             } else {
@@ -71,6 +68,10 @@ public class TCPServer extends Server {
                         config.lengthField.lengthFieldOffset, config.lengthField.lengthFieldLength,
                         config.lengthField.lengthAdjustment, config.lengthField.initialBytesToStrip);
             }
+        }
+        //处理基于头部分隔符和长度字段的帧解码器  处理GBT32960协议
+        if(config.headerLength != null){
+            return new LengthFieldBasedHeaderDelimiterDecoder(config.maxFrameLength, config.headerLength, config.bodyLengthFieldStartPos, config.bodyLengthFieldEndPos, config.delimiters);
         }
         return new DelimiterBasedFrameDecoder(config.maxFrameLength, config.delimiters);
     }

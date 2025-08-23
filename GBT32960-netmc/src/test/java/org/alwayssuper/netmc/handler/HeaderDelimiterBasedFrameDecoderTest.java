@@ -6,8 +6,6 @@ import io.netty.channel.embedded.EmbeddedChannel;
 import org.alwayssuper.netmc.codec.Delimiter;
 import org.junit.Test;
 
-import java.util.List;
-
 import static org.junit.Assert.assertEquals;
 
 public class HeaderDelimiterBasedFrameDecoderTest {

@@ -1,7 +1,7 @@
 package org.alwayssuper.netmc.core.handler;
 
-import org.alwayssuper.netmc.core.model.Message;
 import org.alwayssuper.netmc.session.Session;
+import org.alwayssuper.netmc.core.model.Message;
 
 import java.lang.reflect.Method;
 

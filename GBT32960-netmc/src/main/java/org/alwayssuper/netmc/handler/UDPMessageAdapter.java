@@ -1,9 +1,9 @@
 package org.alwayssuper.netmc.handler;
 
-import org.alwayssuper.netmc.codec.Delimiter;
 import org.alwayssuper.netmc.session.Packet;
 import org.alwayssuper.netmc.session.Session;
 import org.alwayssuper.netmc.session.SessionManager;
+import org.alwayssuper.netmc.codec.Delimiter;
 import org.alwayssuper.netmc.util.ByteBufUtils;
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.ChannelHandler;

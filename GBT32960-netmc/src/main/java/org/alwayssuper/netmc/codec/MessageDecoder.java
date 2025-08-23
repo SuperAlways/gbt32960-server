@@ -1,7 +1,7 @@
 package org.alwayssuper.netmc.codec;
 
-import org.alwayssuper.netmc.core.model.Message;
 import org.alwayssuper.netmc.session.Session;
+import org.alwayssuper.netmc.core.model.Message;
 import io.netty.buffer.ByteBuf;
 
 /**

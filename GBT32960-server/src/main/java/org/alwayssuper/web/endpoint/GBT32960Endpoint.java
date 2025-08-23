@@ -1,0 +1,52 @@
+package org.alwayssuper.web.endpoint;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.alwayssuper.netmc.core.annotation.Endpoint;
+import org.alwayssuper.netmc.core.annotation.Mapping;
+import org.alwayssuper.netmc.session.Session;
+import org.alwayssuper.protocol.commons.GBTRequestType;
+import org.alwayssuper.protocol.gbt32960.G01;
+import org.alwayssuper.protocol.gbt32960.G02;
+import org.alwayssuper.protocol.gbt32960.G04;
+import org.alwayssuper.web.model.entity.DeviceDO;
+import org.alwayssuper.web.model.enums.SessionKey;
+import org.springframework.stereotype.Component;
+
+/**
+ * GBT32960协议端点处理器
+ * 优化版本：消除冗余代码，利用拦截器机制
+ * @author alwaysSuper
+ */
+@Slf4j
+@Endpoint
+@Component
+@RequiredArgsConstructor
+public class GBT32960Endpoint {
+
+
+    @Mapping(types = GBTRequestType.车辆登入, desc = "车辆登入")
+    public void G01(G01 message, Session session) {
+        session.register(message);
+        
+        // 创建设备信息
+        DeviceDO device = new DeviceDO();
+        device.setDeviceId(message.getClientId());
+        device.setProtocolVersion(message.getProtocolVersion());
+        session.setAttribute(SessionKey.Device, device);
+        // 返回void，让拦截器的successful方法处理响应
+    }
+
+    @Mapping(types = GBTRequestType.实时信息上报, desc = "实时信息上报")
+    public void G02(G02 message, Session session) {
+        
+        // TODO: 保存实时数据到数据库或推送到消息队列
+
+    }
+
+    @Mapping(types = GBTRequestType.车辆登出, desc = "车辆登出")
+    public void G04(G04 message, Session session) {
+        // 使会话失效
+        session.invalidate();
+    }
+}

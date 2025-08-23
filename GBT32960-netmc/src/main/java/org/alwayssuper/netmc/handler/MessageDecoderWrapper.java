@@ -1,8 +1,8 @@
 package org.alwayssuper.netmc.handler;
 
+import org.alwayssuper.netmc.session.Packet;
 import org.alwayssuper.netmc.codec.MessageDecoder;
 import org.alwayssuper.netmc.core.model.Message;
-import org.alwayssuper.netmc.session.Packet;
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufUtil;
 import io.netty.channel.ChannelHandler;

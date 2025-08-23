@@ -104,7 +104,8 @@ public class LengthFieldBasedHeaderDelimiterDecoder extends ByteToMessageDecoder
             if (actualFrameLength > 0) {
                 buffer.skipBytes(actualFrameLength);
             }
-            return decodeWithDelimiter(buffer, minDelim, 0);
+            // GBT32960协议只有头部分隔符，后续长度判断由剩余报文头动态决定
+            return decodeWithDelimiter(buffer, minDelim);
         } else {
             // 未找到分隔符
             handleNoDelimiterFound(buffer);
@@ -112,14 +113,14 @@ public class LengthFieldBasedHeaderDelimiterDecoder extends ByteToMessageDecoder
         }
     }
 
-    private Object decodeWithDelimiter(ByteBuf buffer, Delimiter minDelim, int minFrameLength) {
+    private Object decodeWithDelimiter(ByteBuf buffer, Delimiter minDelim) {
         int minDelimLength = minDelim.value.length;
 
         if (discardingTooLongFrame) {
             // 刚刚完成丢弃一个非常大的帧
             // 回到初始状态
             discardingTooLongFrame = false;
-            buffer.skipBytes(minFrameLength + minDelimLength);
+            buffer.skipBytes( minDelimLength);
 
             int tooLongFrameLength = this.tooLongFrameLength;
             this.tooLongFrameLength = 0;
@@ -130,19 +131,19 @@ public class LengthFieldBasedHeaderDelimiterDecoder extends ByteToMessageDecoder
         }
 
         // 计算报文总长度
-        int totalFrameLength = calculateFrameLength(buffer, minDelim, minFrameLength);
+        int totalFrameLength = calculateFrameLength(buffer, minDelim);
         
         // 如果无法计算长度，返回null
         if (totalFrameLength == -1) {
             return null;
         }
-        
+
         // 检查是否需要包含分隔符长度
         int frameLengthWithDelimiter = minDelim.strip ? totalFrameLength : totalFrameLength + minDelimLength;
         
         if (frameLengthWithDelimiter > maxFrameLength) {
-            // 丢弃读取的帧
-            buffer.skipBytes(minFrameLength + minDelimLength);
+            // 丢弃读取的分隔符帧，后续的无效字节由decode方法中的 buffer.skipBytes(actualFrameLength)丢弃
+            buffer.skipBytes(minDelimLength);
             fail(frameLengthWithDelimiter);
             return null;
         }
@@ -160,12 +161,11 @@ public class LengthFieldBasedHeaderDelimiterDecoder extends ByteToMessageDecoder
      * 
      * @param buffer 缓冲区
      * @param minDelim 最短分隔符
-     * @param minFrameLength 到分隔符的最小长度
      * @return 帧总长度
      */
-    private int calculateFrameLength(ByteBuf buffer, Delimiter minDelim, int minFrameLength) {
+    private int calculateFrameLength(ByteBuf buffer, Delimiter minDelim) {
         // 分隔符后的位置
-        int startPos = minFrameLength + minDelim.value.length;
+        int startPos = minDelim.value.length;
         
         // 检查是否有足够的数据读取长度字段
         if (buffer.readableBytes() < startPos + bodyLengthFieldEndPos) {
@@ -180,8 +180,8 @@ public class LengthFieldBasedHeaderDelimiterDecoder extends ByteToMessageDecoder
             bodyLength = (bodyLength << 8) | (buffer.getUnsignedByte(buffer.readerIndex() + startPos + bodyLengthFieldStartPos + i) & 0xFF);
         }
         
-        // 返回总长度：报文头长度 + 报文体长度
-        return headerLength + bodyLength;
+        // 返回总长度：报文头长度 + 报文体长度 + 效验字段长度
+        return headerLength + bodyLength + 1;
     }
 
     private ByteBuf decodeWithStrip(ByteBuf buffer, int minDelimLength, int totalFrameLength) {

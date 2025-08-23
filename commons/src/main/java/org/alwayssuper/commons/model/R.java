@@ -18,8 +18,8 @@ import org.alwayssuper.commons.util.JsonUtils;
 public class R<T> {
 
     public static final R SUCCESS = new ImmutableR<>(R.success());
-    public static final R Unauthorized = new ImmutableR<>(R.error(APICodes.Unauthorized));
-    public static final R NonPermission = new ImmutableR<>(R.error(APICodes.NonPermission));
+    public static final R Unauthorized = new ImmutableR<>(error(APICodes.Unauthorized));
+    public static final R NonPermission = new ImmutableR<>(error(APICodes.NonPermission));
 
     public interface View {
     }

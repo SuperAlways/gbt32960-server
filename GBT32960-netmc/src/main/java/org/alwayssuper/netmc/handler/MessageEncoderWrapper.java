@@ -1,7 +1,7 @@
 package org.alwayssuper.netmc.handler;
 
-import org.alwayssuper.netmc.codec.MessageEncoder;
 import org.alwayssuper.netmc.session.Packet;
+import org.alwayssuper.netmc.codec.MessageEncoder;
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.ChannelHandler;

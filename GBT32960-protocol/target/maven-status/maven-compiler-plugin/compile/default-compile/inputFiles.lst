@@ -3,5 +3,16 @@ D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\codec\GBTMessageDecoder.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\codec\GBTMessageEncoder.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\EncryptionType.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\GBTRequestType.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\GBTResponseType.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\JTUtils.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2016.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2025.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2016.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2025.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\BatteryPackVoltageData.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\Vehicle.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\VersionType.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\gbt32960\G01.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\gbt32960\G02.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\gbt32960\G04.java

@@ -1,8 +1,8 @@
 package org.alwayssuper.netmc.core.handler;
 
-import org.alwayssuper.netmc.core.model.Message;
 import org.alwayssuper.netmc.session.Session;
 import org.alwayssuper.netmc.util.VirtualList;
+import org.alwayssuper.netmc.core.model.Message;
 import io.netty.util.concurrent.DefaultThreadFactory;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
