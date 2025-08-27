@@ -46,7 +46,7 @@ public class GBT32960Endpoint {
 
     @Mapping(types = GBTRequestType.车辆登出, desc = "车辆登出")
     public void G04(G04 message, Session session) {
-        // 使会话失效
-        session.invalidate();
+        // 不在这里立即断开连接，由拦截器在应答发送后延迟断开
+        log.info("{}车辆登出消息处理完成，等待应答发送后断开连接", session);
     }
 }

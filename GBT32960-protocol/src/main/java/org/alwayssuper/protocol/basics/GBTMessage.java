@@ -17,6 +17,7 @@ import lombok.experimental.Accessors;
 @Accessors(chain = true)
 public class GBTMessage implements Message {
 
+    //带人16 25 版本
     @Field(length = 1, desc = "命令标识",version = { 0, 1 })
     protected int messageId;
 
@@ -34,6 +35,9 @@ public class GBTMessage implements Message {
 
     /** bcc校验 */
     protected boolean verified = true;
+
+    /** 是否为应答报文 */
+    protected boolean isResponse = false;
 
     /** 协议版本 */
     protected int protocolVersion;
@@ -56,4 +60,24 @@ public class GBTMessage implements Message {
     }
     /** 下行消息的流水号设置 */
     public void setSerialNo(Integer serialNo) {}
+
+    public int reflectMessageId() {
+        if (messageId != 0)
+            return messageId;
+        return reflectMessageId(this.getClass());
+    }
+
+    public static int reflectMessageId(Class<?> clazz) {
+        io.github.yezhihao.protostar.annotation.Message messageType = clazz.getAnnotation(io.github.yezhihao.protostar.annotation.Message.class);
+        if (messageType != null && messageType.value().length > 0)
+            return messageType.value()[0];
+        return 0;
+    }
+
+    public void setIsResponse(boolean isResponse){
+        this.isResponse = isResponse;
+    }
+    public boolean getIsResponse(){
+        return this.isResponse;
+    }
 }

@@ -19,10 +19,10 @@ mybatis-plus:
     - classpath:/mapper/*.xml
 
 server:
-  port: 8100
+  port: 8112
 
 gbt-server:
   gbt32960:
-    tcp-port: 7100
+    tcp-port: 7111
     idle-timeout: 180
     message-package: org.alwayssuper.protocol

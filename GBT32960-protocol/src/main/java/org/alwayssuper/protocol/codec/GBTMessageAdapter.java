@@ -67,8 +67,13 @@ public class GBTMessageAdapter  implements MessageEncoder<GBTMessage>, MessageDe
     }
 
     public void encodeLog(Session session, GBTMessage message, ByteBuf output) {
-        if (log.isInfoEnabled())
-            log.info("{}\n>>>>>-{},hex[{}]", session, message, ByteBufUtil.hexDump(output));
+        if (log.isInfoEnabled()){
+            if(message.getIsResponse() == true){
+                log.info("{}\n>>>>>-消息应答：{},hex[{}]", session, message, ByteBufUtil.hexDump(output));
+            }else {
+                log.info("{}\n>>>>>-指令下行：{},hex[{}]", session, message, ByteBufUtil.hexDump(output));
+            }
+        }
     }
 
     public void decodeLog(Session session, GBTMessage message, ByteBuf input) {

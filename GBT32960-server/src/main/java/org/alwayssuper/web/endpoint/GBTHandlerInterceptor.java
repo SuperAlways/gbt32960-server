@@ -6,7 +6,12 @@ import org.alwayssuper.netmc.session.Session;
 import org.alwayssuper.protocol.basics.GBTMessage;
 import org.alwayssuper.protocol.commons.GBTRequestType;
 import org.alwayssuper.protocol.commons.GBTResponseType;
+import org.alwayssuper.protocol.gbt32960.CommonResponse;
 import org.springframework.stereotype.Component;
+import java.time.LocalDateTime;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 
 /**
  * @author alwaysSuper
@@ -14,6 +19,9 @@ import org.springframework.stereotype.Component;
 @Slf4j
 @Component
 public class GBTHandlerInterceptor implements HandlerInterceptor<GBTMessage> {
+
+    // 用于延迟断开连接的线程池
+    private final ScheduledExecutorService disconnectScheduler = Executors.newScheduledThreadPool(2);
 
     /** 未找到对应的Handle */
     @Override
@@ -46,7 +54,24 @@ public class GBTHandlerInterceptor implements HandlerInterceptor<GBTMessage> {
     /** 调用之后，返回值为void的 */
     @Override
     public GBTMessage successful(GBTMessage request, Session session) {
-        return request.getResponseType() == GBTResponseType.命令 ? responseMessage(request, GBTResponseType.成功) : null;
+        GBTMessage response = null;
+        if(request.getResponseType() == GBTResponseType.命令) {
+            response = responseMessage(request, GBTResponseType.成功);
+            
+            // 对于车辆登出消息，为保证下行消息发送，延迟断开连接
+            if (request.getMessageId() == GBTRequestType.车辆登出) {
+                log.info("{}车辆登出消息，将在100ms后断开连接", session);
+                disconnectScheduler.schedule(() -> {
+                    try {
+                        session.invalidate();
+                        log.info("{}车辆登出延迟断开连接成功", session);
+                    } catch (Exception e) {
+                        log.error("{}车辆登出断开连接异常", session, e);
+                    }
+                }, 100, TimeUnit.MILLISECONDS);
+            }
+        }
+        return response;
     }
 
     /** 调用之后 */
@@ -67,10 +92,13 @@ public class GBTHandlerInterceptor implements HandlerInterceptor<GBTMessage> {
     }
 
     private GBTMessage responseMessage(GBTMessage request, Integer responseType){
-        GBTMessage response = new GBTMessage();
+        // 使用专门的通用响应消息类，避免类型不匹配问题
+        CommonResponse response = new CommonResponse();
         response.copyBy(request);
         response.setResponseType(responseType);
-        response.setPayloadLength(0);
+        response.setSendTime(LocalDateTime.now());
+        response.setIsResponse(true);
+
         return response;
     }
 }

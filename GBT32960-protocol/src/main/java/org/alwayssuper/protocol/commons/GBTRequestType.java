@@ -18,4 +18,7 @@ public interface GBTRequestType {
     int 下行数据系统预留 = 0x83 - 0xBF;
     int 平台交换自定义数据 = 0xC0 - 0xFE;
 
+    //为实现该架构的应答下发，不在32960协议中存在
+    int 应答标识 = 0xFF;
+
 }

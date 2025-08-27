@@ -8,7 +8,6 @@ import io.netty.buffer.PooledByteBufAllocator;
 
 import io.github.yezhihao.protostar.util.Explain;
 import io.netty.buffer.*;
-import lombok.extern.slf4j.Slf4j;
 import org.alwayssuper.protocol.basics.GBTMessage;
 import org.alwayssuper.protocol.commons.JTUtils;
 import org.alwayssuper.protocol.commons.VersionType;
@@ -18,7 +17,6 @@ import org.alwayssuper.protocol.commons.VersionType;
  * GBT协议解码器
  * @author alwaysSuper
  */
-@Slf4j
 public class GBTMessageDecoder {
     private static final ByteBufAllocator ALLOC = PooledByteBufAllocator.DEFAULT;
 
@@ -46,6 +44,8 @@ public class GBTMessageDecoder {
         boolean verified = verify(input);
         int messageId =  input.getUnsignedByte(2);
         int headLen = JTUtils.headerLength(version);
+        //算上两个字节的分隔符
+        headLen += 2;
 
         RuntimeSchema<GBTMessage> headSchema = headerSchemaMap.get(version);
         RuntimeSchema<GBTMessage> bodySchema = schemaManager.getRuntimeSchema(messageId, version);
@@ -59,7 +59,7 @@ public class GBTMessageDecoder {
         message.setProtocolVersion(version);
 
         int writerIndex = input.writerIndex();
-        input.writerIndex(headLen + 2 );
+        input.writerIndex(headLen);
         headSchema.mergeFrom(input, message, explain);
         //跳过最后一位的效验
         input.writerIndex(writerIndex - 1);

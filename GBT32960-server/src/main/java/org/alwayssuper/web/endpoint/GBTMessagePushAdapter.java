@@ -29,7 +29,11 @@ public class GBTMessagePushAdapter extends GBTMessageAdapter {
         int messageId = message.getMessageId();
         String data = MessageId.getName(messageId) + JsonUtils.toJson(message) + ",hex:" + ByteBufUtil.hexDump(output, 0, output.writerIndex());
         sseService.send(message.getClientId(), data);
-        log.info("{}\n>>>>>-{}", session, data);
+        if(message.getIsResponse() == true){
+            log.info("{}\n>>>>>-消息应答：{}", session, data);
+        }else {
+            log.info("{}\n>>>>>-指令下行：{}", session, data);
+        }
     }
 
     @Override

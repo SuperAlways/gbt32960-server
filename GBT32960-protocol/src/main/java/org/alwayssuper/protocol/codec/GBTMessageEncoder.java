@@ -9,6 +9,8 @@ import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufAllocator;
 import io.netty.buffer.PooledByteBufAllocator;
 import org.alwayssuper.protocol.basics.GBTMessage;
+import org.alwayssuper.protocol.commons.GBTRequestType;
+import org.alwayssuper.protocol.commons.GBTResponseType;
 import org.alwayssuper.protocol.commons.JTUtils;
 import org.alwayssuper.protocol.commons.VersionType;
 
@@ -44,7 +46,14 @@ public class GBTMessageEncoder {
         int bodyLength = 0;
 
         Schema headSchema = headerSchemaMap.get(version);
-        Schema bodySchema = schemaManager.getRuntimeSchema(message.getMessageId(), version);
+        Schema bodySchema;
+
+        //处理32960协议消息应答时，下发应答的消息类型和服务器收到的需被应答的消息的消息类型相同的问题
+        if(message.getIsResponse() == true ){
+            bodySchema = schemaManager.getRuntimeSchema(GBTRequestType.应答标识, version);
+        }else {
+            bodySchema = schemaManager.getRuntimeSchema(message.getMessageId(), version);
+        }
 
         // 在初始化时就预留空间用于头部标识符  先写报文体
         ByteBuf output;
@@ -53,6 +62,7 @@ public class GBTMessageEncoder {
             output.writerIndex(headLength + 2); // 跳过头部标识符空间
             bodySchema.writeTo(output, message, explain);
             bodyLength = output.writerIndex() - headLength - 2;
+            message.setPayloadLength(bodyLength);
         } else {
             //TODO:后续推敲一下这段的逻辑
             output = ALLOC.buffer(headLength + 2, 50 + 2); // +2 用于头部标识符
