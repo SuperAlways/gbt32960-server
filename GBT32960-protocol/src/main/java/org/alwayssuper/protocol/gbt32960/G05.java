@@ -23,7 +23,7 @@ import java.time.LocalDateTime;
 @Accessors(chain = true)
 @Message(GBTRequestType.平台登入)
 public class G05 extends GBTMessage {
-    @Field(length = 6, charset = "BCD", desc = "平台登入时间(YYMMDDHHMMSS)")
+    @Field(length = 6, desc = "平台登入时间(YYMMDDHHMMSS)")
     private LocalDateTime loginTime;
     
     @Field(length = 2, desc = "登入流水号:平台每登入一次,登入流水号自动加1,从1开始循环累加,最大值为65531")

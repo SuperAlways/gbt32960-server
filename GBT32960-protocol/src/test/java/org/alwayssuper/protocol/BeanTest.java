@@ -60,14 +60,14 @@ public class BeanTest {
 
     public static void selfCheck(GBTMessage bean) {
         String hex1 = transform(bean);
-        println("hex1 " + hex1);
+        println("hex1 " + hex1.toUpperCase());
 
         GBTMessage bean1 = transform(hex1);
         String json1 = gson.toJson(bean1);
         println("json1 " + json1);
 
         String hex2 = transform(bean1);
-        println("hex2 " + hex2);
+        println("hex2 " + hex2.toUpperCase());
 
         GBTMessage bean2 = transform(hex2);
         String json2 = gson.toJson(bean2);

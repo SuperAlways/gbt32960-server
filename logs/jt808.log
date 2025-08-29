@@ -1,654 +1,614 @@
-[WARN] 07:47:07.570 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59895/LFPH2A1B0K1A12345
-[INFO] 07:47:07.721 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59895/LFPH2A1B0K1A12345
-[INFO] 07:47:14.065 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53083
-[WARN] 07:50:14.077 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53083
-[INFO] 07:50:14.078 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53083
-[INFO] 07:50:19.071 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52704
-[WARN] 07:53:19.084 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52704
-[INFO] 07:53:19.085 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52704
-[INFO] 07:53:24.098 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52792
-[WARN] 07:55:51.799 [32960-TCP-3-4] handler.TCPMessageAdapter[72]>>>>>消息处理异常/127.0.0.1:52792
-io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(135): PooledUnsafeDirectByteBuf(ridx: 0, widx: 135, cap: 2048)
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(135): PooledUnsafeDirectByteBuf(ridx: 0, widx: 135, cap: 2048)
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes(AbstractByteBuf.java:1428) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readRetainedSlice(AbstractByteBuf.java:887) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithoutStrip(LengthFieldBasedHeaderDelimiterDecoder.java:203) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithDelimiter(LengthFieldBasedHeaderDelimiterDecoder.java:155) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:108) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:81) ~[classes/:?]
-	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	... 21 more
-[WARN] 07:55:57.272 [32960-TCP-3-4] handler.TCPMessageAdapter[72]>>>>>消息处理异常/127.0.0.1:52792
-io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(168): PooledUnsafeDirectByteBuf(ridx: 0, widx: 168, cap: 2048)
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(168): PooledUnsafeDirectByteBuf(ridx: 0, widx: 168, cap: 2048)
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes(AbstractByteBuf.java:1428) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readRetainedSlice(AbstractByteBuf.java:887) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithoutStrip(LengthFieldBasedHeaderDelimiterDecoder.java:203) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithDelimiter(LengthFieldBasedHeaderDelimiterDecoder.java:155) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:108) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:81) ~[classes/:?]
-	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	... 21 more
-[INFO] 07:55:58.902 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52792
-[WARN] 07:55:58.903 [32960-TCP-3-4] handler.TCPMessageAdapter[72]>>>>>消息处理异常/127.0.0.1:52792
-io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(168): PooledUnsafeDirectByteBuf(ridx: 0, widx: 168, cap: 2048)
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelInputClosed(ByteToMessageDecoder.java:427) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelInputClosed(ByteToMessageDecoder.java:394) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelInactive(ByteToMessageDecoder.java:377) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelInactive(IdleStateHandler.java:280) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1352) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:850) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:811) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(176) exceeds writerIndex(168): PooledUnsafeDirectByteBuf(ridx: 0, widx: 168, cap: 2048)
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes(AbstractByteBuf.java:1428) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readRetainedSlice(AbstractByteBuf.java:887) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithoutStrip(LengthFieldBasedHeaderDelimiterDecoder.java:203) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithDelimiter(LengthFieldBasedHeaderDelimiterDecoder.java:155) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:108) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:81) ~[classes/:?]
-	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	... 24 more
-[INFO] 07:55:59.439 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50341
-[INFO] 07:56:00.313 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50341/null
-<<<<<-[0004]车辆登出{"messageId":4,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":8,"verified":true,"isResponse":false,"protocolVersion":0,"logoutTime":"2025-08-26 14:30:45","logoutSeqNo":100,"serialNo":100},hex:232304fe4c46504832413142304b314131323334350100082508261430450064
-[WARN] 07:56:00.315 [32960-TCP-3-5] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:50341/null未注册的设备<<<<-G04(logoutTime=2025-08-26T14:30:45, logoutSeqNo=100)
-[INFO] 07:57:20.184 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50341/null
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
-[INFO] 07:57:20.185 [32960-TCP-3-5] session.Session[83]<<<<< Registered/127.0.0.1:50341/LFPH2A1B0K1A12345
-[INFO] 07:57:20.186 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:50341/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 07:57:20","serialNo":0},hex:242401014c46504832413142304b3141313233343501000625082707572055
-[INFO] 07:57:52.263 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50341/LFPH2A1B0K1A12345
-<<<<<-[0004]车辆登出{"messageId":4,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":8,"verified":true,"isResponse":false,"protocolVersion":1,"logoutTime":"2025-08-26 14:30:45","logoutSeqNo":100,"serialNo":100},hex:242404fe4c46504832413142304b314131323334350100082508261430450064
-[INFO] 07:57:52.264 [32960-TCP-3-5] endpoint.GBT32960Endpoint[50]/127.0.0.1:50341/LFPH2A1B0K1A12345车辆登出消息处理完成，等待应答发送后断开连接
-[INFO] 07:57:52.264 [32960-TCP-3-5] endpoint.GBTHandlerInterceptor[63]/127.0.0.1:50341/LFPH2A1B0K1A12345车辆登出消息，将在100ms后断开连接
-[INFO] 07:57:52.266 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:50341/LFPH2A1B0K1A12345
->>>>>-消息应答：[0004]车辆登出{"messageId":4,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 07:57:52","serialNo":0},hex:242404014c46504832413142304b3141313233343501000625082707575222
-[INFO] 07:57:52.367 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50341/LFPH2A1B0K1A12345
-[INFO] 07:57:52.367 [pool-2-thread-1] endpoint.GBTHandlerInterceptor[67]/127.0.0.1:50341/LFPH2A1B0K1A12345车辆登出延迟断开连接成功
-[INFO] 07:57:57.372 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60685
-[INFO] 07:58:53.579 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:60685/null
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
-[INFO] 07:58:53.579 [32960-TCP-3-6] session.Session[83]<<<<< Registered/127.0.0.1:60685/LFPH2A1B0K1A12345
-[INFO] 07:58:53.579 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:60685/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 07:58:53","serialNo":0},hex:242401014c46504832413142304b3141313233343501000625082707585329
-[WARN] 08:01:53.581 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60685/LFPH2A1B0K1A12345
-[INFO] 08:01:53.582 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60685/LFPH2A1B0K1A12345
-[INFO] 08:01:58.596 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60996
-[ERROR] 08:03:25.271 [32960-TCP-3-7] handler.MessageDecoderWrapper[41]消息解码异常[24240bfe4c46504832413142304b3141313233343501010f02010001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000025082600000025082623]
-java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:75) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.TCPMessageAdapter.channelRead(TCPMessageAdapter.java:41) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(295) + length(1) exceeds writerIndex(295): PooledSlicedByteBuf(ridx: 295, widx: 295, cap: 296/296, unwrapped: PooledUnsafeDirectByteBuf(ridx: 296, widx: 298, cap: 2048))
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readByte(AbstractByteBuf.java:730) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.github.yezhihao.protostar.util.DateTool.readTime3(DateTool.java:119) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.util.DateTool.readDateTime6(DateTool.java:171) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:35) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:26) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.field.BasicField.readAndSet(BasicField.java:23) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:65) ~[protostar-4.0.3.jar:?]
-	... 36 more
-[WARN] 08:03:25.278 [32960-TCP-3-7] channel.DefaultChannelPipeline[1101]An exceptionCaught() event was fired, and it reached at the tail of the pipeline. It usually means the last handler in the pipeline did not handle the exception.
-io.netty.handler.codec.DecoderException: java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:42) ~[classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.TCPMessageAdapter.channelRead(TCPMessageAdapter.java:41) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:75) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) ~[classes/:?]
-	... 31 more
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(295) + length(1) exceeds writerIndex(295): PooledSlicedByteBuf(ridx: 295, widx: 295, cap: 296/296, unwrapped: PooledUnsafeDirectByteBuf(ridx: 296, widx: 298, cap: 2048))
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readByte(AbstractByteBuf.java:730) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.github.yezhihao.protostar.util.DateTool.readTime3(DateTool.java:119) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.util.DateTool.readDateTime6(DateTool.java:171) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:35) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:26) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.field.BasicField.readAndSet(BasicField.java:23) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:65) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) ~[classes/:?]
-	... 31 more
-[ERROR] 08:03:27.509 [32960-TCP-3-7] handler.MessageDecoderWrapper[41]消息解码异常[24240bfe4c46504832413142304b3141313233343501010f02010001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000025082600000025082623]
-java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:75) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.TCPMessageAdapter.channelRead(TCPMessageAdapter.java:41) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(295) + length(1) exceeds writerIndex(295): PooledSlicedByteBuf(ridx: 295, widx: 295, cap: 296/296, unwrapped: PooledUnsafeDirectByteBuf(ridx: 594, widx: 596, cap: 2048))
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readByte(AbstractByteBuf.java:730) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.github.yezhihao.protostar.util.DateTool.readTime3(DateTool.java:119) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.util.DateTool.readDateTime6(DateTool.java:171) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:35) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:26) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.field.BasicField.readAndSet(BasicField.java:23) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:65) ~[protostar-4.0.3.jar:?]
-	... 36 more
-[WARN] 08:03:27.511 [32960-TCP-3-7] channel.DefaultChannelPipeline[1101]An exceptionCaught() event was fired, and it reached at the tail of the pipeline. It usually means the last handler in the pipeline did not handle the exception.
-io.netty.handler.codec.DecoderException: java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:42) ~[classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.TCPMessageAdapter.channelRead(TCPMessageAdapter.java:41) [classes/:?]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) [netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.RuntimeException: Read failed 4 org.alwayssuper.protocol.gbt32960.G0B expireTime
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:75) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) ~[classes/:?]
-	... 31 more
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(295) + length(1) exceeds writerIndex(295): PooledSlicedByteBuf(ridx: 295, widx: 295, cap: 296/296, unwrapped: PooledUnsafeDirectByteBuf(ridx: 594, widx: 596, cap: 2048))
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readByte(AbstractByteBuf.java:730) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.github.yezhihao.protostar.util.DateTool.readTime3(DateTool.java:119) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.util.DateTool.readDateTime6(DateTool.java:171) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:35) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.DateTimeSchema$DateTime6.readFrom(DateTimeSchema.java:26) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.field.BasicField.readAndSet(BasicField.java:23) ~[protostar-4.0.3.jar:?]
-	at io.github.yezhihao.protostar.schema.RuntimeSchema.mergeFrom(RuntimeSchema.java:65) ~[protostar-4.0.3.jar:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:69) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageDecoder.decode(GBTMessageDecoder.java:36) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:62) ~[classes/:?]
-	at org.alwayssuper.protocol.codec.GBTMessageAdapter.decode(GBTMessageAdapter.java:1) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.MessageDecoderWrapper.channelRead(MessageDecoderWrapper.java:36) ~[classes/:?]
-	... 31 more
-[WARN] 08:06:27.518 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60996/null
-[INFO] 08:06:27.519 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60996/null
-[INFO] 08:06:32.546 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51828
-[INFO] 08:08:19.634 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51828
-[WARN] 08:08:19.635 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7111===
-[INFO] 08:08:27.028 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 24616 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
-[INFO] 08:08:27.034 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
-[WARN] 08:08:27.829 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
-[INFO] 08:08:28.368 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8112 (http)
-[INFO] 08:08:28.382 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8112"]
-[INFO] 08:08:28.383 [main] core.StandardService[173]Starting service [Tomcat]
-[INFO] 08:08:28.383 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
-[INFO] 08:08:28.454 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
-[INFO] 08:08:28.455 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1382 ms
-[WARN] 08:08:28.848 [main] netmc.Server[45]===32960-TCP启动成功,port:7111===
-[INFO] 08:08:29.018 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
-[INFO] 08:08:29.496 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8112"]
-[INFO] 08:08:29.507 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8112 (http) with context path '/'
-[INFO] 08:08:29.517 [main] web.GBT32960Application[56]Started GBT32960Application in 2.84 seconds (process running for 3.925)
-[INFO] 08:08:29.521 [main] web.GBT32960Application[21]***Spring 启动成功***
-[INFO] 08:08:29.650 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54019
-[INFO] 08:08:36.966 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/null
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
-[INFO] 08:08:36.966 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:08:36.969 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:08:36","serialNo":0},hex:242401014c46504832413142304b3141313233343501000625082708083613
-[INFO] 08:09:29.790 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[ERROR] 08:09:29.791 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:54019/LFPH2A1B0K1A12345,payload=[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[INFO] 08:09:29.791 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:09:29.791 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:09:29","serialNo":0},hex:242401014c46504832413142304b314131323334350100062508270809290d
-[INFO] 08:09:36.934 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[ERROR] 08:09:36.935 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:54019/LFPH2A1B0K1A12345,payload=[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[INFO] 08:09:36.935 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:09:36.936 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:09:36","serialNo":0},hex:242401014c46504832413142304b3141313233343501000625082708093612
-[INFO] 08:10:18.998 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[ERROR] 08:10:18.999 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:54019/LFPH2A1B0K1A12345,payload=[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":false,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK0000234567890123456$"},{"batteryPackCode":"$\u000B�LFPH2A1B0K1A12345\u0001\u0000O\u0004"},{"batteryPackCode":"@"},{"batteryPackCode":""}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b3030303032333435363738393031323334353624240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-[INFO] 08:10:18.999 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:10:18.999 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:10:18","serialNo":0},hex:242401014c46504832413142304b3141313233343501000625082708101825
-[INFO] 08:10:32.219 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<<-[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":79,"verified":true,"isResponse":false,"protocolVersion":1,"keyType":4,"keyLength":64,"encryptionKey":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","enableTime":"2025-08-26 00:00:00","expireTime":"2025-08-26 23:59:59","keyTypeDescription":"SM2算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000250826000000250826235959
-[INFO] 08:10:32.219 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<-未识别的消息G0B(keyType=4, keyLength=64, encryptionKey=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], enableTime=2025-08-26T00:00, expireTime=2025-08-26T23:59:59)
->>>>-CommonResponse(sendTime=2025-08-27T08:10:32.219941700)
-[INFO] 08:10:32.222 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":2,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:10:32","serialNo":0},hex:24240b024c46504832413142304b3141313233343501000625082708103206
-[INFO] 08:11:33.102 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<<-[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":79,"verified":true,"isResponse":false,"protocolVersion":0,"keyType":4,"keyLength":64,"encryptionKey":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","enableTime":"2025-08-26 00:00:00","expireTime":"2025-08-26 23:59:59","keyTypeDescription":"SM2算法","serialNo":0},hex:23230bfe4c46504832413142304b3141313233343501004f04004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000250826000000250826235959
-[INFO] 08:11:33.102 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
-<<<<-未识别的消息G0B(keyType=4, keyLength=64, encryptionKey=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], enableTime=2025-08-26T00:00, expireTime=2025-08-26T23:59:59)
->>>>-CommonResponse(sendTime=2025-08-27T08:11:33.102712400)
-[INFO] 08:11:33.103 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:54019/LFPH2A1B0K1A12345
->>>>>-消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":2,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 08:11:33","serialNo":0},hex:23230b024c46504832413142304b3141313233343501000625082708113306
-[WARN] 08:14:33.119 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:14:33.120 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54019/LFPH2A1B0K1A12345
-[INFO] 08:14:38.128 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54261
-[WARN] 08:17:38.134 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54261
-[INFO] 08:17:38.135 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54261
-[INFO] 08:17:43.134 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57717
-[WARN] 08:20:43.148 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57717
-[INFO] 08:20:43.149 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57717
-[INFO] 08:20:48.160 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57809
-[WARN] 08:23:48.162 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57809
-[INFO] 08:23:48.163 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57809
-[INFO] 08:23:53.176 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57863
-[WARN] 08:26:53.180 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57863
-[INFO] 08:26:53.180 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57863
-[INFO] 08:26:58.183 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57946
-[WARN] 08:29:58.184 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57946
-[INFO] 08:29:58.185 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57946
-[INFO] 08:30:03.195 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63734
-[WARN] 08:33:03.200 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63734
-[INFO] 08:33:03.201 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63734
-[INFO] 08:33:08.197 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63901
-[WARN] 08:36:08.199 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63901
-[INFO] 08:36:08.200 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63901
-[INFO] 08:36:13.199 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53610
-[WARN] 08:39:13.202 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53610
-[INFO] 08:39:13.203 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53610
-[INFO] 08:39:17.398 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57311
-[WARN] 08:39:18.449 [32960-TCP-3-10] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 08:39:18.456 [32960-TCP-3-10] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:57311/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 08:39:18.456 [32960-TCP-3-10] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:57311/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 08:39:18.456 [32960-TCP-3-10] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:57311/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[WARN] 08:42:18.470 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57311/null
-[INFO] 08:42:18.470 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57311/null
-[INFO] 08:42:23.490 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57466
-[INFO] 08:42:35.085 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:57466/null
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"isResponse":false,"protocolVersion":1,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1},hex:242401fe4c46504832413142304b31413132333435010097250826143045000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
-[INFO] 08:42:35.085 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:57466/LFPH2A1B0K1A12345
-[INFO] 08:42:35.086 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:57466/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":1,"sendTime":"2025-08-27 08:42:35","serialNo":0},hex:242401014c46504832413142304b314131323334350100062508270842355a
-[WARN] 08:43:02.084 [32960-TCP-3-1] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 08:43:02.090 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:57466/LFPH2A1B0K1A12345
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 08:43:02.091 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:57466/LFPH2A1B0K1A12345,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[INFO] 08:43:02.092 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:57466/LFPH2A1B0K1A12345
->>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 08:43:02","serialNo":0},hex:232302014c46504832413142304b314131323334350100062508270843026f
-[WARN] 08:46:02.099 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57466/LFPH2A1B0K1A12345
-[INFO] 08:46:02.100 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57466/LFPH2A1B0K1A12345
-[INFO] 08:46:07.109 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60933
-[WARN] 08:49:07.109 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60933
-[INFO] 08:49:07.110 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60933
-[INFO] 08:49:12.126 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61705
-[WARN] 08:52:12.140 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61705
-[INFO] 08:52:12.141 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61705
-[INFO] 08:52:17.152 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61818
-[WARN] 08:55:17.160 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61818
-[INFO] 08:55:17.161 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61818
-[INFO] 08:55:22.172 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56925
-[WARN] 08:58:22.180 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56925
-[INFO] 08:58:22.181 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56925
-[INFO] 08:58:27.181 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56998
-[WARN] 08:59:50.102 [32960-TCP-3-6] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 08:59:50.102 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:56998/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 08:59:50.102 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:56998/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 08:59:50.102 [32960-TCP-3-6] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:56998/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[WARN] 08:59:56.702 [32960-TCP-3-6] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 08:59:56.702 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:56998/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 08:59:56.702 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:56998/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 08:59:56.702 [32960-TCP-3-6] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:56998/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[WARN] 09:00:00.843 [32960-TCP-3-6] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 09:00:00.844 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:56998/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 09:00:00.844 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:56998/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 09:00:00.844 [32960-TCP-3-6] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:56998/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[WARN] 09:00:00.885 [32960-TCP-3-6] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 09:00:00.885 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:56998/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 09:00:00.885 [32960-TCP-3-6] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:56998/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 09:00:00.886 [32960-TCP-3-6] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:56998/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[INFO] 09:02:10.029 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56998/null
-[WARN] 09:02:10.030 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7111===
-[INFO] 09:02:15.049 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 22656 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
-[INFO] 09:02:15.056 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
-[WARN] 09:02:15.760 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
-[INFO] 09:02:16.226 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8112 (http)
-[INFO] 09:02:16.239 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8112"]
-[INFO] 09:02:16.241 [main] core.StandardService[173]Starting service [Tomcat]
-[INFO] 09:02:16.241 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
-[INFO] 09:02:16.306 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
-[INFO] 09:02:16.307 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1215 ms
-[WARN] 09:02:16.630 [main] netmc.Server[45]===32960-TCP启动成功,port:7111===
-[INFO] 09:02:16.782 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
-[INFO] 09:02:17.095 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56247
-[INFO] 09:02:17.229 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8112"]
-[INFO] 09:02:17.238 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8112 (http) with context path '/'
-[INFO] 09:02:17.247 [main] web.GBT32960Application[56]Started GBT32960Application in 2.574 seconds (process running for 5.863)
-[INFO] 09:02:17.252 [main] web.GBT32960Application[21]***Spring 启动成功***
-[INFO] 09:02:19.319 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56247
-[INFO] 09:02:19.946 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56248
-[WARN] 09:02:21.089 [32960-TCP-3-2] MapField[70]解析出错:ID[1], LENGTH[20], Read failed 11 org.alwayssuper.protocol.commons.transform.realtimev2016.Vehicle reserved
-[INFO] 09:02:21.136 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:56248/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[ERROR] 09:02:21.137 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:56248/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":27,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001b2508261430450114010301028a0012d68712c0047e550183138800
-[WARN] 09:02:21.137 [32960-TCP-3-2] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:56248/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={}, signatureType=0, rValue=null, sValue=null)
-[WARN] 09:05:21.153 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56248/null
-[INFO] 09:05:21.154 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56248/null
-[INFO] 09:05:26.156 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56734
-[WARN] 09:08:26.160 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56734
-[INFO] 09:08:26.161 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56734
-[INFO] 09:08:31.174 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62947
-[WARN] 09:09:44.006 [32960-TCP-3-4] handler.TCPMessageAdapter[72]>>>>>消息处理异常/127.0.0.1:62947
-io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(54) exceeds writerIndex(53): PooledUnsafeDirectByteBuf(ridx: 0, widx: 53, cap: 2048)
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289) [netty-handler-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.119.Final.jar:4.1.119.Final]
-	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
-Caused by: java.lang.IndexOutOfBoundsException: readerIndex(0) + length(54) exceeds writerIndex(53): PooledUnsafeDirectByteBuf(ridx: 0, widx: 53, cap: 2048)
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.checkReadableBytes(AbstractByteBuf.java:1428) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.buffer.AbstractByteBuf.readRetainedSlice(AbstractByteBuf.java:887) ~[netty-buffer-4.1.119.Final.jar:4.1.119.Final]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithoutStrip(LengthFieldBasedHeaderDelimiterDecoder.java:203) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decodeWithDelimiter(LengthFieldBasedHeaderDelimiterDecoder.java:155) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:108) ~[classes/:?]
-	at org.alwayssuper.netmc.handler.LengthFieldBasedHeaderDelimiterDecoder.decode(LengthFieldBasedHeaderDelimiterDecoder.java:81) ~[classes/:?]
-	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469) ~[netty-codec-4.1.119.Final.jar:4.1.119.Final]
-	... 21 more
-[WARN] 09:11:28.796 [32960-TCP-3-4] MapField[70]解析出错:ID[145], LENGTH[20], readerIndex(53) + length(1) exceeds writerIndex(53): PooledSlicedByteBuf(ridx: 53, widx: 53, cap: 54/54, unwrapped: PooledUnsafeDirectByteBuf(ridx: 54, widx: 106, cap: 2048))
-[INFO] 09:11:28.799 [32960-TCP-3-4] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:62947/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":29,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001d2508261430450114010301028a0012d68712c0047e5501831388000a91
-[ERROR] 09:11:28.799 [32960-TCP-3-4] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:62947/null,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":29,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001d2508261430450114010301028a0012d68712c0047e5501831388000a91
-[WARN] 09:11:28.799 [32960-TCP-3-4] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:62947/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=3, operationMode=1, speed=650, odometer=1234567, totalVoltage=4800, totalCurrent=1150, soc=85, dcDcStatus=1, gearPosition=131, insulationResistance=5000, reserved=10)}, signatureType=0, rValue=null, sValue=null)
-[WARN] 09:14:28.807 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62947/null
-[INFO] 09:14:28.808 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62947/null
-[INFO] 09:14:33.809 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62782
-[INFO] 09:14:55.811 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:62782/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[WARN] 09:14:55.811 [32960-TCP-3-5] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:62782/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=3, operationMode=1, speed=650, odometer=1234567, totalVoltage=4800, totalCurrent=1150, soc=85, dcDcStatus=1, gearPosition=131, insulationResistance=5000, reserved=10)}, signatureType=0, rValue=null, sValue=null)
-[INFO] 09:15:15.026 [32960-TCP-3-5] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:62782/null
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[WARN] 09:15:15.026 [32960-TCP-3-5] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:62782/null未注册的设备<<<<-G02(collectTime=2025-08-26T14:30:45, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=3, operationMode=1, speed=650, odometer=1234567, totalVoltage=4800, totalCurrent=1150, soc=85, dcDcStatus=1, gearPosition=131, insulationResistance=5000, reserved=10)}, signatureType=0, rValue=null, sValue=null)
-[WARN] 09:18:15.030 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62782/null
-[INFO] 09:18:15.031 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62782/null
-[INFO] 09:18:20.035 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62907
-[WARN] 09:21:20.051 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62907
-[INFO] 09:21:20.052 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62907
-[INFO] 09:21:25.056 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62992
-[WARN] 09:24:25.059 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62992
-[INFO] 09:24:25.060 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62992
-[INFO] 09:24:30.057 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63063
-[WARN] 09:27:30.062 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63063
-[INFO] 09:27:30.062 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63063
-[INFO] 09:27:35.063 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64271
-[WARN] 09:30:35.072 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64271
-[INFO] 09:30:35.073 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64271
-[INFO] 09:30:40.077 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56614
-[WARN] 09:33:40.079 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56614
-[INFO] 09:33:40.080 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56614
-[INFO] 09:33:45.087 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56826
-[WARN] 09:36:45.101 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56826
-[INFO] 09:36:45.102 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56826
-[INFO] 09:36:50.108 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56966
-[WARN] 09:39:50.112 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56966
-[INFO] 09:39:50.113 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56966
-[INFO] 09:39:55.123 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57108
-[WARN] 09:42:55.133 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57108
-[INFO] 09:42:55.135 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57108
-[INFO] 09:43:00.150 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62189
-[WARN] 09:46:00.156 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62189
-[INFO] 09:46:00.156 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62189
-[INFO] 09:46:05.164 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52252
-[INFO] 09:46:28.622 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52252
-[WARN] 09:46:28.622 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7111===
-[INFO] 09:46:33.631 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 24436 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
-[INFO] 09:46:33.637 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
-[WARN] 09:46:34.307 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
-[INFO] 09:46:34.781 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8112 (http)
-[INFO] 09:46:34.795 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8112"]
-[INFO] 09:46:34.797 [main] core.StandardService[173]Starting service [Tomcat]
-[INFO] 09:46:34.797 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
-[INFO] 09:46:34.860 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
-[INFO] 09:46:34.861 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1192 ms
-[WARN] 09:46:35.186 [main] netmc.Server[45]===32960-TCP启动成功,port:7111===
-[INFO] 09:46:35.343 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
-[INFO] 09:46:35.662 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52279
-[INFO] 09:46:35.757 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8112"]
-[INFO] 09:46:35.765 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8112 (http) with context path '/'
-[INFO] 09:46:35.775 [main] web.GBT32960Application[56]Started GBT32960Application in 2.456 seconds (process running for 3.365)
-[INFO] 09:46:35.778 [main] web.GBT32960Application[21]***Spring 启动成功***
-[INFO] 09:47:49.629 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:52279/null
-<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":50,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":2,"subsysCodeLen":10,"subsysCodes":"BATTERY001BATTERY002","bmsCount":0,"serialNo":1},hex:232301fe4c46504832413142304b3141313233343501003225082614304500013839383630313233343536373839303132333435020a4241545445525930303142415454455259303032
-[INFO] 09:47:49.629 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:52279/LFPH2A1B0K1A12345
-[INFO] 09:47:49.632 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:52279/LFPH2A1B0K1A12345
->>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 09:47:49","serialNo":0},hex:232301014c46504832413142304b3141313233343501000625082709474922
-[INFO] 09:49:01.762 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:52279/LFPH2A1B0K1A12345
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[ERROR] 09:49:01.763 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[48]<<<<<校验码错误session=/127.0.0.1:52279/LFPH2A1B0K1A12345,payload=[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":false,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[INFO] 09:49:01.763 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:52279/LFPH2A1B0K1A12345
->>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 09:49:01","serialNo":0},hex:232302014c46504832413142304b3141313233343501000625082709490167
-[INFO] 09:49:28.170 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:52279/LFPH2A1B0K1A12345
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[INFO] 09:49:28.170 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:52279/LFPH2A1B0K1A12345
->>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 09:49:28","serialNo":0},hex:232302014c46504832413142304b314131323334350100062508270949284e
-[INFO] 09:49:43.522 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:52279/LFPH2A1B0K1A12345
-<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":28,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-26 14:30:45","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":650,"odometer":1234567,"totalVoltage":4800,"totalCurrent":1150,"soc":85,"dcDcStatus":1,"gearPosition":131,"insulationResistance":5000,"reserved":10}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501001c2508261430450114010301028a0012d68712c0047e5501831388000a
-[INFO] 09:49:43.522 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:52279/LFPH2A1B0K1A12345
->>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-27 09:49:43","serialNo":0},hex:232302014c46504832413142304b3141313233343501000625082709494325
-[WARN] 09:52:43.527 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52279/LFPH2A1B0K1A12345
-[INFO] 09:52:43.528 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52279/LFPH2A1B0K1A12345
-[INFO] 09:52:48.526 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50015
-[WARN] 09:55:48.531 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50015
-[INFO] 09:55:48.532 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50015
-[INFO] 09:55:53.548 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60205
-[WARN] 09:58:53.563 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60205
-[INFO] 09:58:53.563 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60205
-[INFO] 09:58:58.570 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50671
-[WARN] 10:01:58.580 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50671
-[INFO] 10:01:58.581 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50671
-[INFO] 10:02:05.247 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53354
-[INFO] 10:04:12.881 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53354
+[WARN] 07:45:36.199 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57405
+[INFO] 07:45:36.498 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57405
+[INFO] 07:45:41.495 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49414
+[WARN] 07:48:41.506 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49414
+[INFO] 07:48:41.507 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49414
+[INFO] 07:48:46.517 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57734
+[WARN] 07:51:46.520 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57734
+[INFO] 07:51:46.521 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57734
+[INFO] 07:51:51.540 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50959
+[WARN] 07:54:51.548 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50959
+[INFO] 07:54:51.549 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50959
+[INFO] 07:54:56.563 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57585
+[WARN] 07:57:56.575 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57585
+[INFO] 07:57:56.577 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57585
+[INFO] 07:58:01.602 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49360
+[WARN] 08:01:01.616 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49360
+[INFO] 08:01:01.616 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49360
+[INFO] 08:01:06.629 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59810
+[WARN] 08:04:06.633 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59810
+[INFO] 08:04:06.633 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59810
+[INFO] 08:04:11.636 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62185
+[WARN] 08:07:11.642 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62185
+[INFO] 08:07:11.642 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62185
+[INFO] 08:07:16.641 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64386
+[WARN] 08:10:16.650 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64386
+[INFO] 08:10:16.651 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64386
+[INFO] 08:10:21.654 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56351
+[WARN] 08:13:21.661 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56351
+[INFO] 08:13:21.661 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56351
+[INFO] 08:13:26.685 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52718
+[WARN] 08:16:26.695 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52718
+[INFO] 08:16:26.697 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52718
+[INFO] 08:16:31.709 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57798
+[WARN] 08:19:31.714 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57798
+[INFO] 08:19:31.714 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57798
+[INFO] 08:19:36.723 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49324
+[WARN] 08:22:36.723 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49324
+[INFO] 08:22:36.723 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49324
+[INFO] 08:22:41.721 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52932
+[WARN] 08:25:41.735 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52932
+[INFO] 08:25:41.736 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52932
+[INFO] 08:25:46.745 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55919
+[WARN] 08:28:46.754 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55919
+[INFO] 08:28:46.755 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55919
+[INFO] 08:28:51.771 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59877
+[WARN] 08:31:51.777 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59877
+[INFO] 08:31:51.777 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59877
+[INFO] 08:31:56.777 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61847
+[WARN] 08:34:56.778 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61847
+[INFO] 08:34:56.778 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61847
+[INFO] 08:35:01.791 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52262
+[WARN] 08:38:01.797 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52262
+[INFO] 08:38:01.797 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52262
+[INFO] 08:38:06.794 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52622
+[WARN] 08:41:06.800 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52622
+[INFO] 08:41:06.801 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52622
+[INFO] 08:41:11.823 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62114
+[WARN] 08:44:11.831 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62114
+[INFO] 08:44:11.831 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62114
+[INFO] 08:44:16.827 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61128
+[WARN] 08:47:16.835 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61128
+[INFO] 08:47:16.836 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61128
+[INFO] 08:47:21.841 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49863
+[WARN] 08:50:21.849 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49863
+[INFO] 08:50:21.849 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49863
+[INFO] 08:50:26.858 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50015
+[WARN] 08:53:26.859 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50015
+[INFO] 08:53:26.859 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50015
+[INFO] 08:53:31.859 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58756
+[WARN] 08:56:31.869 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58756
+[INFO] 08:56:31.869 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58756
+[INFO] 08:56:36.874 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53394
+[WARN] 08:59:36.880 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53394
+[INFO] 08:59:36.880 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53394
+[INFO] 08:59:41.887 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53527
+[WARN] 09:02:41.894 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53527
+[INFO] 09:02:41.895 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53527
+[INFO] 09:02:46.911 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50862
+[WARN] 09:05:46.924 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50862
+[INFO] 09:05:46.924 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50862
+[INFO] 09:05:51.924 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63810
+[WARN] 09:08:51.930 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63810
+[INFO] 09:08:51.932 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63810
+[INFO] 09:08:56.946 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60252
+[WARN] 09:11:56.956 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60252
+[INFO] 09:11:56.956 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60252
+[INFO] 09:12:01.970 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53505
+[WARN] 09:15:01.982 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53505
+[INFO] 09:15:01.983 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53505
+[INFO] 09:15:06.990 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59846
+[WARN] 09:18:06.995 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59846
+[INFO] 09:18:06.996 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59846
+[INFO] 09:18:12.003 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52622
+[WARN] 09:21:12.018 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52622
+[INFO] 09:21:12.018 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52622
+[INFO] 09:21:17.092 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50781
+[WARN] 09:24:17.107 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50781
+[INFO] 09:24:17.108 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50781
+[INFO] 09:24:25.139 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52288
+[WARN] 09:27:25.152 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52288
+[INFO] 09:27:25.152 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52288
+[INFO] 09:27:30.153 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52364
+[WARN] 09:30:30.156 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52364
+[INFO] 09:30:30.156 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52364
+[INFO] 09:30:35.162 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52433
+[WARN] 09:33:35.165 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52433
+[INFO] 09:33:35.165 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52433
+[INFO] 09:33:40.166 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52482
+[WARN] 09:36:40.167 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52482
+[INFO] 09:36:40.167 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52482
+[INFO] 09:36:45.172 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52571
+[WARN] 09:39:45.187 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52571
+[INFO] 09:39:45.187 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52571
+[INFO] 09:39:50.183 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52639
+[WARN] 09:42:50.197 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52639
+[INFO] 09:42:50.197 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52639
+[INFO] 09:42:55.198 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52701
+[WARN] 09:45:55.206 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52701
+[INFO] 09:45:55.207 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52701
+[INFO] 09:46:00.212 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52878
+[WARN] 09:49:00.214 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52878
+[INFO] 09:49:00.215 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52878
+[INFO] 09:49:05.215 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52951
+[WARN] 09:52:05.225 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52951
+[INFO] 09:52:05.225 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52951
+[INFO] 09:52:10.240 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53020
+[WARN] 09:55:10.245 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53020
+[INFO] 09:55:10.245 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53020
+[INFO] 09:55:15.259 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53121
+[WARN] 09:58:15.266 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53121
+[INFO] 09:58:15.268 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53121
+[INFO] 09:58:20.286 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53173
+[WARN] 10:01:20.297 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53173
+[INFO] 10:01:20.297 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53173
+[INFO] 10:01:25.291 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53231
+[WARN] 10:04:25.304 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53231
+[INFO] 10:04:25.304 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53231
+[INFO] 10:04:30.308 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53283
+[WARN] 10:07:30.314 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53283
+[INFO] 10:07:30.316 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53283
+[INFO] 10:07:35.320 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53360
+[WARN] 10:10:35.334 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53360
+[INFO] 10:10:35.334 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53360
+[INFO] 10:10:40.328 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53427
+[WARN] 10:13:40.329 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53427
+[INFO] 10:13:40.330 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53427
+[INFO] 10:13:45.331 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53493
+[WARN] 10:16:45.346 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53493
+[INFO] 10:16:45.347 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53493
+[INFO] 10:16:50.343 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53591
+[WARN] 10:19:50.357 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53591
+[INFO] 10:19:50.358 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53591
+[INFO] 10:19:55.377 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51614
+[WARN] 10:22:55.392 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51614
+[INFO] 10:22:55.392 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51614
+[INFO] 10:23:00.390 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51808
+[WARN] 10:26:00.391 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51808
+[INFO] 10:26:00.392 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51808
+[INFO] 10:26:05.404 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50896
+[WARN] 10:29:05.408 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50896
+[INFO] 10:29:05.408 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50896
+[INFO] 10:29:10.406 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53874
+[WARN] 10:32:10.418 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53874
+[INFO] 10:32:10.419 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53874
+[INFO] 10:32:15.425 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49634
+[WARN] 10:35:15.427 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49634
+[INFO] 10:35:15.427 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49634
+[INFO] 10:35:20.447 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49769
+[WARN] 10:38:20.452 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49769
+[INFO] 10:38:20.453 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49769
+[INFO] 10:38:25.456 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49849
+[WARN] 10:41:25.470 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49849
+[INFO] 10:41:25.470 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49849
+[INFO] 10:41:30.468 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52718
+[WARN] 10:44:30.469 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52718
+[INFO] 10:44:30.469 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52718
+[INFO] 10:44:35.478 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52823
+[WARN] 10:47:35.479 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52823
+[INFO] 10:47:35.479 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52823
+[INFO] 10:47:40.495 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53017
+[WARN] 10:50:40.501 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53017
+[INFO] 10:50:40.501 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53017
+[INFO] 10:50:45.504 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51904
+[WARN] 10:53:45.513 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51904
+[INFO] 10:53:45.513 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51904
+[INFO] 10:53:50.520 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52031
+[WARN] 10:56:50.534 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52031
+[INFO] 10:56:50.534 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52031
+[INFO] 10:56:55.548 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64875
+[WARN] 10:59:55.558 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64875
+[INFO] 10:59:55.560 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64875
+[INFO] 11:00:00.584 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62536
+[WARN] 11:03:00.589 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62536
+[INFO] 11:03:00.589 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62536
+[INFO] 11:03:05.592 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51304
+[WARN] 11:06:05.608 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51304
+[INFO] 11:06:05.608 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51304
+[INFO] 11:06:10.606 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58740
+[WARN] 11:09:10.617 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58740
+[INFO] 11:09:10.617 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58740
+[INFO] 11:09:15.621 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58867
+[WARN] 11:12:15.630 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58867
+[INFO] 11:12:15.630 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58867
+[INFO] 11:12:20.647 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51678
+[WARN] 11:15:20.654 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51678
+[INFO] 11:15:20.655 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51678
+[INFO] 11:15:25.666 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54079
+[WARN] 11:18:25.667 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54079
+[INFO] 11:18:25.668 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54079
+[INFO] 11:18:30.690 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54148
+[WARN] 11:21:30.699 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54148
+[INFO] 11:21:30.700 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54148
+[INFO] 11:21:35.711 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54125
+[WARN] 11:24:35.723 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54125
+[INFO] 11:24:35.723 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54125
+[INFO] 11:24:40.718 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54299
+[WARN] 11:27:40.732 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54299
+[INFO] 11:27:40.732 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54299
+[INFO] 11:27:45.733 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55394
+[WARN] 11:30:45.735 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55394
+[INFO] 11:30:45.736 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55394
+[INFO] 11:30:50.746 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57651
+[WARN] 11:33:50.752 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57651
+[INFO] 11:33:50.752 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57651
+[INFO] 11:33:55.751 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57790
+[WARN] 11:36:55.766 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57790
+[INFO] 11:36:55.766 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57790
+[INFO] 11:37:00.774 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57854
+[WARN] 11:40:00.782 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57854
+[INFO] 11:40:00.782 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57854
+[INFO] 11:40:05.790 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57927
+[WARN] 11:43:05.799 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57927
+[INFO] 11:43:05.799 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57927
+[INFO] 11:43:10.818 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58028
+[WARN] 11:46:10.825 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58028
+[INFO] 11:46:10.825 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58028
+[INFO] 11:46:15.833 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58211
+[WARN] 11:49:15.845 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58211
+[INFO] 11:49:15.845 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58211
+[INFO] 11:49:20.838 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58265
+[WARN] 11:52:20.841 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58265
+[INFO] 11:52:20.841 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58265
+[INFO] 11:52:25.845 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58314
+[WARN] 11:55:25.859 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58314
+[INFO] 11:55:25.859 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58314
+[INFO] 11:55:30.854 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58369
+[WARN] 11:58:30.856 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58369
+[INFO] 11:58:30.856 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58369
+[INFO] 11:58:35.855 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58435
+[WARN] 12:01:35.865 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58435
+[INFO] 12:01:35.865 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58435
+[INFO] 12:01:40.871 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58502
+[WARN] 12:04:40.872 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58502
+[INFO] 12:04:40.872 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58502
+[INFO] 12:04:45.875 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58566
+[WARN] 12:07:45.879 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58566
+[INFO] 12:07:45.880 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58566
+[INFO] 12:07:50.894 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58642
+[WARN] 12:10:50.904 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58642
+[INFO] 12:10:50.904 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58642
+[INFO] 12:10:55.907 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58710
+[WARN] 12:13:55.910 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58710
+[INFO] 12:13:55.910 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58710
+[INFO] 12:14:00.920 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58773
+[WARN] 12:17:00.935 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58773
+[INFO] 12:17:00.935 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58773
+[INFO] 12:17:05.939 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58871
+[WARN] 12:20:05.947 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58871
+[INFO] 12:20:05.947 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58871
+[INFO] 12:20:10.956 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58937
+[WARN] 12:23:10.968 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58937
+[INFO] 12:23:10.968 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58937
+[INFO] 12:23:15.964 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59001
+[WARN] 12:26:15.965 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59001
+[INFO] 12:26:15.965 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59001
+[INFO] 12:26:20.972 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59070
+[WARN] 12:29:20.975 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59070
+[INFO] 12:29:20.975 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59070
+[INFO] 12:29:25.984 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59127
+[WARN] 12:32:25.996 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59127
+[INFO] 12:32:25.996 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59127
+[INFO] 12:32:31.006 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59192
+[WARN] 12:35:31.014 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59192
+[INFO] 12:35:31.014 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59192
+[INFO] 12:35:36.025 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59251
+[WARN] 12:38:36.030 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59251
+[INFO] 12:38:36.030 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59251
+[INFO] 12:38:41.029 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59298
+[WARN] 12:41:41.039 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59298
+[INFO] 12:41:41.039 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59298
+[INFO] 12:41:46.054 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59348
+[WARN] 12:44:46.064 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59348
+[INFO] 12:44:46.064 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59348
+[INFO] 12:44:51.071 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59407
+[WARN] 12:47:51.074 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59407
+[INFO] 12:47:51.074 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59407
+[INFO] 12:47:56.080 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59529
+[WARN] 12:50:56.089 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59529
+[INFO] 12:50:56.090 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59529
+[INFO] 12:51:01.098 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59572
+[WARN] 12:54:01.100 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59572
+[INFO] 12:54:01.100 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59572
+[INFO] 12:54:06.116 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59627
+[WARN] 12:57:06.129 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59627
+[INFO] 12:57:06.129 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59627
+[INFO] 12:57:11.126 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59679
+[WARN] 13:00:11.134 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59679
+[INFO] 13:00:11.134 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59679
+[INFO] 13:00:16.136 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59745
+[WARN] 13:03:16.144 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59745
+[INFO] 13:03:16.144 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59745
+[INFO] 13:03:21.135 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59796
+[WARN] 13:06:21.142 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59796
+[INFO] 13:06:21.142 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59796
+[INFO] 13:06:26.140 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59860
+[WARN] 13:09:26.148 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59860
+[INFO] 13:09:26.148 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59860
+[INFO] 13:09:31.164 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59924
+[WARN] 13:12:31.165 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59924
+[INFO] 13:12:31.165 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59924
+[INFO] 13:12:36.179 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60010
+[WARN] 13:15:36.190 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60010
+[INFO] 13:15:36.191 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60010
+[INFO] 13:15:41.211 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60101
+[WARN] 13:18:41.211 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60101
+[INFO] 13:18:41.211 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60101
+[INFO] 13:18:46.214 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60160
+[WARN] 13:21:46.228 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60160
+[INFO] 13:21:46.228 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60160
+[INFO] 13:21:51.230 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60220
+[WARN] 13:24:51.245 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60220
+[INFO] 13:24:51.246 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60220
+[INFO] 13:24:56.267 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60290
+[WARN] 13:27:56.282 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60290
+[INFO] 13:27:56.282 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60290
+[INFO] 13:28:01.281 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60357
+[WARN] 13:31:01.281 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60357
+[INFO] 13:31:01.281 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60357
+[INFO] 13:31:06.281 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60411
+[WARN] 13:34:06.296 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60411
+[INFO] 13:34:06.296 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60411
+[INFO] 13:34:11.301 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60468
+[WARN] 13:37:11.312 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60468
+[INFO] 13:37:11.312 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60468
+[INFO] 13:37:16.311 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60539
+[WARN] 13:40:16.319 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60539
+[INFO] 13:40:16.319 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60539
+[INFO] 13:40:21.323 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60600
+[WARN] 13:43:21.331 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60600
+[INFO] 13:43:21.332 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60600
+[INFO] 13:43:26.341 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60649
+[WARN] 13:46:26.352 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60649
+[INFO] 13:46:26.352 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60649
+[INFO] 13:46:31.361 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60783
+[WARN] 13:49:31.362 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60783
+[INFO] 13:49:31.363 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60783
+[INFO] 13:49:36.380 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60847
+[WARN] 13:52:36.394 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60847
+[INFO] 13:52:36.395 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60847
+[INFO] 13:52:41.408 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60923
+[WARN] 13:55:41.414 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60923
+[INFO] 13:55:41.415 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60923
+[INFO] 13:55:46.418 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60980
+[WARN] 13:58:46.430 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60980
+[INFO] 13:58:46.431 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60980
+[INFO] 13:58:51.439 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61051
+[WARN] 14:01:51.450 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61051
+[INFO] 14:01:51.451 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61051
+[INFO] 14:01:56.472 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50348
+[WARN] 14:04:56.478 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50348
+[INFO] 14:04:56.478 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50348
+[INFO] 14:05:01.490 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64254
+[WARN] 14:08:01.498 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64254
+[INFO] 14:08:01.498 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64254
+[INFO] 14:08:06.505 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64500
+[WARN] 14:11:06.510 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64500
+[INFO] 14:11:06.511 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64500
+[INFO] 14:11:11.532 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64721
+[WARN] 14:14:11.539 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64721
+[INFO] 14:14:11.539 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64721
+[INFO] 14:14:16.544 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64901
+[WARN] 14:17:16.552 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64901
+[INFO] 14:17:16.552 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64901
+[INFO] 14:17:21.565 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52338
+[WARN] 14:20:21.577 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52338
+[INFO] 14:20:21.577 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52338
+[INFO] 14:20:26.581 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49893
+[WARN] 14:23:26.583 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49893
+[INFO] 14:23:26.584 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49893
+[INFO] 14:23:31.605 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65515
+[WARN] 14:26:31.620 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65515
+[INFO] 14:26:31.621 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65515
+[INFO] 14:26:36.620 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62052
+[WARN] 14:29:36.632 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62052
+[INFO] 14:29:36.632 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62052
+[INFO] 14:29:41.650 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63813
+[WARN] 14:32:41.660 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63813
+[INFO] 14:32:41.660 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63813
+[INFO] 14:32:46.663 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63935
+[WARN] 14:35:46.670 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63935
+[INFO] 14:35:46.670 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63935
+[INFO] 14:35:51.674 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60125
+[WARN] 14:38:51.677 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60125
+[INFO] 14:38:51.678 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60125
+[INFO] 14:38:56.689 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60291
+[WARN] 14:41:56.695 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60291
+[INFO] 14:41:56.695 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60291
+[INFO] 14:42:01.712 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60404
+[WARN] 14:45:01.715 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60404
+[INFO] 14:45:01.715 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60404
+[INFO] 14:45:06.725 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62604
+[WARN] 14:48:06.726 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62604
+[INFO] 14:48:06.726 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62604
+[INFO] 14:48:11.738 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62797
+[WARN] 14:51:11.753 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62797
+[INFO] 14:51:11.753 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62797
+[INFO] 14:51:16.754 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62926
+[WARN] 14:54:16.758 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62926
+[INFO] 14:54:16.758 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62926
+[INFO] 14:54:21.771 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57680
+[WARN] 14:57:21.783 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57680
+[INFO] 14:57:21.783 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57680
+[INFO] 14:57:26.782 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57199
+[WARN] 15:00:26.786 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57199
+[INFO] 15:00:26.786 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57199
+[INFO] 15:00:31.801 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57309
+[WARN] 15:03:31.811 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57309
+[INFO] 15:03:31.812 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57309
+[INFO] 15:03:36.811 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51259
+[WARN] 15:06:36.824 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51259
+[INFO] 15:06:36.824 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51259
+[INFO] 15:06:41.829 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51404
+[WARN] 15:09:41.840 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51404
+[INFO] 15:09:41.840 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51404
+[INFO] 15:09:46.852 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51504
+[WARN] 15:12:46.854 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51504
+[INFO] 15:12:46.855 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51504
+[INFO] 15:12:51.859 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51599
+[WARN] 15:15:51.864 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51599
+[INFO] 15:15:51.864 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51599
+[INFO] 15:15:56.855 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58176
+[WARN] 15:18:56.867 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58176
+[INFO] 15:18:56.867 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58176
+[INFO] 15:19:01.872 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58337
+[WARN] 15:22:01.874 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58337
+[INFO] 15:22:01.876 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58337
+[INFO] 15:22:06.871 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58509
+[WARN] 15:25:06.873 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58509
+[INFO] 15:25:06.873 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58509
+[INFO] 15:25:11.883 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52686
+[WARN] 15:28:11.898 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52686
+[INFO] 15:28:11.899 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52686
+[INFO] 15:28:16.913 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58046
+[WARN] 15:31:16.923 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58046
+[INFO] 15:31:16.923 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58046
+[INFO] 15:31:21.926 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58131
+[WARN] 15:34:21.935 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58131
+[INFO] 15:34:21.935 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58131
+[INFO] 15:34:26.943 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58193
+[WARN] 15:37:26.957 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58193
+[INFO] 15:37:26.957 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58193
+[INFO] 15:37:31.954 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58281
+[WARN] 15:40:31.966 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58281
+[INFO] 15:40:31.966 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58281
+[INFO] 15:40:36.970 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58338
+[WARN] 15:43:36.986 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58338
+[INFO] 15:43:36.986 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58338
+[INFO] 15:43:41.988 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58395
+[WARN] 15:46:41.989 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58395
+[INFO] 15:46:41.989 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58395
+[INFO] 15:46:46.988 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58519
+[WARN] 15:49:46.991 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58519
+[INFO] 15:49:46.992 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58519
+[INFO] 15:49:51.998 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58601
+[WARN] 15:52:52.013 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58601
+[INFO] 15:52:52.013 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58601
+[INFO] 15:52:57.014 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58657
+[WARN] 15:55:57.024 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58657
+[INFO] 15:55:57.025 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58657
+[INFO] 15:56:02.036 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58716
+[WARN] 15:59:02.047 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58716
+[INFO] 15:59:02.048 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58716
+[INFO] 15:59:07.047 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58796
+[WARN] 16:02:07.056 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58796
+[INFO] 16:02:07.057 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58796
+[INFO] 16:02:12.069 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58857
+[WARN] 16:05:12.077 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58857
+[INFO] 16:05:12.078 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58857
+[INFO] 16:05:17.079 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58937
+[WARN] 16:08:17.079 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58937
+[INFO] 16:08:17.079 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58937
+[INFO] 16:08:22.083 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59002
+[WARN] 16:11:22.084 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59002
+[INFO] 16:11:22.085 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59002
+[INFO] 16:11:27.107 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59044
+[WARN] 16:14:27.119 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59044
+[INFO] 16:14:27.119 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59044
+[INFO] 16:14:32.127 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59109
+[WARN] 16:17:32.142 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59109
+[INFO] 16:17:32.142 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59109
+[INFO] 16:17:37.142 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59188
+[WARN] 16:20:37.143 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59188
+[INFO] 16:20:37.143 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59188
+[INFO] 16:20:42.152 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59242
+[INFO] 16:21:19.135 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59242
+[WARN] 16:21:19.134 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:21:26.281 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 5612 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:21:26.288 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:21:27.078 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:21:27.587 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:21:27.600 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:21:27.602 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:21:27.602 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:21:27.674 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:21:27.675 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1352 ms
+[WARN] 16:21:28.089 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:21:28.248 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:21:28.686 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:21:28.695 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:21:28.705 [main] web.GBT32960Application[56]Started GBT32960Application in 2.768 seconds (process running for 3.777)
+[INFO] 16:21:28.708 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 16:21:29.156 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59267
+[WARN] 16:24:29.159 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59267
+[INFO] 16:24:29.169 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59267
+[INFO] 16:24:34.164 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59347
+[INFO] 16:25:26.228 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59347
+[INFO] 16:25:26.685 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59366
+[INFO] 16:25:33.585 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:59366/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0}},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[WARN] 16:25:33.585 [32960-TCP-3-3] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:59366/null未注册的设备<<<<-G02(collectTime=2019-01-12T00:00:57, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=4, operationMode=1, speed=0, odometer=8044, totalVoltage=3320, totalCurrent=10000, soc=98, dcDcStatus=1, gearPosition=0, insulationResistance=29952, reserved=0)}, signatureType=0, rValue=null, sValue=null)
+[INFO] 16:26:06.520 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59366/null
+[WARN] 16:26:06.521 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:26:11.636 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 4752 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:26:11.644 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:26:12.407 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:26:12.866 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:26:12.881 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:26:12.883 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:26:12.883 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:26:12.944 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:26:12.944 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1268 ms
+[WARN] 16:26:13.277 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:26:13.433 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:26:13.551 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59384
+[INFO] 16:26:13.895 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:26:13.905 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:26:13.916 [main] web.GBT32960Application[56]Started GBT32960Application in 2.582 seconds (process running for 3.435)
+[INFO] 16:26:13.920 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 16:26:15.895 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:59384/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0}},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[WARN] 16:26:15.895 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:59384/null未注册的设备<<<<-G02(collectTime=2019-01-12T00:00:57, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=4, operationMode=1, speed=0, odometer=8044, totalVoltage=3320, totalCurrent=10000, soc=98, dcDcStatus=1, gearPosition=0, insulationResistance=29952, reserved=0)}, signatureType=0, rValue=null, sValue=null)
+[WARN] 16:29:15.918 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59384/null
+[INFO] 16:29:15.919 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59384/null
+[INFO] 16:29:20.919 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59443
+[WARN] 16:32:20.934 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59443
+[INFO] 16:32:20.935 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59443
+[INFO] 16:32:25.949 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59518
+[WARN] 16:35:25.962 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59518
+[INFO] 16:35:25.963 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59518
+[INFO] 16:35:30.967 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59596
+[WARN] 16:38:30.979 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59596
+[INFO] 16:38:30.982 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59596
+[INFO] 16:38:36.025 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59678
+[WARN] 16:41:36.030 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59678
+[INFO] 16:41:36.031 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59678
+[INFO] 16:41:41.037 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59742
+[WARN] 16:44:41.053 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59742
+[INFO] 16:44:41.054 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59742
+[INFO] 16:44:46.070 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59803
+[WARN] 16:47:46.084 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59803
+[INFO] 16:47:46.084 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59803
+[INFO] 16:47:51.078 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:59929
+[WARN] 16:50:51.092 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:59929
+[INFO] 16:50:51.094 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:59929
+[INFO] 16:50:56.112 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60003
+[WARN] 16:53:56.115 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60003
+[INFO] 16:53:56.116 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60003
+[INFO] 16:54:01.111 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60055
+[WARN] 16:57:01.114 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60055
+[INFO] 16:57:01.117 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60055
+[INFO] 16:57:06.128 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60115
+[WARN] 17:00:06.139 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60115
+[INFO] 17:00:06.140 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60115
+[INFO] 17:00:11.142 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60176
+[WARN] 17:03:11.152 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60176
+[INFO] 17:03:11.153 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60176
+[INFO] 17:03:16.151 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60249
+[WARN] 17:06:16.158 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60249
+[INFO] 17:06:16.159 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60249
+[INFO] 17:06:21.156 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60317
+[WARN] 17:09:21.159 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60317
+[INFO] 17:09:21.160 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60317
+[INFO] 17:09:26.155 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60385
+[WARN] 17:12:26.164 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60385
+[INFO] 17:12:26.165 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60385
+[INFO] 17:12:31.177 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60460
+[WARN] 17:15:31.190 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60460
+[INFO] 17:15:31.191 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60460
+[INFO] 17:15:36.191 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60561
+[WARN] 17:18:36.202 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60561
+[INFO] 17:18:36.203 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60561
+[INFO] 17:18:41.207 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60629
+[WARN] 17:21:41.217 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60629
+[INFO] 17:21:41.218 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60629
+[INFO] 17:21:46.225 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60688
+[WARN] 17:24:46.237 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60688
+[INFO] 17:24:46.238 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60688
+[INFO] 17:24:51.230 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60767
+[WARN] 17:27:51.240 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60767
+[INFO] 17:27:51.241 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60767
+[INFO] 17:27:56.249 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60831
+[WARN] 17:30:56.261 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:60831
+[INFO] 17:30:56.263 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:60831
+[INFO] 17:31:01.275 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:60876

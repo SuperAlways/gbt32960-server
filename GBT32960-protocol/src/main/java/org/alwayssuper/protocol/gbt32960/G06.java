@@ -23,7 +23,7 @@ import java.time.LocalDateTime;
 @Accessors(chain = true)
 @Message(GBTRequestType.平台登出)
 public class G06 extends GBTMessage {
-    @Field(length = 6, charset = "BCD", desc = "登出时间(YYMMDDHHMMSS)")
+    @Field(length = 6, desc = "登出时间(YYMMDDHHMMSS)")
     private LocalDateTime logoutTime;
     
     @Field(length = 2, desc = "登出流水号:登出流水号与当次登入流水号一致")

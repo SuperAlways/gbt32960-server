@@ -22,6 +22,6 @@ import java.time.LocalDateTime;
 @Message(GBTRequestType.应答标识)
 public class CommonResponse extends GBTMessage {
     // 通用应答消息没有业务数据，只包含消息头和应答时间
-    @Field(length = 6, charset = "BCD", desc = "发送时间(YYMMDDHHMMSS)")
+    @Field(length = 6, desc = "发送时间(YYMMDDHHMMSS)")
     private LocalDateTime sendTime;
 }

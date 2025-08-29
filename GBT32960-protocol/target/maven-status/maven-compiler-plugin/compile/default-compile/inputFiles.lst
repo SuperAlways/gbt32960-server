@@ -9,6 +9,8 @@ D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\MessageId.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2016.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2025.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2025Sequential.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeConverterV2025SequentialFixed.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2016.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2025.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\AlarmData.java

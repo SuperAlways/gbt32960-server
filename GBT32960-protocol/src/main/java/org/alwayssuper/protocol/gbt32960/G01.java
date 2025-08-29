@@ -30,7 +30,7 @@ import java.util.List;
 public class G01 extends GBTMessage {
 
     // 通用字段 - 两个版本共用
-    @Field(length = 6, charset = "BCD", desc = "数据采集时间(YYMMDDHHMMSS)", version = {0, 1})
+    @Field(length = 6, desc = "数据采集时间(YYMMDDHHMMSS)", version = {0, 1})
     private LocalDateTime collectTime;
     
     @Field(length = 2, desc = "登入流水号:车载终端每登入一次,登入流水号自动加1,从1开始循环累加,最大值为65531,循环周期为天", version = {0, 1})

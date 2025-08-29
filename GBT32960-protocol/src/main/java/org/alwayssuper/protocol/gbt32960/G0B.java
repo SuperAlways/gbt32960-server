@@ -33,10 +33,10 @@ public class G0B extends GBTMessage {
     @Field(lengthUnit = 2, desc = "密钥:数据单元加密密钥,长度由keyLength确定")
     private byte[] encryptionKey;
     
-    @Field(length = 6, charset = "BCD", desc = "启用时间(YYMMDDHHMMSS):密钥启用时间")
+    @Field(length = 6, desc = "启用时间(YYMMDDHHMMSS):密钥启用时间")
     private LocalDateTime enableTime;
     
-    @Field(length = 6, charset = "BCD", desc = "失效时间(YYMMDDHHMMSS):密钥失效时间")
+    @Field(length = 6, desc = "失效时间(YYMMDDHHMMSS):密钥失效时间")
     private LocalDateTime expireTime;
 
     public int getkeyLength() {

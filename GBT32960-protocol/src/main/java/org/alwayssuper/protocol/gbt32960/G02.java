@@ -21,7 +21,7 @@ import java.util.Map;
 @Accessors(chain = true)
 @Message(GBTRequestType.实时信息上报)
 public class G02 extends GBTMessage {
-    @Field(length = 6, charset = "BCD", desc = "数据采集时间(YYMMDDHHMMSS)")
+    @Field(length = 6, desc = "数据采集时间(YYMMDDHHMMSS)")
     private LocalDateTime collectTime;
     @Field(converter = RealTimeConverterV2016.class, desc = "实时信息上报2016版", version = 0)
     @Field(converter = RealTimeConverterV2025.class, desc = "实时信息上报2025版", version = 1)

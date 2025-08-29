@@ -53,6 +53,38 @@ public class GBT32960BeansTest {
     }
 
     /**
+     * G02 实时信息上报消息测试 - 2016版本 (带DriveMotor数据)
+     */
+    @Test
+    public void testG02_2016_WithDriveMotor() {
+        selfCheck(H2016(G02_2016_WithDriveMotor()));
+    }
+
+    /**
+     * G02 实时信息上报消息测试 - 2016版本 (带VehiclePosition数据)
+     */
+    @Test
+    public void testG02_2016_WithVehiclePosition() {
+        selfCheck(H2016(G02_2016_WithVehiclePosition()));
+    }
+
+    /**
+     * G02 实时信息上报消息测试 - 2016版本 (带ExtremeData数据)
+     */
+    @Test
+    public void testG02_2016_WithExtremeData() {
+        selfCheck(H2016(G02_2016_WithExtremeData()));
+    }
+
+    /**
+     * G02 实时信息上报消息测试 - 2016版本 (多种消息体组合)
+     */
+    @Test
+    public void testG02_2016_WithMultipleDataTypes() {
+        selfCheck(H2016(G02_2016_WithMultipleDataTypes()));
+    }
+
+    /**
      * G02 实时信息上报消息测试 - 2025版本 (带Vehicle数据)
      */
     @Test
@@ -124,5 +156,7 @@ public class GBT32960BeansTest {
 
 
     // =============== 边界值和异常情况测试 ===============
+    
+
 
 }

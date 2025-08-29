@@ -12,7 +12,7 @@ import org.alwayssuper.protocol.commons.transform.realtimev2016.*;
  */
 public class RealTimeConverterV2016 extends MapSchema<Number, Object> {
     public RealTimeConverterV2016() {
-        super(NumberSchema.BYTE_INT, 1);
+        super(NumberSchema.BYTE_INT, 0);
     }
 
     @Override
