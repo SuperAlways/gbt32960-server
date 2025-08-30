@@ -1,6 +1,6 @@
 package org.alwayssuper.protocol.commons.transform.realtimev2025;
 
-import io.github.yezhihao.protostar.annotation.Field;
+import org.alwayssuper.protostar.annotation.Field;
 import lombok.Data;
 import lombok.ToString;
 import lombok.experimental.Accessors;

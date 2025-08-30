@@ -1,7 +1,7 @@
 package org.alwayssuper.web.config;
 
-import io.github.yezhihao.protostar.annotation.Field;
-import io.github.yezhihao.protostar.annotation.Fs;
+import org.alwayssuper.protostar.annotation.Field;
+import org.alwayssuper.protostar.annotation.Fs;
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Contact;
 import io.swagger.v3.oas.models.info.Info;

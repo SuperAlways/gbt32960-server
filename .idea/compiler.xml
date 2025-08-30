@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="GBT32960-netmc" />
+        <module name="GBT32960-protostar" />
         <module name="GBT32960-protocol" />
         <module name="commons" />
         <module name="GBT32960-server" />
@@ -17,6 +18,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="GBT32960-netmc" options="-parameters" />
       <module name="GBT32960-protocol" options="-parameters" />
+      <module name="GBT32960-protostar" options="-parameters" />
       <module name="GBT32960-server" options="-parameters" />
       <module name="commons" options="-parameters" />
     </option>

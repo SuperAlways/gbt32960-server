@@ -1,7 +1,7 @@
 package org.alwayssuper.protocol.commons;
 
-import io.github.yezhihao.protostar.annotation.Message;
-import io.github.yezhihao.protostar.util.ClassUtils;
+import org.alwayssuper.protostar.annotation.Message;
+import org.alwayssuper.protostar.util.ClassUtils;
 import org.alwayssuper.protocol.basics.GBTMessage;
 
 import java.lang.reflect.Field;

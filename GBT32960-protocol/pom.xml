@@ -56,9 +56,9 @@
             <artifactId>netty-handler</artifactId>
         </dependency>
         <dependency>
-            <groupId>io.github.yezhihao</groupId>
-            <artifactId>protostar</artifactId>
-            <version>4.0.3</version>
+            <groupId>org.alwayssuper</groupId>
+            <artifactId>GBT32960-protostar</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
         </dependency>
         <dependency>
             <groupId>org.alwayssuper</groupId>

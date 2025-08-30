@@ -1,6 +1,6 @@
 package org.alwayssuper.protocol;
 
-import io.github.yezhihao.protostar.ProtostarUtil;
+import org.alwayssuper.protostar.ProtostarUtil;
 import org.alwayssuper.protocol.basics.GBTMessage;
 import org.alwayssuper.protocol.gbt32960.*;
 

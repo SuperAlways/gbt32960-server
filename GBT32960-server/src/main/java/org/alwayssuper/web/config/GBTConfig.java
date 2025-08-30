@@ -1,6 +1,6 @@
 package org.alwayssuper.web.config;
 
-import io.github.yezhihao.protostar.SchemaManager;
+import org.alwayssuper.protostar.SchemaManager;
 import org.alwayssuper.commons.spring.SSEService;
 import org.alwayssuper.netmc.NettyConfig;
 import org.alwayssuper.netmc.Server;

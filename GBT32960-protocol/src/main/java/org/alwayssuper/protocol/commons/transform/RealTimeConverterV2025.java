@@ -1,8 +1,8 @@
 package org.alwayssuper.protocol.commons.transform;
 
-import io.github.yezhihao.protostar.PrepareLoadStrategy;
-import io.github.yezhihao.protostar.schema.MapSchema;
-import io.github.yezhihao.protostar.schema.NumberSchema;
+import org.alwayssuper.protostar.PrepareLoadStrategy;
+import org.alwayssuper.protostar.schema.MapSchema;
+import org.alwayssuper.protostar.schema.NumberSchema;
 import org.alwayssuper.protocol.commons.transform.realtimev2025.*;
 
 /**

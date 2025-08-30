@@ -20,6 +20,7 @@
         <module>GBT32960-protocol</module>
         <module>GBT32960-server</module>
         <module>GBT32960-netmc</module>
+        <module>GBT32960-protostar</module>
     </modules>
 
     <properties>

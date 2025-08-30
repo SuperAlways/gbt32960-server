@@ -3,7 +3,7 @@ package org.alwayssuper.protocol.basics;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import org.alwayssuper.netmc.core.model.Message;
 import org.alwayssuper.netmc.session.Session;
-import io.github.yezhihao.protostar.annotation.Field;
+import org.alwayssuper.protostar.annotation.Field;
 import io.netty.buffer.ByteBuf;
 import lombok.Data;
 import lombok.ToString;
@@ -68,7 +68,7 @@ public class GBTMessage implements Message {
     }
 
     public static int reflectMessageId(Class<?> clazz) {
-        io.github.yezhihao.protostar.annotation.Message messageType = clazz.getAnnotation(io.github.yezhihao.protostar.annotation.Message.class);
+        org.alwayssuper.protostar.annotation.Message messageType = clazz.getAnnotation(org.alwayssuper.protostar.annotation.Message.class);
         if (messageType != null && messageType.value().length > 0)
             return messageType.value()[0];
         return 0;
