@@ -9,6 +9,7 @@ D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protost
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\LengthUnitCollectionField.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\LengthUnitField.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\MapField.java
+D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\MultiMapField.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\TotalArrayObjectField.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\TotalArrayPrimitiveField.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\field\TotalCollectionField.java
@@ -20,6 +21,7 @@ D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protost
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\BufferSchema.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\DateTimeSchema.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\MapSchema.java
+D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\MultiMapSchema.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\NumberPSchema.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\NumberSchema.java
 D:\work\GBT32960-server\GBT32960-protostar\src\main\java\org\alwayssuper\protostar\schema\RuntimeSchema.java

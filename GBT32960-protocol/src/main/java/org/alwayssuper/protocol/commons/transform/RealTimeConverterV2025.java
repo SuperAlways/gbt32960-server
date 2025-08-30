@@ -1,18 +1,19 @@
 package org.alwayssuper.protocol.commons.transform;
 
 import org.alwayssuper.protostar.PrepareLoadStrategy;
-import org.alwayssuper.protostar.schema.MapSchema;
+import org.alwayssuper.protostar.schema.MultiMapSchema;
 import org.alwayssuper.protostar.schema.NumberSchema;
 import org.alwayssuper.protocol.commons.transform.realtimev2025.*;
 
 /**
  * 2025版实时消息上报转化器
  * 基于GB/T 32960.3-2025标准和AICoding报文规则文档
+ * 适用于key后面直接跟value对象的GBT32960协议格式
  * @author alwaysSuper
  */
-public class RealTimeConverterV2025 extends MapSchema<Number, Object> {
+public class RealTimeConverterV2025 extends MultiMapSchema<Number, Object> {
     public RealTimeConverterV2025() {
-        super(NumberSchema.BYTE_INT, 0);
+        super(NumberSchema.BYTE_INT);
     }
 
     @Override

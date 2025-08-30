@@ -1,4 +1,5 @@
 org\alwayssuper\protocol\commons\transform\RealTimeTypeV2025.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryTemperatureData$ProbeTemperature.class
 org\alwayssuper\protocol\commons\EncryptionType.class
 org\alwayssuper\protocol\commons\GBTRequestType.class
 org\alwayssuper\protocol\gbt32960\G01.class
@@ -22,14 +23,17 @@ org\alwayssuper\protocol\commons\transform\realtimev2016\VehiclePosition.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\FuelCellStackData$CoolantOutletTemperature.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\SupercapacitorData$TemperatureValue.class
 org\alwayssuper\protocol\codec\GBTMessageEncoder.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryTemperatureData$ChargeableSubsystemTemperature.class
 org\alwayssuper\protocol\gbt32960\G02.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\BatteryPackVoltageData$BatteryPackVoltageInfo.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryVoltageData$ChargeableSubsystemElectric.class
 org\alwayssuper\protocol\commons\transform\realtimev2016\DriveMotor.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\SupercapacitorData.class
 org\alwayssuper\protocol\commons\transform\RealTimeConverterV2025.class
 org\alwayssuper\protocol\commons\GBTResponseType.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\DriveMotorData$DriveMotorInfo.class
 org\alwayssuper\protocol\codec\GBTMessageDecoder.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryTemperatureData.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\SupercapacitorData$SupercapacitorCellVoltage.class
 org\alwayssuper\protocol\gbt32960\G01$BmsPackCountEntry.class
 org\alwayssuper\protocol\commons\JTUtils.class
@@ -48,7 +52,9 @@ org\alwayssuper\protocol\gbt32960\G04.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\BatteryPackVoltageData.class
 org\alwayssuper\protocol\codec\GBTMessageAdapter.class
 org\alwayssuper\protocol\commons\transform\realtimev2016\FuelCellData.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryVoltageData$BatteryVoltage.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\BatteryPackVoltageData$ParallelUnitVoltage.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\Vehicle.class
 org\alwayssuper\protocol\commons\transform\realtimev2025\BatteryTemperatureData$BatteryPackTempInfo.class
+org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryVoltageData.class
 org\alwayssuper\protocol\commons\transform\realtimev2016\DriveMotor$MotorInfo.class

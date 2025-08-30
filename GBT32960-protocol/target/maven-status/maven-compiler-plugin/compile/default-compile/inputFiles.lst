@@ -12,6 +12,8 @@ D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2016.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\RealTimeTypeV2025.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\AlarmData.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryTemperatureData.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\BatteryVoltageData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\DriveMotor.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\EngineData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2016\ExtremeData.java

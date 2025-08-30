@@ -17,6 +17,7 @@ org\alwayssuper\protostar\schema\ArraySchema$FloatArray.class
 org\alwayssuper\protostar\field\LengthUnitField.class
 org\alwayssuper\protostar\schema\DateTimeSchema$Time3.class
 org\alwayssuper\protostar\schema\NumberSchema$QWORD2Double.class
+org\alwayssuper\protostar\schema\MultiMapSchema.class
 org\alwayssuper\protostar\schema\NumberSchema$BOOL.class
 org\alwayssuper\protostar\schema\NumberPSchema$DWORD2Long.class
 org\alwayssuper\protostar\schema\NumberSchema$DWORD2LongLE.class
@@ -55,6 +56,7 @@ org\alwayssuper\protostar\schema\ArraySchema.class
 org\alwayssuper\protostar\schema\NumberSchema$MEDIUM2IntLE.class
 org\alwayssuper\protostar\field\ExpressionLengthField.class
 org\alwayssuper\protostar\schema\NumberSchema$DWORD2Long.class
+org\alwayssuper\protostar\field\MultiMapField.class
 org\alwayssuper\protostar\schema\ArraySchema$ByteArray.class
 org\alwayssuper\protostar\schema\NumberPSchema.class
 org\alwayssuper\protostar\field\LengthUnitCollectionField.class

@@ -224,7 +224,11 @@ public class SchemaRegistry {
         if (Collection.class.isAssignableFrom(typeClass)) {
             return new CollectionField(schema);
         } else if (Map.class.isAssignableFrom(typeClass)) {
-            return new MapField((MapSchema) schema, typeClass);
+            if (schema instanceof MultiMapSchema) {
+                return new MultiMapField((MultiMapSchema) schema, typeClass);
+            } else {
+                return new MapField((MapSchema) schema, typeClass);
+            }
         }
         return (BasicField) schema;
     }
