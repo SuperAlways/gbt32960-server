@@ -31,6 +31,8 @@ public class RealTimeConverterV2025 extends MultiMapSchema<Number, Object> {
                 .addSchema(RealTimeTypeV2025.动力蓄电池温度数据, BatteryTemperatureData.class)        // 0x08
                 .addSchema(RealTimeTypeV2025.燃料电池电堆数据, FuelCellStackData.class)               // 0x30
                 .addSchema(RealTimeTypeV2025.超级电容器数据, SupercapacitorData.class)               // 0x31
-                .addSchema(RealTimeTypeV2025.超级电容器极值数据, SupercapacitorExtremeData.class);     // 0x32
+                .addSchema(RealTimeTypeV2025.超级电容器极值数据, SupercapacitorExtremeData.class)      // 0x32
+                // 签名数据 (2025版新增)
+                .addSchema(RealTimeTypeV2025.签名数据开始标识, SignatureData.class);                 // 0xFF
     }
 }

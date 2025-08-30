@@ -27,6 +27,7 @@ D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\EngineData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\FuelCellEngineData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\FuelCellStackData.java
+D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\SignatureData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\SupercapacitorData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\SupercapacitorExtremeData.java
 D:\work\GBT32960-server\GBT32960-protocol\src\main\java\org\alwayssuper\protocol\commons\transform\realtimev2025\Vehicle.java

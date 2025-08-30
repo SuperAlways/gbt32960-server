@@ -136,3 +136,83 @@
 [WARN] 09:14:05.064 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51194
 [INFO] 09:14:05.065 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51194
 [INFO] 09:14:10.064 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61555
+[WARN] 09:17:10.077 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61555
+[INFO] 09:17:10.078 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61555
+[INFO] 09:17:15.081 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61624
+[WARN] 09:20:15.085 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61624
+[INFO] 09:20:15.087 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61624
+[INFO] 09:20:20.104 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61705
+[WARN] 09:23:20.120 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61705
+[INFO] 09:23:20.121 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61705
+[INFO] 09:23:25.127 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61799
+[WARN] 09:26:25.134 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61799
+[INFO] 09:26:25.135 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61799
+[INFO] 09:26:30.169 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61894
+[WARN] 09:29:30.175 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61894
+[INFO] 09:29:30.176 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61894
+[INFO] 09:29:35.190 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62027
+[WARN] 09:32:35.195 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62027
+[INFO] 09:32:35.196 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62027
+[INFO] 09:32:40.205 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62164
+[WARN] 09:35:40.210 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62164
+[INFO] 09:35:40.211 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62164
+[INFO] 09:35:45.227 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62259
+[INFO] 09:36:16.139 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62259
+[WARN] 09:36:16.143 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 09:36:24.091 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 29856 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 09:36:24.100 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 09:36:24.860 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 09:36:25.455 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 09:36:25.470 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 09:36:25.472 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 09:36:25.472 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 09:36:25.541 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 09:36:25.541 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1397 ms
+[WARN] 09:36:25.971 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 09:36:26.149 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 09:36:26.150 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62282
+[INFO] 09:36:26.611 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 09:36:26.623 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 09:36:26.633 [main] web.GBT32960Application[56]Started GBT32960Application in 2.889 seconds (process running for 3.846)
+[INFO] 09:36:26.637 [main] web.GBT32960Application[21]***Spring 启动成功***
+[WARN] 09:39:26.163 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62282
+[INFO] 09:39:26.172 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62282
+[INFO] 09:39:31.187 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62450
+[WARN] 09:42:31.192 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62450
+[INFO] 09:42:31.193 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62450
+[INFO] 09:42:36.211 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62563
+[WARN] 09:45:36.226 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62563
+[INFO] 09:45:36.227 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62563
+[INFO] 09:45:41.241 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62693
+[WARN] 09:48:41.254 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62693
+[INFO] 09:48:41.255 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62693
+[INFO] 09:48:46.261 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62848
+[WARN] 09:51:46.266 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62848
+[INFO] 09:51:46.266 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62848
+[INFO] 09:51:51.275 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63039
+[WARN] 09:54:51.291 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63039
+[INFO] 09:54:51.294 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63039
+[INFO] 09:54:56.311 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63245
+[WARN] 09:57:56.317 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63245
+[INFO] 09:57:56.319 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63245
+[INFO] 09:58:01.329 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63385
+[WARN] 10:01:01.339 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63385
+[INFO] 10:01:01.340 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63385
+[INFO] 10:01:06.355 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63458
+[INFO] 10:01:41.503 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63458
+[WARN] 10:01:48.353 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 10:46:00.119 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 16360 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 10:46:00.126 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 10:46:00.891 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 10:46:01.392 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 10:46:01.409 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 10:46:01.411 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 10:46:01.411 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 10:46:01.485 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 10:46:01.485 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1325 ms
+[WARN] 10:46:01.818 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 10:46:01.978 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 10:46:02.399 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 10:46:02.408 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 10:46:02.417 [main] web.GBT32960Application[56]Started GBT32960Application in 2.628 seconds (process running for 3.622)
+[INFO] 10:46:02.420 [main] web.GBT32960Application[21]***Spring 启动成功***

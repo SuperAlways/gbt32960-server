@@ -9,6 +9,7 @@ import org.alwayssuper.protocol.basics.GBTMessage;
 import org.alwayssuper.protocol.commons.GBTRequestType;
 
 import java.time.LocalDateTime;
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -80,6 +81,125 @@ public class G01 extends GBTMessage {
     // 通过bmsPackCounts列表长度返回bmsCount
     public int getBmsCount() {
         return bmsPackCounts == null ? 0 : bmsPackCounts.size();
+    }
+
+    /**
+     * 获取2016版本可充电储能系统编码列表的准确个体值
+     * @return 可充电储能系统编码数组，如果为null或空返回空数组
+     */
+    public String[] getSubsysCodesArray() {
+        if (subsysCodes == null || subsysCodes.isEmpty() || subsysCodeLen == 0) {
+            return new String[0];
+        }
+        
+        // 按照编码长度分割字符串
+        String[] codes = new String[subsysCount];
+        for (int i = 0; i < subsysCount && i * subsysCodeLen < subsysCodes.length(); i++) {
+            int start = i * subsysCodeLen;
+            int end = Math.min(start + subsysCodeLen, subsysCodes.length());
+            codes[i] = subsysCodes.substring(start, end).trim();
+        }
+        return codes;
+    }
+
+    /**
+     * 设置2016版本可充电储能系统编码列表
+     * @param codes 编码数组
+     */
+    public void setSubsysCodesArray(String[] codes) {
+        if (codes == null || codes.length == 0) {
+            this.subsysCount = 0;
+            this.subsysCodeLen = 0;
+            this.subsysCodes = "";
+            return;
+        }
+        
+        this.subsysCount = codes.length;
+        // 计算最大编码长度
+        int maxLen = 0;
+        for (String code : codes) {
+            if (code != null && code.length() > maxLen) {
+                maxLen = code.length();
+            }
+        }
+        this.subsysCodeLen = maxLen;
+        
+        // 拼接所有编码，不足长度的用空格补齐
+        StringBuilder sb = new StringBuilder();
+        for (String code : codes) {
+            if (code == null) code = "";
+            sb.append(String.format("%-" + subsysCodeLen + "s", code));
+        }
+        this.subsysCodes = sb.toString();
+    }
+
+    /**
+     * 获取2025版本动力蓄电池包编码列表的准确个体值
+     * @return 动力蓄电池包编码数组，如果为null或空返回空数组
+     */
+    public String[] getBatteryPackEncodingsArray() {
+        if (batteryPackEncodings == null || batteryPackEncodings.isEmpty()) {
+            return new String[0];
+        }
+        
+        return batteryPackEncodings.stream()
+                .map(BatteryPackEncoding::getBatteryPackCode)
+                .filter(code -> code != null && !code.trim().isEmpty())
+                .toArray(String[]::new);
+    }
+
+    /**
+     * 设置2025版本动力蓄电池包编码列表
+     * @param codes 编码数组
+     */
+    public void setBatteryPackEncodingsArray(String[] codes) {
+        if (codes == null || codes.length == 0) {
+            this.batteryPackEncodings = new ArrayList<>();
+            return;
+        }
+        
+        this.batteryPackEncodings = new ArrayList<>();
+        for (String code : codes) {
+            if (code != null && !code.trim().isEmpty()) {
+                BatteryPackEncoding encoding = new BatteryPackEncoding();
+                encoding.setBatteryPackCode(code.trim());
+                this.batteryPackEncodings.add(encoding);
+            }
+        }
+    }
+
+    /**
+     * 获取2025版本BMS对应的动力蓄电池包个数数组
+     * @return BMS对应的动力蓄电池包个数数组，如果为null或空返回空数组
+     */
+    public int[] getBmsPackCountsArray() {
+        if (bmsPackCounts == null || bmsPackCounts.isEmpty()) {
+            return new int[0];
+        }
+        
+        return bmsPackCounts.stream()
+                .mapToInt(BmsPackCountEntry::getBatteryPackCount)
+                .toArray();
+    }
+
+    /**
+     * 设置2025版本BMS对应的动力蓄电池包个数数组
+     * @param counts BMS对应的动力蓄电池包个数数组
+     */
+    public void setBmsPackCountsArray(int[] counts) {
+        if (counts == null || counts.length == 0) {
+            this.bmsPackCounts = new ArrayList<>();
+            return;
+        }
+        
+        this.bmsPackCounts = new ArrayList<>();
+        for (int count : counts) {
+            if (count >= 0) {
+                BmsPackCountEntry entry = new BmsPackCountEntry();
+                entry.setBatteryPackCount(count);
+                this.bmsPackCounts.add(entry);
+            }
+        }
     }
 
     @Override

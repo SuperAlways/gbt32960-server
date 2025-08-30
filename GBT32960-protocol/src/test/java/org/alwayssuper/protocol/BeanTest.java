@@ -16,7 +16,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
  * GBT32960协议单元测试类
- * 基于JT808 BeanTest结构设计
  * @author alwayssuper
  */
 public class BeanTest {

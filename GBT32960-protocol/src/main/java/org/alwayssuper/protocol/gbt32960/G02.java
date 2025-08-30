@@ -26,10 +26,13 @@ public class G02 extends GBTMessage {
     @Field(converter = RealTimeConverterV2016.class, desc = "实时信息上报2016版", version = 0)
     @Field(converter = RealTimeConverterV2025.class, desc = "实时信息上报2025版", version = 1)
     private Map<Integer, Object> realTimeData;
-    @Field(length = 1, desc = "签名类型:0x01:数据经过 SM2算法加密;0x02:数据经过 RSA 算法加密;0x03:数据经过 ECC算法加密;其他预留", version = 1)
-    private byte signatureType;
-    @Field(lengthUnit = 2, desc = "签名R值:签名实际R值(由lengthUnit判定的前两个字节确定签名数据R值长度)", version = 1)
-    private byte[] rValue;
-    @Field(lengthUnit = 2, desc = "签名S值:签名实际S值(由lengthUnit判定的前两个字节确定签名数据S值长度)", version = 1)
-    private byte[] sValue;
+    
+    /*
+     * 注意：签名数据字段已迁移到SignatureData类中 (0xFF类型)
+     * 在2025版本中，签名数据作为realTimeData的一部分，通过RealTimeConverterV2025处理
+     * 包含以下字段：
+     * - signatureType: 签名类型 (SM2/RSA/ECC)
+     * - rValue: 签名R值 
+     * - sValue: 签名S值
+     */
 }

@@ -11,7 +11,6 @@ import java.nio.charset.StandardCharsets;
 
 /**
  * GBT32960 HEX数据单元测试类
- * 参考JT808的TestHex设计，基于预定义HEX数据文件进行批量测试
  * @author alwaysSuper
  */
 public class TestHex {
