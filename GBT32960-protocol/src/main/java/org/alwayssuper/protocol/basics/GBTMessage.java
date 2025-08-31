@@ -36,8 +36,6 @@ public class GBTMessage implements Message {
     /** bcc校验 */
     protected boolean verified = true;
 
-    /** 是否为应答报文 */
-    protected boolean isResponse = false;
 
     /** 协议版本 */
     protected int protocolVersion;
@@ -74,10 +72,4 @@ public class GBTMessage implements Message {
         return 0;
     }
 
-    public void setIsResponse(boolean isResponse){
-        this.isResponse = isResponse;
-    }
-    public boolean getIsResponse(){
-        return this.isResponse;
-    }
 }

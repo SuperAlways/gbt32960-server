@@ -97,7 +97,6 @@ public class GBTHandlerInterceptor implements HandlerInterceptor<GBTMessage> {
         response.copyBy(request);
         response.setResponseType(responseType);
         response.setSendTime(LocalDateTime.now());
-        response.setIsResponse(true);
 
         return response;
     }

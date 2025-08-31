@@ -3,6 +3,7 @@ package org.alwayssuper.protocol.codec;
 import org.alwayssuper.netmc.codec.MessageDecoder;
 import org.alwayssuper.netmc.codec.MessageEncoder;
 import org.alwayssuper.netmc.session.Session;
+import org.alwayssuper.protocol.commons.GBTResponseType;
 import org.alwayssuper.protostar.SchemaManager;
 import org.alwayssuper.protostar.util.Explain;
 import io.netty.buffer.ByteBuf;
@@ -68,7 +69,7 @@ public class GBTMessageAdapter  implements MessageEncoder<GBTMessage>, MessageDe
 
     public void encodeLog(Session session, GBTMessage message, ByteBuf output) {
         if (log.isInfoEnabled()){
-            if(message.getIsResponse() == true){
+            if(message.getResponseType() != GBTResponseType.命令 ){
                 log.info("{}\n>>>>>-消息应答：{},hex[{}]", session, message, ByteBufUtil.hexDump(output));
             }else {
                 log.info("{}\n>>>>>-指令下行：{},hex[{}]", session, message, ByteBufUtil.hexDump(output));

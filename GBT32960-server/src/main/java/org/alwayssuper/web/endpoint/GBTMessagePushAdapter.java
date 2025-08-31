@@ -10,6 +10,7 @@ import org.alwayssuper.protocol.basics.GBTMessage;
 import org.alwayssuper.protocol.codec.GBTMessageAdapter;
 import org.alwayssuper.protocol.codec.GBTMessageDecoder;
 import org.alwayssuper.protocol.codec.GBTMessageEncoder;
+import org.alwayssuper.protocol.commons.GBTResponseType;
 import org.alwayssuper.protocol.commons.MessageId;
 
 /**
@@ -29,10 +30,10 @@ public class GBTMessagePushAdapter extends GBTMessageAdapter {
         int messageId = message.getMessageId();
         String data = MessageId.getName(messageId) + JsonUtils.toJson(message) + ",hex:" + ByteBufUtil.hexDump(output, 0, output.writerIndex());
         sseService.send(message.getClientId(), data);
-        if(message.getIsResponse() == true){
-            log.info("{}\n>>>>>-消息应答：{}", session, data);
+        if(message.getResponseType() != GBTResponseType.命令){
+            log.info("{}\n>>>>>-平台消息应答：{}", session, data);
         }else {
-            log.info("{}\n>>>>>-指令下行：{}", session, data);
+            log.info("{}\n>>>>>-平台指令下行：{}", session, data);
         }
     }
 
@@ -42,7 +43,11 @@ public class GBTMessagePushAdapter extends GBTMessageAdapter {
             int messageId = message.getMessageId();
             String data = MessageId.getName(messageId) + JsonUtils.toJson(message) + ",hex:" + ByteBufUtil.hexDump(input, 0, input.writerIndex());
             sseService.send(message.getClientId(), data);
-            log.info("{}\n<<<<<-{}", session, data);
+            if(message.getResponseType() != GBTResponseType.命令){
+                log.info("{}\n>>>>>-设备消息应答：{}", session, data);
+            }else {
+                log.info("{}\n>>>>>-设备消息上行：{}", session, data);
+            }
 
             if (!message.isVerified())
                 log.error("<<<<<校验码错误session={},payload={}", session, data);

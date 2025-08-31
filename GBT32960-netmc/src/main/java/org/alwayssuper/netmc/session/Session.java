@@ -271,14 +271,16 @@ public class Session {
         if (Response.class.isAssignableFrom(responseClass)) {
             return className + '.' + request.getSerialNo();
         }
-        return className;
+        // 因为GBT32960中统一使用CommonResponse作为responseClass，为防止不同类型消息同期下方造成的混淆，特加入Message的MessageId进行标识
+        return className + '.' + request.getMessageId() ;
     }
 
-    private static String responseKey(Object response) {
+    private static String responseKey(Message response) {
         String className = response.getClass().getName();
         if (response instanceof Response resp) {
             return className + '.' + resp.getResponseSerialNo();
         }
-        return className;
+        // 因为GBT32960中统一使用CommonResponse作为responseClass，为防止不同类型消息同期下方造成的混淆，特加入Message的MessageId进行标识
+        return className+ '.' + response.getMessageId();
     }
 }

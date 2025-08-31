@@ -49,7 +49,7 @@ public class GBTMessageEncoder {
         Schema bodySchema;
 
         //处理32960协议消息应答时，下发应答的消息类型和服务器收到的需被应答的消息的消息类型相同的问题
-        if(message.getIsResponse() == true ){
+        if(message.getResponseType() != GBTResponseType.命令 ){
             bodySchema = schemaManager.getRuntimeSchema(GBTRequestType.应答标识, version);
         }else {
             bodySchema = schemaManager.getRuntimeSchema(message.getMessageId(), version);

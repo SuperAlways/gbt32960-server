@@ -6,9 +6,7 @@ import org.alwayssuper.netmc.core.annotation.Endpoint;
 import org.alwayssuper.netmc.core.annotation.Mapping;
 import org.alwayssuper.netmc.session.Session;
 import org.alwayssuper.protocol.commons.GBTRequestType;
-import org.alwayssuper.protocol.gbt32960.G01;
-import org.alwayssuper.protocol.gbt32960.G02;
-import org.alwayssuper.protocol.gbt32960.G04;
+import org.alwayssuper.protocol.gbt32960.*;
 import org.alwayssuper.web.model.entity.DeviceDO;
 import org.alwayssuper.web.model.enums.SessionKey;
 import org.springframework.stereotype.Component;
@@ -48,5 +46,10 @@ public class GBT32960Endpoint {
     public void G04(G04 message, Session session) {
         // 不在这里立即断开连接，由拦截器在应答发送后延迟断开
         log.info("{}车辆登出消息处理完成，等待应答发送后断开连接", session);
+    }
+
+    @Mapping(types = GBTRequestType.数据单元加密密钥交换, desc = "数据单元加密密钥交换")
+    public void G0B(CommonResponse message, Session session) {
+        session.response(message);
     }
 }

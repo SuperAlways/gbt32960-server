@@ -1,5 +1,8 @@
 package org.alwayssuper.protocol.codec;
 
+import org.alwayssuper.protocol.commons.GBTRequestType;
+import org.alwayssuper.protocol.commons.GBTResponseType;
+import org.alwayssuper.protostar.Schema;
 import org.alwayssuper.protostar.SchemaManager;
 import org.alwayssuper.protostar.schema.RuntimeSchema;
 import org.alwayssuper.protostar.util.ArrayMap;
@@ -43,12 +46,21 @@ public class GBTMessageDecoder {
         version = versionType.getValue();
         boolean verified = verify(input);
         int messageId =  input.getUnsignedByte(2);
+        int responseType = input.getUnsignedByte(3);
         int headLen = JTUtils.headerLength(version);
         //算上两个字节的分隔符
         headLen += 2;
 
         RuntimeSchema<GBTMessage> headSchema = headerSchemaMap.get(version);
-        RuntimeSchema<GBTMessage> bodySchema = schemaManager.getRuntimeSchema(messageId, version);
+        RuntimeSchema<GBTMessage> bodySchema;
+
+        //处理32960协议消息指令下发后设备的应答时，下发应答的消息类型和服务器收到的需被应答的消息的消息类型相同的问题
+        if(responseType != GBTResponseType.命令 ){
+            bodySchema = schemaManager.getRuntimeSchema(GBTRequestType.应答标识, version);
+        }else {
+            bodySchema = schemaManager.getRuntimeSchema(messageId, version);
+        }
+
         GBTMessage message;
         if (bodySchema == null)
             message = new GBTMessage();
