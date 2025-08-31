@@ -33,14 +33,5 @@ public class G03 extends GBTMessage {
     @Field(converter = RealTimeConverterV2016.class, desc = "实时信息上报2016版", version = 0)
     @Field(converter = RealTimeConverterV2025.class, desc = "实时信息上报2025版", version = 1)
     private Map<Integer, Object> realTimeData;
-    
-    // 2025版新增数字签名字段
-    @Field(length = 1, desc = "签名类型:0x01:数据经过SM2算法加密;0x02:数据经过RSA算法加密;0x03:数据经过ECC算法加密;其他预留", version = 1)
-    private byte signatureType;
-    
-    @Field(lengthUnit = 2, desc = "签名R值:签名实际R值(由lengthUnit判定的前两个字节确定签名数据R值长度)", version = 1)
-    private byte[] rValue;
-    
-    @Field(lengthUnit = 2, desc = "签名S值:签名实际S值(由lengthUnit判定的前两个字节确定签名数据S值长度)", version = 1)
-    private byte[] sValue;
+
 }

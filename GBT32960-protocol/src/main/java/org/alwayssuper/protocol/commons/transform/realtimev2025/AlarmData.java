@@ -26,25 +26,25 @@ public class AlarmData {
     private int batteryFaultCount;
     
     @Field(totalUnit = 1, desc = "可充电储能装置故障代码列表")
-    private List<Integer> batteryFaultCodes;
+    private int[] batteryFaultCodes;
     
     // 驱动电机故障总数N2:0~253(由motorFaultCodes的totalUnit获取)
     private int motorFaultCount;
     
     @Field(totalUnit = 1, desc = "驱动电机故障代码列表")
-    private List<Integer> motorFaultCodes;
+    private int[] motorFaultCodes;
     
     // 发动机故障总数N3:0~253(由engineFaultCodes的totalUnit获取)
     private int engineFaultCount;
     
     @Field(totalUnit = 1, desc = "发动机故障代码列表")
-    private List<Integer> engineFaultCodes;
+    private int[] engineFaultCodes;
     
     // 其他故障总数N4:0~253(由otherFaultCodes的totalUnit获取)
     private int otherFaultCount;
     
     @Field(totalUnit = 1, desc = "其他故障代码列表")
-    private List<Integer> otherFaultCodes;
+    private int[] otherFaultCodes;
     
     // 通用报警故障总数N5:0~253(由generalAlarmFaultLevels的totalUnit获取)
     private int generalAlarmFaultCount;
@@ -95,19 +95,19 @@ public class AlarmData {
     
     // 通过各个故障代码列表长度返回对应的故障总数
     public int getBatteryFaultCount() {
-        return batteryFaultCodes == null ? 0 : batteryFaultCodes.size();
+        return batteryFaultCodes == null ? 0 : batteryFaultCodes.length;
     }
     
     public int getMotorFaultCount() {
-        return motorFaultCodes == null ? 0 : motorFaultCodes.size();
+        return motorFaultCodes == null ? 0 : motorFaultCodes.length;
     }
     
     public int getEngineFaultCount() {
-        return engineFaultCodes == null ? 0 : engineFaultCodes.size();
+        return engineFaultCodes == null ? 0 : engineFaultCodes.length;
     }
-    
+
     public int getOtherFaultCount() {
-        return otherFaultCodes == null ? 0 : otherFaultCodes.size();
+        return otherFaultCodes == null ? 0 : otherFaultCodes.length;
     }
     
     public int getGeneralAlarmFaultCount() {

@@ -46,6 +46,63 @@ public class BatteryTemperatureData {
     public static class BatteryTemperatureValue {
         @Field(length = 1, desc = "温度探针检测到的温度值:有效值范围0~250(偏移40℃,-40℃~+210℃),精度1℃")
         private int temperatureValue;
+        
+        // ==================== 传输值与真实值转换方法 ====================
+        
+        /**
+         * 获取温度值 (℃)
+         * @return 温度，精度1℃，异常返回-999，无效返回-1000
+         */
+        public int getTemperature() {
+            if (temperatureValue == 0xFE) return -999; // 异常
+            if (temperatureValue == 0xFF) return -1000; // 无效
+            return temperatureValue - 40; // (传输值-40) = 值(℃)，支持负值
+        }
+        
+        /**
+         * 设置温度值 (℃)
+         * @param temperature 温度值，范围-40℃~+210℃
+         */
+        public void setTemperature(int temperature) {
+            if (temperature < -40 || temperature > 210) {
+                this.temperatureValue = 0xFF; // 无效值
+            } else {
+                this.temperatureValue = temperature + 40; // (值+40) = 传输值
+            }
+        }
+        
+        /**
+         * 检查温度值是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isTemperatureValid() {
+            return temperatureValue != 0xFE && temperatureValue != 0xFF;
+        }
+        
+        /**
+         * 获取温度等级描述
+         * @return 温度等级字符串
+         */
+        public String getTemperatureLevelDescription() {
+            if (!isTemperatureValid()) {
+                return temperatureValue == 0xFE ? "异常" : "无效";
+            }
+            
+            int realTemp = getTemperature();
+            if (realTemp < -20) {
+                return "极低温";
+            } else if (realTemp < 0) {
+                return "低温";
+            } else if (realTemp < 25) {
+                return "常温";
+            } else if (realTemp < 45) {
+                return "温热";
+            } else if (realTemp < 60) {
+                return "高温";
+            } else {
+                return "过热";
+            }
+        }
     }
     
     // 通过batteryPackTempInfoList列表长度返回batteryPackCount

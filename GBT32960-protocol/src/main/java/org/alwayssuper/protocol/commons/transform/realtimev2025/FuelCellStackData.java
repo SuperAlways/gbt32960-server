@@ -54,6 +54,158 @@ public class FuelCellStackData {
         public int getCoolantOutletTemperatureProbeCount() {
             return coolantOutletTemperatures == null ? 0 : coolantOutletTemperatures.size();
         }
+        
+        // ==================== 传输值与真实值转换方法 ====================
+        
+        /**
+         * 获取燃料电池电堆电压 (V)
+         * @return 电压，精度0.1V，异常返回-1，无效返回-2
+         */
+        public double getStackVoltage() {
+            if (stackVoltage == 0xFFFE) return -1.0; // 异常
+            if (stackVoltage == 0xFFFF) return -2.0; // 无效
+            return stackVoltage * 0.1; // 传输值×0.1 = 值(V)
+        }
+        
+        /**
+         * 设置燃料电池电堆电压 (V)
+         * @param voltage 电压值，范围0~2000V
+         */
+        public void setStackVoltage(double voltage) {
+            if (voltage < 0 || voltage > 2000.0) {
+                this.stackVoltage = 0xFFFF; // 无效值
+            } else {
+                this.stackVoltage = (int) Math.round(voltage * 10); // 值×10 = 传输值
+            }
+        }
+        
+        /**
+         * 获取燃料电池电堆电流 (A)
+         * @return 电流，精度0.1A，异常返回-1，无效返回-2
+         */
+        public double getStackCurrent() {
+            if (stackCurrent == 0xFFFE) return -1.0; // 异常
+            if (stackCurrent == 0xFFFF) return -2.0; // 无效
+            return stackCurrent * 0.1; // 传输值×0.1 = 值(A)
+        }
+        
+        /**
+         * 设置燃料电池电堆电流 (A)
+         * @param current 电流值，范围0~2000A
+         */
+        public void setStackCurrent(double current) {
+            if (current < 0 || current > 2000.0) {
+                this.stackCurrent = 0xFFFF; // 无效值
+            } else {
+                this.stackCurrent = (int) Math.round(current * 10); // 值×10 = 传输值
+            }
+        }
+        
+        /**
+         * 获取氢气入口压力 (kPa)
+         * @return 压力，精度0.1kPa，异常返回-999，无效返回-1000
+         */
+        public double getHydrogenInletPressure() {
+            if (hydrogenInletPressure == 0xFFFE) return -999.0; // 异常
+            if (hydrogenInletPressure == 0xFFFF) return -1000.0; // 无效
+            return (hydrogenInletPressure - 1000) * 0.1; // (传输值-1000)×0.1 = 值(kPa)，支持负值
+        }
+        
+        /**
+         * 设置氢气入口压力 (kPa)
+         * @param pressure 压力值，范围-100~400kPa
+         */
+        public void setHydrogenInletPressure(double pressure) {
+            if (pressure < -100.0 || pressure > 400.0) {
+                this.hydrogenInletPressure = 0xFFFF; // 无效值
+            } else {
+                this.hydrogenInletPressure = (int) Math.round(pressure * 10 + 1000); // (值×10)+1000 = 传输值
+            }
+        }
+        
+        /**
+         * 获取空气入口压力 (kPa)
+         * @return 压力，精度0.1kPa，异常返回-999，无效返回-1000
+         */
+        public double getAirInletPressure() {
+            if (airInletPressure == 0xFFFE) return -999.0; // 异常
+            if (airInletPressure == 0xFFFF) return -1000.0; // 无效
+            return (airInletPressure - 1000) * 0.1; // (传输值-1000)×0.1 = 值(kPa)，支持负值
+        }
+        
+        /**
+         * 设置空气入口压力 (kPa)
+         * @param pressure 压力值，范围-100~400kPa
+         */
+        public void setAirInletPressure(double pressure) {
+            if (pressure < -100.0 || pressure > 400.0) {
+                this.airInletPressure = 0xFFFF; // 无效值
+            } else {
+                this.airInletPressure = (int) Math.round(pressure * 10 + 1000); // (值×10)+1000 = 传输值
+            }
+        }
+        
+        /**
+         * 获取空气入口温度 (℃)
+         * @return 温度，精度1℃，异常返回-999，无效返回-1000
+         */
+        public int getAirInletTemperature() {
+            if (airInletTemperature == 0xFE) return -999; // 异常
+            if (airInletTemperature == 0xFF) return -1000; // 无效
+            return airInletTemperature - 40; // (传输值-40) = 值(℃)，支持负值
+        }
+        
+        /**
+         * 设置空气入口温度 (℃)
+         * @param temperature 温度值，范围-40℃~+210℃
+         */
+        public void setAirInletTemperature(int temperature) {
+            if (temperature < -40 || temperature > 210) {
+                this.airInletTemperature = 0xFF; // 无效值
+            } else {
+                this.airInletTemperature = temperature + 40; // (值+40) = 传输值
+            }
+        }
+        
+        /**
+         * 检查燃料电池电堆电压是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isStackVoltageValid() {
+            return stackVoltage != 0xFFFE && stackVoltage != 0xFFFF;
+        }
+        
+        /**
+         * 检查燃料电池电堆电流是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isStackCurrentValid() {
+            return stackCurrent != 0xFFFE && stackCurrent != 0xFFFF;
+        }
+        
+        /**
+         * 检查氢气入口压力是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isHydrogenInletPressureValid() {
+            return hydrogenInletPressure != 0xFFFE && hydrogenInletPressure != 0xFFFF;
+        }
+        
+        /**
+         * 检查空气入口压力是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isAirInletPressureValid() {
+            return airInletPressure != 0xFFFE && airInletPressure != 0xFFFF;
+        }
+        
+        /**
+         * 检查空气入口温度是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isAirInletTemperatureValid() {
+            return airInletTemperature != 0xFE && airInletTemperature != 0xFF;
+        }
     }
     
     @Data
@@ -61,7 +213,38 @@ public class FuelCellStackData {
     public static class CoolantOutletTemperature {
         @Field(length = 1, desc = "冷却水出水口温度:有效值范围0~250(偏移40℃,-40℃~+210℃),精度1℃")
         private int temperature;
-
+        
+        // ==================== 传输值与真实值转换方法 ====================
+        
+        /**
+         * 获取冷却水出水口温度 (℃)
+         * @return 温度，精度1℃，异常返回-999，无效返回-1000
+         */
+        public int getTemperature() {
+            if (temperature == 0xFE) return -999; // 异常
+            if (temperature == 0xFF) return -1000; // 无效
+            return temperature - 40; // (传输值-40) = 值(℃)，支持负值
+        }
+        
+        /**
+         * 设置冷却水出水口温度 (℃)
+         * @param temperature 温度值，范围-40℃~+210℃
+         */
+        public void setTemperature(int temperature) {
+            if (temperature < -40 || temperature > 210) {
+                this.temperature = 0xFF; // 无效值
+            } else {
+                this.temperature = temperature + 40; // (值+40) = 传输值
+            }
+        }
+        
+        /**
+         * 检查冷却水出水口温度是否有效
+         * @return true: 有效, false: 异常或无效
+         */
+        public boolean isTemperatureValid() {
+            return temperature != 0xFE && temperature != 0xFF;
+        }
     }
     
     // 通过fuelCellStackList列表长度返回fuelCellStackCount

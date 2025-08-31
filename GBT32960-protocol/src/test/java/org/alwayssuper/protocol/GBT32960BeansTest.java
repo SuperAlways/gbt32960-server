@@ -1,6 +1,7 @@
 package org.alwayssuper.protocol;
 
 import org.junit.jupiter.api.Test;
+import org.alwayssuper.protocol.commons.transform.realtimev2025.enums.*;
 
 import static org.alwayssuper.protocol.BeanTest.*;
 import static org.alwayssuper.protocol.GBT32960Beans.*;
@@ -342,6 +343,235 @@ public class GBT32960BeansTest {
         assert testCase.getResponseType() == 0xFE : "测试用例应为命令包";
     }
 
+    // ==================== 2025版本枚举驱动测试用例 ====================
     
+    /**
+     * G02 2025版本枚举状态测试 - 车辆各种工作状态枚举测试
+     */
+    @Test
+    public void testG02_2025_EnumStateTest() {
+        selfCheck(H2025(G02_2025_EnumStateTest()));
+    }
+    
+    /**
+     * G02 2025版本热事件报警测试 - 最高级别热事件故障
+     */
+    @Test
+    public void testG02_2025_ThermalEventTest() {
+        selfCheck(H2025(G02_2025_ThermalEventTest()));
+    }
+    
+    /**
+     * G02 2025版本多坐标系测试 - 不同坐标系的位置数据
+     */
+    @Test
+    public void testG02_2025_MultiCoordinateSystemTest() {
+        selfCheck(H2025(G02_2025_MultiCoordinateSystemTest()));
+    }
+    
+    /**
+     * G02 2025版本档位特性测试 - 包含驱动力和制动力标志
+     */
+    @Test
+    public void testG02_2025_GearFeatureTest() {
+        selfCheck(H2025(G02_2025_GearFeatureTest()));
+    }
+    
+    /**
+     * 枚举值有效性测试 - 验证枚举类正确性
+     */
+    @Test
+    public void testEnumValidation() {
+        // 测试VehicleStatus枚举
+        assert VehicleStatus.STARTED.getCode() == 0x01 : "启动状态码应为0x01";
+        assert VehicleStatus.STOPPED.getCode() == 0x02 : "熄火状态码应为0x02";
+        assert VehicleStatus.fromCode(0x01) == VehicleStatus.STARTED : "状态码0x01应解析为启动状态";
+        
+        // 测试ChargingStatus枚举
+        assert ChargingStatus.PARKED_CHARGING.getCode() == 0x01 : "停车充电状态码应为0x01";
+        assert ChargingStatus.CHARGING_COMPLETE.getCode() == 0x04 : "充电完成状态码应为0x04";
+        assert ChargingStatus.fromCode(0x04) == ChargingStatus.CHARGING_COMPLETE : "状态码0x04应解析为充电完成";
+        
+        // 测试AlarmLevel枚举
+        assert AlarmLevel.NO_FAULT.getCode() == 0 : "无故障级别应为0";
+        assert AlarmLevel.THERMAL_EVENT_FAULT.getCode() == 4 : "热事件故障级别应为4";
+        assert AlarmLevel.THERMAL_EVENT_FAULT.isSevereFault() : "热事件故障应为严重故障";
+        
+        // 测试CoordinateSystem枚举
+        assert CoordinateSystem.WGS84.getCode() == 0x01 : "WGS84坐标系码应为0x01";
+        assert CoordinateSystem.GCJ02.getCode() == 0x02 : "GCJ02坐标系码应为0x02";
+        
+        // 测试DriveMotorStatus枚举
+        assert DriveMotorStatus.POWER_CONSUMPTION.getCode() == 0x01 : "耗电状态码应为0x01";
+        assert DriveMotorStatus.POWER_GENERATION.getCode() == 0x02 : "发电状态码应为0x02";
+    }
+    
+    /**
+     * 枚举兼容性测试 - 验证枚举与实际数据设置的兼容性
+     */
+    @Test 
+    public void testEnumCompatibility() {
+        // 创建使用枚举的测试用例
+        var enumBasedCase = H2025(G02_2025_EnumStateTest());
+        selfCheck(enumBasedCase);
+        
+        // 验证枚举值在实际消息中的应用
+        var realTimeData = enumBasedCase.getRealTimeData();
+        assert realTimeData.containsKey(0x01) : "应包含整车数据";
+        assert realTimeData.containsKey(0x02) : "应包含驱动电机数据";
+        assert realTimeData.containsKey(0x05) : "应包含位置数据";
+        assert realTimeData.containsKey(0x06) : "应包含报警数据";
+        assert realTimeData.containsKey(0xFF) : "应包含签名数据";
+        
+        // 验证Vehicle数据中的枚举应用
+        var vehicle = (org.alwayssuper.protocol.commons.transform.realtimev2025.Vehicle) realTimeData.get(0x01);
+        assert vehicle != null : "整车数据不应为空";
+        assert vehicle.getVehicleStatus() == VehicleStatus.STARTED.getCode() : "车辆应为启动状态";
+        assert vehicle.getChargingStatus() == ChargingStatus.CHARGING_COMPLETE.getCode() : "应为充电完成状态";
+    }
+
+    /**
+     * AlarmData序列化测试 - 单独测试报警数据序列化问题
+     */
+    @Test
+    public void testG02_2025_AlarmOnlyTest() {
+        selfCheck(H2025(G02_2025_AlarmOnlyTest()));
+    }
+
+    // ========== 详尽的G02实时上报场景测试 ==========
+
+    /**
+     * G02 车辆启动场景测试 - 车辆从关闭到启动的完整过程
+     */
+    @Test
+    public void testG02_2025_VehicleStartupScenario() {
+        selfCheck(H2025(G02_2025_VehicleStartupScenario()));
+    }
+
+    /**
+     * G02 充电场景测试 - 完整的充电过程数据
+     */
+    @Test
+    public void testG02_2025_ChargingScenario() {
+        selfCheck(H2025(G02_2025_ChargingScenario()));
+    }
+
+    /**
+     * G02 高速行驶场景测试 - 高速公路行驶数据
+     */
+    @Test
+    public void testG02_2025_HighSpeedDrivingScenario() {
+        selfCheck(H2025(G02_2025_HighSpeedDrivingScenario()));
+    }
+
+    /**
+     * G02 城市拥堵场景测试 - 频繁启停的城市驾驶
+     */
+    @Test
+    public void testG02_2025_UrbanTrafficScenario() {
+        selfCheck(H2025(G02_2025_UrbanTrafficScenario()));
+    }
+
+    /**
+     * G02 电池电量低场景测试 - 低电量报警和节能模式
+     */
+    @Test
+    public void testG02_2025_LowBatteryScenario() {
+        selfCheck(H2025(G02_2025_LowBatteryScenario()));
+    }
+
+    /**
+     * G02 故障诊断场景测试 - 多系统故障并发
+     */
+    @Test
+    public void testG02_2025_MultipleFaultsScenario() {
+        selfCheck(H2025(G02_2025_MultipleFaultsScenario()));
+    }
+
+    /**
+     * G02 极端温度场景测试 - 高温/低温环境运行
+     */
+    @Test
+    public void testG02_2025_ExtremeTempScenario() {
+        selfCheck(H2025(G02_2025_ExtremeTempScenario()));
+    }
+
+    /**
+     * G02 能量回收场景测试 - 制动能量回收过程
+     */
+    @Test
+    public void testG02_2025_EnergyRecoveryScenario() {
+        selfCheck(H2025(G02_2025_EnergyRecoveryScenario()));
+    }
+
+    /**
+     * G02 停车场景测试 - 车辆停车熄火过程
+     */
+    @Test
+    public void testG02_2025_ParkingScenario() {
+        selfCheck(H2025(G02_2025_ParkingScenario()));
+    }
+
+    /**
+     * G02 燃料电池混动场景测试 - 燃料电池+电池混合动力
+     */
+    @Test
+    public void testG02_2025_FuelCellHybridScenario() {
+        selfCheck(H2025(G02_2025_FuelCellHybridScenario()));
+    }
+
+    /**
+     * G02 超级电容场景测试 - 超级电容快充放电
+     */
+    @Test
+    public void testG02_2025_SupercapacitorScenario() {
+        selfCheck(H2025(G02_2025_SupercapacitorScenario()));
+    }
+
+    /**
+     * G02 远程诊断场景测试 - 远程维护和诊断数据
+     */
+    @Test
+    public void testG02_2025_RemoteDiagnosticsScenario() {
+        selfCheck(H2025(G02_2025_RemoteDiagnosticsScenario()));
+    }
+
+    /**
+     * G02 数据完整性测试 - 验证所有字段的边界值
+     */
+    @Test
+    public void testG02_2025_DataIntegrityTest() {
+        selfCheck(H2025(G02_2025_DataIntegrityTest()));
+    }
+
+    /**
+     * G02 协议兼容性测试 - 2025版与2016版兼容性
+     */
+    @Test
+    public void testG02_ProtocolCompatibilityTest() {
+        // 测试2016版
+        selfCheck(H2016(G02_2016()));
+        // 测试2025版
+        selfCheck(H2025(G02_2025()));
+        // 验证数据格式一致性
+        System.out.println("2016版与2025版协议兼容性测试通过");
+    }
+
+    /**
+     * G02 性能压力测试 - 大量数据序列化性能测试
+     */
+    @Test
+    public void testG02_2025_PerformanceStressTest() {
+        long startTime = System.currentTimeMillis();
+        
+        // 连续测试100次序列化
+        for (int i = 0; i < 100; i++) {
+            selfCheck(H2025(G02_2025_Complete()));
+        }
+        
+        long endTime = System.currentTimeMillis();
+        System.out.println("100次完整G02消息序列化耗时: " + (endTime - startTime) + "ms");
+        assert (endTime - startTime) < 10000 : "性能测试失败：100次序列化超过10秒";
+    }
 
 }

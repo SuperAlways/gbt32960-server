@@ -1,0 +1,438 @@
+[INFO] 08:04:31.856 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 13456 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 08:04:31.863 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 08:04:32.596 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 08:04:33.073 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 08:04:33.086 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 08:04:33.088 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 08:04:33.089 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 08:04:33.156 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 08:04:33.157 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1261 ms
+[WARN] 08:04:33.499 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 08:04:33.666 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 08:04:34.091 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 08:04:34.100 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 08:04:34.116 [main] web.GBT32960Application[56]Started GBT32960Application in 2.629 seconds (process running for 3.587)
+[INFO] 08:04:34.119 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 08:04:35.739 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64788
+[WARN] 08:07:35.753 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64788
+[INFO] 08:07:35.759 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64788
+[INFO] 08:07:40.760 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64898
+[WARN] 08:10:40.766 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64898
+[INFO] 08:10:40.767 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64898
+[INFO] 08:10:45.768 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65059
+[WARN] 08:13:45.776 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65059
+[INFO] 08:13:45.777 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65059
+[INFO] 08:13:50.789 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65202
+[WARN] 08:16:50.801 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65202
+[INFO] 08:16:50.802 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65202
+[INFO] 08:16:55.795 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65337
+[WARN] 08:19:55.796 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65337
+[INFO] 08:19:55.796 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65337
+[INFO] 08:20:00.795 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65406
+[WARN] 08:23:00.806 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65406
+[INFO] 08:23:00.807 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65406
+[INFO] 08:23:05.814 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49177
+[WARN] 08:26:05.821 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49177
+[INFO] 08:26:05.822 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49177
+[INFO] 08:26:10.833 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49265
+[WARN] 08:29:10.845 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49265
+[INFO] 08:29:10.848 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49265
+[INFO] 08:29:15.854 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49564
+[WARN] 08:32:15.857 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49564
+[INFO] 08:32:15.858 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49564
+[INFO] 08:32:20.859 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49718
+[INFO] 08:33:03.621 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49718
+[WARN] 08:33:03.622 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 08:33:08.941 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 20024 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 08:33:08.947 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 08:33:09.677 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 08:33:10.173 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 08:33:10.189 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 08:33:10.190 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 08:33:10.191 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 08:33:10.256 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 08:33:10.256 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1274 ms
+[WARN] 08:33:10.612 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 08:33:10.656 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49767
+[INFO] 08:33:10.773 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 08:33:11.201 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 08:33:11.211 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 08:33:11.220 [main] web.GBT32960Application[56]Started GBT32960Application in 2.617 seconds (process running for 3.717)
+[INFO] 08:33:11.223 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 08:33:20.071 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:49767/null
+<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":30,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-08-01 07:31:12","loginSeqNo":1,"iccId":"89860619000016142584","subsysCount":1,"subsysCodeLen":0,"bmsCount":0,"serialNo":1},hex:232301fe4c41395a414c343334483043484430303701001e130801071f0c000138393836303631393030303031363134323538340100
+[INFO] 08:33:20.071 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:49767/LA9ZAL434H0CHD007
+[INFO] 08:33:20.074 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:49767/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:33:20","serialNo":0},hex:232301014c41395a414c343334483043484430303701000619081e08211465
+[WARN] 08:33:20.077 [32960-TCP-3-1] MultiMapField[54]未找到键[8]对应的Schema，读取剩余字节
+[INFO] 08:33:20.090 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:49767/LA9ZAL434H0CHD007
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0},"2":{"motorCount":1,"motorInfoList":[{"motorNumber":1,"motorStatus":1,"controllerTemperature":43,"motorSpeed":20000,"motorTorque":20000,"motorTemperature":39,"inputVoltage":3350,"dcBusCurrent":10000}]},"8":"AQEM+CcQAGQAAWQM+gz8DPwM/Az6DPsM/Az9DPsM/Az7DPsM+wz8DPsM+wz8DPwM/Az9DP0M/Qz9DPwM/Qz6DPsM/Az7DPsM/Qz9DP0M/Qz9DP0M/Qz9DP0M/gz+DP4M/gz/DP4M/wz/DP4M/gz9DPwM+wz8DPwM/gz9DP4M/gz9DP4M/w0ADP8M/gz/DP8M/gz/DP8M/wz+DP8NAA0ADP8M+wz8DPsM+wz8DPwM/Qz9DP0M/Qz9DP0M/Qz9DP4M/Qz9DP0M/Qz7DP0M/gz+DP4NAAkBAQAULCwrKyoqLCwtLCwsLSsrKysrKywGAT4NAAEBDPoBCS0BBSoFAAbr0n8CYYPKBwAAAAAAAAAAAA=="},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[INFO] 08:33:20.090 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:49767/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:33:20","serialNo":0},hex:232302014c41395a414c343334483043484430303701000619081e08211466
+[INFO] 08:33:20.092 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:49767/LA9ZAL434H0CHD007
+<<<<<-[0004]车辆登出{"messageId":4,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":8,"verified":true,"isResponse":false,"protocolVersion":0,"logoutTime":"2019-08-06 15:10:00","logoutSeqNo":1,"serialNo":1},hex:232304fe4c41395a414c34333448304348443030370100081308060f0a000001
+[INFO] 08:33:20.093 [32960-TCP-3-1] endpoint.GBT32960Endpoint[50]/127.0.0.1:49767/LA9ZAL434H0CHD007车辆登出消息处理完成，等待应答发送后断开连接
+[INFO] 08:33:20.093 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[63]/127.0.0.1:49767/LA9ZAL434H0CHD007车辆登出消息，将在100ms后断开连接
+[INFO] 08:33:20.094 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:49767/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0004]车辆登出{"messageId":4,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:33:20","serialNo":0},hex:232304014c41395a414c343334483043484430303701000619081e08211460
+[INFO] 08:33:20.203 [pool-2-thread-1] endpoint.GBTHandlerInterceptor[67]/127.0.0.1:49767/LA9ZAL434H0CHD007车辆登出延迟断开连接成功
+[INFO] 08:33:20.206 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49767/LA9ZAL434H0CHD007
+[INFO] 08:33:25.244 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49778
+[INFO] 08:35:08.288 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49778
+[INFO] 08:44:30.583 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50218
+[INFO] 08:44:31.657 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50218/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":52,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-30 08:43:37","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":800,"odometer":987654,"totalVoltage":3900,"totalCurrent":1200,"soc":92,"dcDcStatus":1,"gearPosition":133,"insulationResistance":8500,"reserved":0},"5":{"positioningStatus":1,"longitude":121473700,"latitude":31230400},"6":{"maxVoltageBatterySubsystemNo":1,"maxVoltageBatteryCellNo":88,"maxBatteryCellVoltage":4050,"minVoltageBatterySubsystemNo":3,"minVoltageBatteryCellNo":22,"minBatteryCellVoltage":3980,"maxTempSubsystemNo":2,"maxTempProbeNo":7,"maxTemperature":78,"minTempSubsystemNo":1,"minTempProbeNo":15,"minTemperature":62}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501003419081e082b25010103010320000f12060f3c04b05c0185213400000501073d8aa401dc89c00601580fd203160f8c02074e010f3e
+[WARN] 08:44:31.658 [32960-TCP-3-3] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:50218/null未注册的设备<<<<-G02(collectTime=2025-08-30T08:43:37, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=3, operationMode=1, speed=800, odometer=987654, totalVoltage=3900, totalCurrent=1200, soc=92, dcDcStatus=1, gearPosition=133, insulationResistance=8500, reserved=0), 5=VehiclePosition(positioningStatus=1, longitude=121473700, latitude=31230400), 6=ExtremeData(maxVoltageBatterySubsystemNo=1, maxVoltageBatteryCellNo=88, maxBatteryCellVoltage=4050, minVoltageBatterySubsystemNo=3, minVoltageBatteryCellNo=22, minBatteryCellVoltage=3980, maxTempSubsystemNo=2, maxTempProbeNo=7, maxTemperature=78, minTempSubsystemNo=1, minTempProbeNo=15, minTemperature=62)}, signatureType=0, rValue=null, sValue=null)
+[WARN] 08:47:31.675 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50218/null
+[INFO] 08:47:31.676 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50218/null
+[INFO] 08:47:36.669 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50340
+[WARN] 08:50:35.144 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50340
+[INFO] 08:50:35.145 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50340
+[INFO] 08:50:40.168 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50426
+[WARN] 08:53:40.171 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50426
+[INFO] 08:53:40.172 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50426
+[INFO] 08:53:45.166 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50672
+[WARN] 08:56:45.179 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50672
+[INFO] 08:56:45.180 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50672
+[INFO] 08:56:50.196 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50813
+[INFO] 08:57:58.446 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50813
+[WARN] 08:57:58.446 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 08:58:05.342 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 17672 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 08:58:05.351 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 08:58:06.141 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 08:58:06.669 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 08:58:06.685 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 08:58:06.687 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 08:58:06.687 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 08:58:06.767 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 08:58:06.768 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1375 ms
+[WARN] 08:58:07.153 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 08:58:07.320 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 08:58:07.741 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 08:58:07.750 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 08:58:07.760 [main] web.GBT32960Application[56]Started GBT32960Application in 2.755 seconds (process running for 3.613)
+[INFO] 08:58:07.763 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 08:58:08.466 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50876
+[INFO] 08:58:20.987 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50876
+[INFO] 08:58:21.443 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50884
+[INFO] 08:58:23.572 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50884/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":52,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2025-08-30 08:43:37","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":3,"operationMode":1,"speed":800,"odometer":987654,"totalVoltage":3900,"totalCurrent":1200,"soc":92,"dcDcStatus":1,"gearPosition":133,"insulationResistance":8500,"reserved":0},"5":{"positioningStatus":1,"longitude":121473700,"latitude":31230400},"6":{"maxVoltageBatterySubsystemNo":1,"maxVoltageBatteryCellNo":88,"maxBatteryCellVoltage":4050,"minVoltageBatterySubsystemNo":3,"minVoltageBatteryCellNo":22,"minBatteryCellVoltage":3980,"maxTempSubsystemNo":2,"maxTempProbeNo":7,"maxTemperature":78,"minTempSubsystemNo":1,"minTempProbeNo":15,"minTemperature":62}},"signatureType":0,"serialNo":0},hex:232302fe4c46504832413142304b3141313233343501003419081e082b25010103010320000f12060f3c04b05c0185213400000501073d8aa401dc89c00601580fd203160f8c02074e010f3e
+[WARN] 08:58:23.572 [32960-TCP-3-2] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:50884/null未注册的设备<<<<-G02(collectTime=2025-08-30T08:43:37, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=3, operationMode=1, speed=800, odometer=987654, totalVoltage=3900, totalCurrent=1200, soc=92, dcDcStatus=1, gearPosition=133, insulationResistance=8500, reserved=0), 5=VehiclePosition(positioningStatus=1, longitude=121473700, latitude=31230400), 6=ExtremeData(maxVoltageBatterySubsystemNo=1, maxVoltageBatteryCellNo=88, maxBatteryCellVoltage=4050, minVoltageBatterySubsystemNo=3, minVoltageBatteryCellNo=22, minBatteryCellVoltage=3980, maxTempSubsystemNo=2, maxTempProbeNo=7, maxTemperature=78, minTempSubsystemNo=1, minTempProbeNo=15, minTemperature=62)}, signatureType=0, rValue=null, sValue=null)
+[INFO] 08:58:44.969 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:50884/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0},"2":{"motorCount":1,"motorInfoList":[{"motorNumber":1,"motorStatus":1,"controllerTemperature":43,"motorSpeed":20000,"motorTorque":20000,"motorTemperature":39,"inputVoltage":3350,"dcBusCurrent":10000}]},"5":{"positioningStatus":0,"longitude":116118143,"latitude":39945162},"6":{"maxVoltageBatterySubsystemNo":1,"maxVoltageBatteryCellNo":62,"maxBatteryCellVoltage":3328,"minVoltageBatterySubsystemNo":1,"minVoltageBatteryCellNo":1,"minBatteryCellVoltage":3322,"maxTempSubsystemNo":1,"maxTempProbeNo":9,"maxTemperature":45,"minTempSubsystemNo":1,"minTempProbeNo":5,"minTemperature":42},"7":{"maxAlarmLevel":0,"generalAlarmFlag":0,"batteryAlarmCount":0,"motorAlarmCount":0,"engineAlarmCount":0,"otherAlarmCount":0,"motorControllerTempAlarm":false,"highVoltageInterlockAlarm":false,"batteryOvervoltageAlarm":false,"cellOvervoltageAlarm":false,"cellConsistencyAlarm":false,"cellUndervoltageAlarm":false,"batteryHighTempAlarm":false,"batteryOverchargeAlarm":false,"energyStorageMismatchAlarm":false,"batteryUndervoltageAlarm":false,"brakeSystemAlarm":false,"activeAlarmDescriptions":[],"alarmBinaryString":"00000000000000000000000000000000","socLowAlarm":false,"motorTempAlarm":false,"tempDiffAlarm":false,"insulationAlarm":false,"socJumpAlarm":false,"dcdcTempAlarm":false,"socHighAlarm":false,"dcdcStatusAlarm":false,"alarmHexString":"0x00000000"},"8":{"subsystemList":[{"subsystemNumber":1,"voltage":3320,"current":10000,"batteryTotalCount":100,"frameStartBatterySeq":1,"batteryVoltageList":[{"voltage":3322},{"voltage":3324},{"voltage":3324},{"voltage":3324},{"voltage":3322},{"voltage":3323},{"voltage":3324},{"voltage":3325},{"voltage":3323},{"voltage":3324},{"voltage":3323},{"voltage":3323},{"voltage":3323},{"voltage":3324},{"voltage":3323},{"voltage":3323},{"voltage":3324},{"voltage":3324},{"voltage":3324},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3324},{"voltage":3325},{"voltage":3322},{"voltage":3323},{"voltage":3324},{"voltage":3323},{"voltage":3323},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3326},{"voltage":3326},{"voltage":3326},{"voltage":3326},{"voltage":3327},{"voltage":3326},{"voltage":3327},{"voltage":3327},{"voltage":3326},{"voltage":3326},{"voltage":3325},{"voltage":3324},{"voltage":3323},{"voltage":3324},{"voltage":3324},{"voltage":3326},{"voltage":3325},{"voltage":3326},{"voltage":3326},{"voltage":3325},{"voltage":3326},{"voltage":3327},{"voltage":3328},{"voltage":3327},{"voltage":3326},{"voltage":3327},{"voltage":3327},{"voltage":3326},{"voltage":3327},{"voltage":3327},{"voltage":3327},{"voltage":3326},{"voltage":3327},{"voltage":3328},{"voltage":3328},{"voltage":3327},{"voltage":3323},{"voltage":3324},{"voltage":3323},{"voltage":3323},{"voltage":3324},{"voltage":3324},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3326},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3325},{"voltage":3323},{"voltage":3325},{"voltage":3326},{"voltage":3326},{"voltage":3326},{"voltage":3328}]}],"subsystemCount":1},"9":{"subsystemList":[{"subsystemNumber":1,"probeTemperatureList":[{"temperature":44},{"temperature":44},{"temperature":43},{"temperature":43},{"temperature":42},{"temperature":42},{"temperature":44},{"temperature":44},{"temperature":45},{"temperature":44},{"temperature":44},{"temperature":44},{"temperature":45},{"temperature":43},{"temperature":43},{"temperature":43},{"temperature":43},{"temperature":43},{"temperature":43},{"temperature":44}]}],"subsystemCount":1}},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[WARN] 08:58:44.969 [32960-TCP-3-2] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:50884/null未注册的设备<<<<-G02(collectTime=2019-01-12T00:00:57, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=4, operationMode=1, speed=0, odometer=8044, totalVoltage=3320, totalCurrent=10000, soc=98, dcDcStatus=1, gearPosition=0, insulationResistance=29952, reserved=0), 2=DriveMotor(motorCount=1, motorInfoList=[DriveMotor.MotorInfo(motorNumber=1, motorStatus=1, controllerTemperature=43, motorSpeed=20000, motorTorque=20000, motorTemperature=39, inputVoltage=3350, dcBusCurrent=10000)]), 5=VehiclePosition(positioningStatus=0, longitude=116118143, latitude=39945162), 6=ExtremeData(maxVoltageBatterySubsystemNo=1, maxVoltageBatteryCellNo=62, maxBatteryCellVoltage=3328, minVoltageBatterySubsystemNo=1, minVoltageBatteryCellNo=1, minBatteryCellVoltage=3322, maxTempSubsystemNo=1, maxTempProbeNo=9, maxTemperature=45, minTempSubsystemNo=1, minTempProbeNo=5, minTemperature=42), 7=AlarmData(maxAlarmLevel=0, generalAlarmFlag=0, batteryAlarmCount=0, batteryAlarmCodes=null, motorAlarmCount=0, motorAlarmCodes=null, engineAlarmCount=0, engineAlarmCodes=null, otherAlarmCount=0, otherAlarmCodes=null), 8=BatteryVoltageData(subsystemList=[BatteryVoltageData.ChargeableSubsystemElectric(subsystemNumber=1, voltage=3320, current=10000, batteryTotalCount=100, frameStartBatterySeq=1, batteryVoltageList=[BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3328)])]), 9=BatteryTemperatureData(subsystemList=[BatteryTemperatureData.ChargeableSubsystemTemperature(subsystemNumber=1, probeTemperatureList=[BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=42), BatteryTemperatureData.ProbeTemperature(temperature=42), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=45), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=45), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=44)])])}, signatureType=0, rValue=null, sValue=null)
+[WARN] 09:01:44.989 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50884/null
+[INFO] 09:01:44.990 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50884/null
+[INFO] 09:01:49.997 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50970
+[WARN] 09:04:50.014 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50970
+[INFO] 09:04:50.016 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50970
+[INFO] 09:04:55.029 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51029
+[WARN] 09:07:55.039 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51029
+[INFO] 09:07:55.039 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51029
+[INFO] 09:08:00.055 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51091
+[WARN] 09:11:00.060 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51091
+[INFO] 09:11:00.061 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51091
+[INFO] 09:11:05.058 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51194
+[WARN] 09:14:05.064 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51194
+[INFO] 09:14:05.065 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51194
+[INFO] 09:14:10.064 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61555
+[WARN] 09:17:10.077 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61555
+[INFO] 09:17:10.078 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61555
+[INFO] 09:17:15.081 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61624
+[WARN] 09:20:15.085 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61624
+[INFO] 09:20:15.087 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61624
+[INFO] 09:20:20.104 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61705
+[WARN] 09:23:20.120 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61705
+[INFO] 09:23:20.121 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61705
+[INFO] 09:23:25.127 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61799
+[WARN] 09:26:25.134 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61799
+[INFO] 09:26:25.135 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61799
+[INFO] 09:26:30.169 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61894
+[WARN] 09:29:30.175 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61894
+[INFO] 09:29:30.176 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61894
+[INFO] 09:29:35.190 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62027
+[WARN] 09:32:35.195 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62027
+[INFO] 09:32:35.196 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62027
+[INFO] 09:32:40.205 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62164
+[WARN] 09:35:40.210 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62164
+[INFO] 09:35:40.211 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62164
+[INFO] 09:35:45.227 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62259
+[INFO] 09:36:16.139 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62259
+[WARN] 09:36:16.143 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 09:36:24.091 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 29856 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 09:36:24.100 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 09:36:24.860 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 09:36:25.455 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 09:36:25.470 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 09:36:25.472 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 09:36:25.472 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 09:36:25.541 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 09:36:25.541 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1397 ms
+[WARN] 09:36:25.971 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 09:36:26.149 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 09:36:26.150 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62282
+[INFO] 09:36:26.611 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 09:36:26.623 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 09:36:26.633 [main] web.GBT32960Application[56]Started GBT32960Application in 2.889 seconds (process running for 3.846)
+[INFO] 09:36:26.637 [main] web.GBT32960Application[21]***Spring 启动成功***
+[WARN] 09:39:26.163 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62282
+[INFO] 09:39:26.172 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62282
+[INFO] 09:39:31.187 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62450
+[WARN] 09:42:31.192 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62450
+[INFO] 09:42:31.193 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62450
+[INFO] 09:42:36.211 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62563
+[WARN] 09:45:36.226 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62563
+[INFO] 09:45:36.227 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62563
+[INFO] 09:45:41.241 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62693
+[WARN] 09:48:41.254 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62693
+[INFO] 09:48:41.255 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62693
+[INFO] 09:48:46.261 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62848
+[WARN] 09:51:46.266 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62848
+[INFO] 09:51:46.266 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62848
+[INFO] 09:51:51.275 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63039
+[WARN] 09:54:51.291 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63039
+[INFO] 09:54:51.294 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63039
+[INFO] 09:54:56.311 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63245
+[WARN] 09:57:56.317 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63245
+[INFO] 09:57:56.319 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63245
+[INFO] 09:58:01.329 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63385
+[WARN] 10:01:01.339 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63385
+[INFO] 10:01:01.340 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63385
+[INFO] 10:01:06.355 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63458
+[INFO] 10:01:41.503 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63458
+[WARN] 10:01:48.353 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 10:46:00.119 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 16360 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 10:46:00.126 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 10:46:00.891 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 10:46:01.392 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 10:46:01.409 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 10:46:01.411 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 10:46:01.411 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 10:46:01.485 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 10:46:01.485 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1325 ms
+[WARN] 10:46:01.818 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 10:46:01.978 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 10:46:02.399 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 10:46:02.408 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 10:46:02.417 [main] web.GBT32960Application[56]Started GBT32960Application in 2.628 seconds (process running for 3.622)
+[INFO] 10:46:02.420 [main] web.GBT32960Application[21]***Spring 启动成功***
+[WARN] 14:22:06.741 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 14:22:15.169 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 21764 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 14:22:15.178 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 14:22:16.204 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 14:22:16.741 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 14:22:16.758 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 14:22:16.760 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 14:22:16.760 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 14:22:16.841 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 14:22:16.842 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1614 ms
+[WARN] 14:22:17.270 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 14:22:17.437 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 14:22:17.889 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 14:22:17.898 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 14:22:17.907 [main] web.GBT32960Application[56]Started GBT32960Application in 3.088 seconds (process running for 4.221)
+[INFO] 14:22:17.910 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 14:22:33.591 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51524
+[INFO] 14:22:34.724 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:51524/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0,"realOdometer":804.4000000000001,"realSpeed":0.0,"speedInvalid":false,"realSoc":98.0,"socAbnormal":false,"socInvalid":false,"speedAbnormal":false,"realInsulationResistance":29952.0,"realTotalVoltage":332.0,"totalVoltageAbnormal":false,"realTotalCurrent":0.0,"totalVoltageInvalid":false,"totalCurrentInvalid":false,"totalCurrentAbnormal":false},"2":{"motorCount":1,"motorInfoList":[{"motorNumber":1,"motorStatus":1,"controllerTemperature":43,"motorSpeed":20000,"motorTorque":20000,"motorTemperature":39,"inputVoltage":3350,"dcBusCurrent":10000,"realMotorSpeed":0.0,"realMotorTorque":0.0,"realInputVoltage":335.0,"realControllerTemperature":3.0,"controllerTemperatureInvalid":false,"motorTorqueAbnormal":false,"motorSpeedInvalid":false,"realMotorTemperature":-1.0,"realDcBusCurrent":0.0,"motorSpeedAbnormal":false,"controllerTemperatureAbnormal":false,"motorTorqueInvalid":false}]},"5":{"positioningStatus":0,"longitude":116118143,"latitude":39945162,"validLocation":true,"northLatitude":true,"eastLongitude":true,"realLongitude":116.118143,"latitudeInvalid":false,"realLatitude":39.945162,"longitudeInvalid":false,"latitudeAbnormal":false,"longitudeAbnormal":false,"positioningStatusInvalid":false,"positioningStatusAbnormal":false},"6":{"maxVoltageBatterySubsystemNo":1,"maxVoltageBatteryCellNo":62,"maxBatteryCellVoltage":3328,"minVoltageBatterySubsystemNo":1,"minVoltageBatteryCellNo":1,"minBatteryCellVoltage":3322,"maxTempSubsystemNo":1,"maxTempProbeNo":9,"maxTemperature":45,"minTempSubsystemNo":1,"minTempProbeNo":5,"minTemperature":42,"maxVoltageBatterySubsystemNoAbnormal":false,"maxVoltageBatterySubsystemNoInvalid":false,"maxVoltageBatteryCellNoAbnormal":false,"maxBatteryCellVoltageInvalid":false,"realMaxBatteryCellVoltage":3.3280000000000003,"realMinBatteryCellVoltage":3.322,"maxVoltageBatteryCellNoInvalid":false,"maxBatteryCellVoltageAbnormal":false,"realMinTemperature":2.0,"maxTemperatureAbnormal":false,"realMaxTemperature":5.0,"maxTemperatureInvalid":false},"7":{"maxAlarmLevel":0,"generalAlarmFlag":0,"batteryAlarmCount":0,"motorAlarmCount":0,"engineAlarmCount":0,"otherAlarmCount":0,"alarmHexString":"0x00000000","allAlarmCodes":[],"socHighAlarm":false,"socJumpAlarm":false,"dcdcTempAlarm":false,"tempDiffAlarm":false,"socLowAlarm":false,"motorTempAlarm":false,"dcdcStatusAlarm":false,"insulationAlarm":false,"brakeSystemAlarm":false,"batteryOverchargeAlarm":false,"totalAlarmCodeCount":0,"batteryHighTempAlarm":false,"maxAlarmLevelDescription":"无故障","energyStorageMismatchAlarm":false,"motorControllerTempAlarm":false,"batteryUndervoltageAlarm":false,"cellUndervoltageAlarm":false,"cellConsistencyAlarm":false,"highVoltageInterlockAlarm":false,"cellOvervoltageAlarm":false,"batteryOvervoltageAlarm":false,"activeAlarmDescriptions":[],"maxAlarmLevelValid":true,"alarmStatusSummary":"报警等级: 无故障\n通用报警标志: 0x00000000\n电池报警数: 0\n电机报警数: 0\n发动机报警数: 0\n其他报警数: 0\n总报警数: 0","generalAlarmFlagInvalid":false,"generalAlarmFlagAbnormal":false,"alarmBinaryString":"00000000000000000000000000000000"},"8":{"subsystemList":[{"subsystemNumber":1,"voltage":3320,"current":10000,"batteryTotalCount":100,"frameStartBatterySeq":1,"batteryVoltageList":[{"voltage":3322,"realVoltage":3.322},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3322,"realVoltage":3.322},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3325,"realVoltage":3.325},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3323,"realVoltage":3.323},{"voltage":3323,"realVoltage":3.323},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3323,"realVoltage":3.323},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3325,"realVoltage":3.325},{"voltage":3322,"realVoltage":3.322},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3323,"realVoltage":3.323},{"voltage":3323,"realVoltage":3.323},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3327,"realVoltage":3.327},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3325,"realVoltage":3.325},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3326,"realVoltage":3.326},{"voltage":3325,"realVoltage":3.325},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3325,"realVoltage":3.325},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3328,"realVoltage":3.3280000000000003},{"voltage":3327,"realVoltage":3.327},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3327,"realVoltage":3.327},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3327,"realVoltage":3.327},{"voltage":3327,"realVoltage":3.327},{"voltage":3326,"realVoltage":3.326},{"voltage":3327,"realVoltage":3.327},{"voltage":3328,"realVoltage":3.3280000000000003},{"voltage":3328,"realVoltage":3.3280000000000003},{"voltage":3327,"realVoltage":3.327},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3323,"realVoltage":3.323},{"voltage":3323,"realVoltage":3.323},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3324,"realVoltage":3.3240000000000003},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3326,"realVoltage":3.326},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3325,"realVoltage":3.325},{"voltage":3323,"realVoltage":3.323},{"voltage":3325,"realVoltage":3.325},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3326,"realVoltage":3.326},{"voltage":3328,"realVoltage":3.3280000000000003}],"realVoltage":332.0,"realCurrent":0.0,"realBatteryVoltages":[3.322,3.3240000000000003,3.3240000000000003,3.3240000000000003,3.322,3.323,3.3240000000000003,3.325,3.323,3.3240000000000003,3.323,3.323,3.323,3.3240000000000003,3.323,3.323,3.3240000000000003,3.3240000000000003,3.3240000000000003,3.325,3.325,3.325,3.325,3.3240000000000003,3.325,3.322,3.323,3.3240000000000003,3.323,3.323,3.325,3.325,3.325,3.325,3.325,3.325,3.325,3.325,3.325,3.326,3.326,3.326,3.326,3.327,3.326,3.327,3.327,3.326,3.326,3.325,3.3240000000000003,3.323,3.3240000000000003,3.3240000000000003,3.326,3.325,3.326,3.326,3.325,3.326,3.327,3.3280000000000003,3.327,3.326,3.327,3.327,3.326,3.327,3.327,3.327,3.326,3.327,3.3280000000000003,3.3280000000000003,3.327,3.323,3.3240000000000003,3.323,3.323,3.3240000000000003,3.3240000000000003,3.325,3.325,3.325,3.325,3.325,3.325,3.325,3.325,3.326,3.325,3.325,3.325,3.325,3.323,3.325,3.326,3.326,3.326,3.3280000000000003]}],"subsystemCount":1},"9":{"subsystemList":[{"subsystemNumber":1,"probeTemperatureList":[{"temperature":44,"realTemperature":4.0},{"temperature":44,"realTemperature":4.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":42,"realTemperature":2.0},{"temperature":42,"realTemperature":2.0},{"temperature":44,"realTemperature":4.0},{"temperature":44,"realTemperature":4.0},{"temperature":45,"realTemperature":5.0},{"temperature":44,"realTemperature":4.0},{"temperature":44,"realTemperature":4.0},{"temperature":44,"realTemperature":4.0},{"temperature":45,"realTemperature":5.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":43,"realTemperature":3.0},{"temperature":44,"realTemperature":4.0}],"probeCount":20,"realTemperatures":[4.0,4.0,3.0,3.0,2.0,2.0,4.0,4.0,5.0,4.0,4.0,4.0,5.0,3.0,3.0,3.0,3.0,3.0,3.0,4.0]}],"subsystemCount":1}},"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[WARN] 14:22:34.724 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:51524/null未注册的设备<<<<-G02(collectTime=2019-01-12T00:00:57, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=4, operationMode=1, speed=0, odometer=8044, totalVoltage=3320, totalCurrent=10000, soc=98, dcDcStatus=1, gearPosition=0, insulationResistance=29952, reserved=0), 2=DriveMotor(motorCount=1, motorInfoList=[DriveMotor.MotorInfo(motorNumber=1, motorStatus=1, controllerTemperature=43, motorSpeed=20000, motorTorque=20000, motorTemperature=39, inputVoltage=3350, dcBusCurrent=10000)]), 5=VehiclePosition(positioningStatus=0, longitude=116118143, latitude=39945162), 6=ExtremeData(maxVoltageBatterySubsystemNo=1, maxVoltageBatteryCellNo=62, maxBatteryCellVoltage=3328, minVoltageBatterySubsystemNo=1, minVoltageBatteryCellNo=1, minBatteryCellVoltage=3322, maxTempSubsystemNo=1, maxTempProbeNo=9, maxTemperature=45, minTempSubsystemNo=1, minTempProbeNo=5, minTemperature=42), 7=AlarmData(maxAlarmLevel=0, generalAlarmFlag=0, batteryAlarmCount=0, batteryAlarmCodes=null, motorAlarmCount=0, motorAlarmCodes=null, engineAlarmCount=0, engineAlarmCodes=null, otherAlarmCount=0, otherAlarmCodes=null), 8=BatteryVoltageData(subsystemList=[BatteryVoltageData.ChargeableSubsystemElectric(subsystemNumber=1, voltage=3320, current=10000, batteryTotalCount=100, frameStartBatterySeq=1, batteryVoltageList=[BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3322), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3328), BatteryVoltageData.BatteryVoltage(voltage=3327), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3324), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3323), BatteryVoltageData.BatteryVoltage(voltage=3325), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3326), BatteryVoltageData.BatteryVoltage(voltage=3328)])]), 9=BatteryTemperatureData(subsystemList=[BatteryTemperatureData.ChargeableSubsystemTemperature(subsystemNumber=1, probeTemperatureList=[BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=42), BatteryTemperatureData.ProbeTemperature(temperature=42), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=45), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=44), BatteryTemperatureData.ProbeTemperature(temperature=45), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=43), BatteryTemperatureData.ProbeTemperature(temperature=44)])])})
+[WARN] 14:25:34.743 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51524/null
+[INFO] 14:25:34.745 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51524/null
+[INFO] 14:25:39.756 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51921
+[WARN] 14:28:39.763 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51921
+[INFO] 14:28:39.764 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51921
+[INFO] 14:28:44.772 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52254
+[WARN] 14:31:44.785 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52254
+[INFO] 14:31:44.786 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52254
+[INFO] 14:31:49.800 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52489
+[WARN] 14:34:49.804 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52489
+[INFO] 14:34:49.805 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52489
+[INFO] 14:34:54.813 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52673
+[WARN] 14:37:54.816 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52673
+[INFO] 14:37:54.816 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52673
+[INFO] 14:37:59.808 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61378
+[WARN] 14:40:59.824 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61378
+[INFO] 14:40:59.826 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61378
+[INFO] 14:41:04.836 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61673
+[WARN] 14:44:04.838 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61673
+[INFO] 14:44:04.839 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61673
+[INFO] 14:44:09.841 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61958
+[WARN] 14:47:09.855 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:61958
+[INFO] 14:47:09.856 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61958
+[INFO] 14:47:14.854 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64030
+[WARN] 14:50:14.861 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64030
+[INFO] 14:50:14.863 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64030
+[INFO] 14:50:19.873 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64384
+[WARN] 14:53:19.882 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64384
+[INFO] 14:53:19.882 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64384
+[INFO] 14:53:24.898 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64766
+[WARN] 14:56:24.905 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64766
+[INFO] 14:56:24.906 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64766
+[INFO] 14:56:29.910 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65009
+[WARN] 14:59:29.916 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65009
+[INFO] 14:59:29.917 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65009
+[INFO] 14:59:34.927 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:65276
+[WARN] 15:02:34.935 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:65276
+[INFO] 15:02:34.936 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:65276
+[INFO] 15:02:39.939 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49153
+[WARN] 15:05:39.940 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49153
+[INFO] 15:05:39.940 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49153
+[INFO] 15:05:44.941 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49371
+[WARN] 15:08:44.951 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49371
+[INFO] 15:08:44.952 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49371
+[INFO] 15:08:49.961 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49581
+[WARN] 15:11:49.962 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49581
+[INFO] 15:11:49.962 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49581
+[INFO] 15:11:54.968 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49800
+[WARN] 15:14:54.971 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49800
+[INFO] 15:14:54.973 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49800
+[INFO] 15:14:59.975 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:49983
+[WARN] 15:17:59.982 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:49983
+[INFO] 15:17:59.982 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:49983
+[INFO] 15:18:04.991 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50229
+[WARN] 15:21:04.996 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50229
+[INFO] 15:21:04.996 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50229
+[INFO] 15:21:09.998 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50412
+[WARN] 15:24:10.013 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50412
+[INFO] 15:24:10.014 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50412
+[INFO] 15:24:15.021 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50544
+[WARN] 15:27:15.033 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50544
+[INFO] 15:27:15.034 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50544
+[INFO] 15:27:20.039 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50677
+[WARN] 15:30:20.051 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50677
+[INFO] 15:30:20.051 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50677
+[INFO] 15:30:25.055 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50960
+[WARN] 15:33:25.064 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50960
+[INFO] 15:33:25.066 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50960
+[INFO] 15:33:30.077 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51087
+[WARN] 15:36:30.092 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51087
+[INFO] 15:36:30.092 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51087
+[INFO] 15:36:35.106 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51257
+[WARN] 15:39:35.109 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51257
+[INFO] 15:39:35.110 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51257
+[INFO] 15:39:40.116 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51492
+[WARN] 15:42:40.131 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51492
+[INFO] 15:42:40.132 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51492
+[INFO] 15:42:45.146 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51776
+[WARN] 15:45:45.159 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51776
+[INFO] 15:45:45.160 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51776
+[INFO] 15:45:50.167 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51878
+[WARN] 15:48:50.176 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51878
+[INFO] 15:48:50.176 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51878
+[INFO] 15:48:55.168 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52030
+[WARN] 15:51:55.182 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52030
+[INFO] 15:51:55.184 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52030
+[INFO] 15:52:00.207 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52279
+[WARN] 15:55:00.214 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52279
+[INFO] 15:55:00.215 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52279
+[INFO] 15:55:05.224 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52444
+[WARN] 15:58:05.230 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52444
+[INFO] 15:58:05.231 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52444
+[INFO] 15:58:10.238 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52654
+[WARN] 16:01:10.254 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52654
+[INFO] 16:01:10.254 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52654
+[INFO] 16:01:15.253 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52805
+[WARN] 16:04:15.267 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52805
+[INFO] 16:04:15.268 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52805
+[INFO] 16:04:20.268 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53044
+[WARN] 16:07:20.276 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53044
+[INFO] 16:07:20.278 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53044
+[INFO] 16:07:25.281 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53269
+[WARN] 16:10:25.283 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53269
+[INFO] 16:10:25.284 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53269
+[INFO] 16:10:30.289 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53513
+[WARN] 16:13:30.304 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53513
+[INFO] 16:13:30.305 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53513
+[INFO] 16:13:35.311 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53650
+[WARN] 16:16:35.315 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53650
+[INFO] 16:16:35.316 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53650
+[INFO] 16:16:40.324 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53781
+[WARN] 16:19:40.331 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53781
+[INFO] 16:19:40.332 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53781
+[INFO] 16:19:45.332 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54005
+[WARN] 16:22:45.334 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54005
+[INFO] 16:22:45.335 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54005
+[INFO] 16:22:50.353 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54093
+[WARN] 16:25:50.356 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54093
+[INFO] 16:25:50.357 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54093
+[INFO] 16:25:55.365 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54226
+[WARN] 16:28:55.365 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54226
+[INFO] 16:28:55.366 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54226
+[INFO] 16:29:00.381 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54400
+[WARN] 16:32:00.407 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54400
+[INFO] 16:32:00.435 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54400
+[INFO] 16:32:05.437 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54594
+[WARN] 16:35:05.450 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54594
+[INFO] 16:35:05.451 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54594
+[INFO] 16:35:10.460 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54754
+[WARN] 16:38:10.464 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54754
+[INFO] 16:38:10.465 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54754
+[INFO] 16:38:15.475 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54989
+[WARN] 16:41:15.490 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54989
+[INFO] 16:41:15.490 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54989
+[INFO] 16:41:20.497 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55233
+[WARN] 16:44:20.504 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55233
+[INFO] 16:44:20.505 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55233
+[INFO] 16:44:25.512 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55435
+[WARN] 16:47:25.517 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55435
+[INFO] 16:47:25.518 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55435
+[INFO] 16:47:30.516 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55649
+[WARN] 16:50:30.521 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55649
+[INFO] 16:50:30.522 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55649
+[INFO] 16:50:35.557 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55855
+[WARN] 16:53:35.563 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55855
+[INFO] 16:53:35.564 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55855
+[INFO] 16:53:40.567 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56030
+[WARN] 16:56:40.570 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56030
+[INFO] 16:56:40.571 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56030
+[INFO] 16:56:45.576 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56115
+[WARN] 16:59:45.589 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56115
+[INFO] 16:59:45.591 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56115
+[INFO] 16:59:50.602 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56316
+[WARN] 17:02:50.611 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56316
+[INFO] 17:02:50.611 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56316
+[INFO] 17:02:55.614 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56450
+[WARN] 17:05:55.614 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56450
+[INFO] 17:05:55.615 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56450
+[INFO] 17:06:00.624 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56646
+[WARN] 17:09:00.630 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56646
+[INFO] 17:09:00.631 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56646
+[INFO] 17:09:05.648 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56819
+[WARN] 17:12:05.653 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56819
+[INFO] 17:12:05.654 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56819
+[INFO] 17:12:10.661 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56960
+[WARN] 17:15:10.677 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56960
+[INFO] 17:15:10.678 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56960
+[INFO] 17:15:15.679 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57168
+[WARN] 17:18:15.681 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57168
+[INFO] 17:18:15.682 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57168
+[INFO] 17:18:20.686 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57359
+[WARN] 17:21:20.699 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57359
+[INFO] 17:21:20.699 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57359
+[INFO] 17:21:25.699 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57651
+[WARN] 17:24:25.706 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57651
+[INFO] 17:24:25.706 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57651
+[INFO] 17:24:30.705 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:57863
+[WARN] 17:27:30.715 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:57863
+[INFO] 17:27:30.716 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:57863
+[INFO] 17:27:35.720 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58080
+[WARN] 17:30:35.727 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58080
+[INFO] 17:30:35.727 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58080
+[INFO] 17:30:40.740 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58254
+[WARN] 17:33:40.744 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58254
+[INFO] 17:33:40.746 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58254
+[INFO] 17:33:45.752 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58426
+[WARN] 17:36:45.752 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58426
+[INFO] 17:36:45.756 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58426
+[INFO] 17:36:50.810 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58545
+[WARN] 17:39:50.819 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58545
+[INFO] 17:39:50.821 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58545
+[INFO] 17:39:55.834 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58746
+[WARN] 17:42:55.838 [32960-TCP-3-5] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58746
+[INFO] 17:42:55.839 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58746
+[INFO] 17:43:00.851 [32960-TCP-3-6] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58898
+[WARN] 17:46:00.860 [32960-TCP-3-6] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58898
+[INFO] 17:46:00.861 [32960-TCP-3-6] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58898
+[INFO] 17:46:05.864 [32960-TCP-3-7] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:58982
+[WARN] 17:49:05.871 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:58982
+[INFO] 17:49:05.872 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:58982

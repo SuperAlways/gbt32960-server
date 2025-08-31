@@ -57,19 +57,19 @@ public class VehicleLocationData {
     }
     
     /**
-     * 获取实际经度值（带方向）
-     * @return 实际经度值（度）
+     * 获取经度值（带方向）
+     * @return 经度值（度）
      */
-    public double getActualLongitude() {
+    public double getLongitude() {
         double lonValue = longitude / 1000000.0;
         return isWestLongitude() ? -lonValue : lonValue;
     }
     
     /**
-     * 获取实际纬度值（带方向）
-     * @return 实际纬度值（度）
+     * 获取纬度值（带方向）
+     * @return 纬度值（度）
      */
-    public double getActualLatitude() {
+    public double getLatitude() {
         double latValue = latitude / 1000000.0;
         return isSouthLatitude() ? -latValue : latValue;
     }
@@ -134,9 +134,9 @@ public class VehicleLocationData {
         
         StringBuilder sb = new StringBuilder();
         sb.append(getCoordinateSystemDescription()).append(": ");
-        sb.append(String.format("%.6f", Math.abs(getActualLongitude())));
+        sb.append(String.format("%.6f", Math.abs(getLongitude())));
         sb.append("°").append(getLongitudeDirection()).append(", ");
-        sb.append(String.format("%.6f", Math.abs(getActualLatitude())));
+        sb.append(String.format("%.6f", Math.abs(getLatitude())));
         sb.append("°").append(getLatitudeDirection());
         
         return sb.toString();
@@ -151,12 +151,12 @@ public class VehicleLocationData {
             return false;
         }
         
-        double actualLon = Math.abs(getActualLongitude());
-        double actualLat = Math.abs(getActualLatitude());
+        double realLon = Math.abs(getLongitude());
+        double realLat = Math.abs(getLatitude());
         
         // 经度范围: -180° ~ +180°
         // 纬度范围: -90° ~ +90°
-        return actualLon <= 180.0 && actualLat <= 90.0;
+        return realLon <= 180.0 && realLat <= 90.0;
     }
     
     /**
@@ -168,8 +168,8 @@ public class VehicleLocationData {
             return null;
         }
         
-        double lon = getActualLongitude();
-        double lat = getActualLatitude();
+        double lon = getLongitude();
+        double lat = getLatitude();
         
         // 如果是GCJ02坐标系，需要转换为WGS84（这里仅为示例，实际应用需要精确的坐标转换算法）
         if (coordinateSystem == 0x02) {

@@ -48,41 +48,41 @@ public class AlarmData {
     private int batteryAlarmCount;
     
     @Field(totalUnit = 1, desc = "可充电储能装置故障代码列表")
-    private List<Integer> batteryAlarmCodes;
+    private int[] batteryAlarmCodes;
     
     // 驱动电机故障总数N2:0~252(由motorAlarmCodes的totalUnit获取)
     private int motorAlarmCount;
     
     @Field(totalUnit = 1, desc = "驱动电机故障代码列表")
-    private List<Integer> motorAlarmCodes;
+    private int[] motorAlarmCodes;
     
     // 发动机故障总数N3:0~252(由engineAlarmCodes的totalUnit获取)
     private int engineAlarmCount;
     
     @Field(totalUnit = 1, desc = "发动机故障代码列表")
-    private List<Integer> engineAlarmCodes;
+    private int[] engineAlarmCodes;
     
     // 其他故障总数N4:0~252(由otherAlarmCodes的totalUnit获取)
     private int otherAlarmCount;
     
     @Field(totalUnit = 1, desc = "其他故障代码列表")
-    private List<Integer> otherAlarmCodes;
+    private int[] otherAlarmCodes;
     
     // 通过各个故障代码列表长度返回对应的故障总数
     public int getBatteryAlarmCount() {
-        return batteryAlarmCodes == null ? 0 : batteryAlarmCodes.size();
+        return batteryAlarmCodes == null ? 0 : batteryAlarmCodes.length;
     }
     
     public int getMotorAlarmCount() {
-        return motorAlarmCodes == null ? 0 : motorAlarmCodes.size();
+        return motorAlarmCodes == null ? 0 : motorAlarmCodes.length;
     }
     
     public int getEngineAlarmCount() {
-        return engineAlarmCodes == null ? 0 : engineAlarmCodes.size();
+        return engineAlarmCodes == null ? 0 : engineAlarmCodes.length;
     }
     
     public int getOtherAlarmCount() {
-        return otherAlarmCodes == null ? 0 : otherAlarmCodes.size();
+        return otherAlarmCodes == null ? 0 : otherAlarmCodes.length;
     }
     
     /**
@@ -212,5 +212,100 @@ public class AlarmData {
         if (isMotorTempAlarm()) alarms.add("驱动电机温度报警");
         if (isBatteryOverchargeAlarm()) alarms.add("车载储能装置类型过充");
         return alarms;
+    }
+    
+    // =========================== 报警等级与状态值转换方法 ===========================
+    
+    /**
+     * 检查最高报警等级是否有效
+     * @return true: 有效, false: 无效
+     */
+    public boolean isMaxAlarmLevelValid() {
+        return maxAlarmLevel >= 0 && maxAlarmLevel <= 3;
+    }
+    
+    /**
+     * 获取最高报警等级的描述
+     * @return 报警等级描述
+     */
+    public String getMaxAlarmLevelDescription() {
+        switch (maxAlarmLevel) {
+            case 0: return "无故障";
+            case 1: return "1级故障";
+            case 2: return "2级故障";
+            case 3: return "3级故障";
+            default: return "未知故障等级";
+        }
+    }
+    
+    /**
+     * 检查通用报警标志是否异常
+     * 0xFFFFFFFE: 异常, 0xFFFFFFFF: 无效
+     */
+    public boolean isGeneralAlarmFlagAbnormal() {
+        return generalAlarmFlag == 0xFFFFFFFE;
+    }
+    
+    /**
+     * 检查通用报警标志是否无效
+     * 0xFFFFFFFE: 异常, 0xFFFFFFFF: 无效
+     */
+    public boolean isGeneralAlarmFlagInvalid() {
+        return generalAlarmFlag == 0xFFFFFFFF;
+    }
+    
+    /**
+     * 获取所有报警代码的总数
+     * @return 所有类型报警代码的总数
+     */
+    public int getTotalAlarmCodeCount() {
+        return getBatteryAlarmCount() + getMotorAlarmCount() + 
+               getEngineAlarmCount() + getOtherAlarmCount();
+    }
+    
+    /**
+     * 检查是否存在任何类型的报警代码
+     * @return true: 存在报警代码, false: 无报警代码
+     */
+    public boolean hasAnyAlarmCode() {
+        return getTotalAlarmCodeCount() > 0;
+    }
+    
+    /**
+     * 获取所有报警代码（合并所有类型）
+     * @return 所有报警代码的列表
+     */
+//    public java.util.List<Integer> getAllAlarmCodes() {
+//        java.util.List<Integer> allCodes = new java.util.ArrayList<>();
+//        if (batteryAlarmCodes != null) allCodes.addAll(batteryAlarmCodes);
+//        if (motorAlarmCodes != null) allCodes.addAll(motorAlarmCodes);
+//        if (engineAlarmCodes != null) allCodes.addAll(engineAlarmCodes);
+//        if (otherAlarmCodes != null) allCodes.addAll(otherAlarmCodes);
+//        return allCodes;
+//    }
+    
+    /**
+     * 检查是否包含指定的报警代码
+     * @param alarmCode 要检查的报警代码
+     * @return true: 包含该报警代码, false: 不包含
+     */
+//    public boolean containsAlarmCode(int alarmCode) {
+//        return getAllAlarmCodes().contains(alarmCode);
+//    }
+    
+    /**
+     * 获取报警数据的完整状态描述
+     * @return 包含等级、标志位和代码的状态描述
+     */
+    public String getAlarmStatusSummary() {
+        StringBuilder summary = new StringBuilder();
+        summary.append("报警等级: ").append(getMaxAlarmLevelDescription()).append("\n");
+        summary.append("通用报警标志: ").append(getAlarmHexString()).append("\n");
+        summary.append("电池报警数: ").append(getBatteryAlarmCount()).append("\n");
+        summary.append("电机报警数: ").append(getMotorAlarmCount()).append("\n");
+        summary.append("发动机报警数: ").append(getEngineAlarmCount()).append("\n");
+        summary.append("其他报警数: ").append(getOtherAlarmCount()).append("\n");
+        summary.append("总报警数: ").append(getTotalAlarmCodeCount());
+        return summary.toString();
     }
 }
