@@ -9,6 +9,8 @@ spring:
       date-time: yyyy-MM-dd HH:mm:ss
       date: yyyy-MM-dd
       time: HH:mm:ss
+    async:
+      request-timeout: 300000  # 5分钟超时，适配车载终端控制命令执行时间
 
 mybatis-plus:
   configuration:
@@ -20,9 +22,13 @@ mybatis-plus:
 
 server:
   port: 8140
+  tomcat:
+    # 配置Tomcat异步请求超时时间
+    connection-timeout: 300000  # 5分钟
+    async-timeout: 300000       # 5分钟异步超时
 
 gbt-server:
   gbt32960:
     tcp-port: 7110
-    idle-timeout: 180
+    idle-timeout: 300  # 5分钟心跳超时，确保重试过程中连接不断开
     message-package: org.alwayssuper.protocol

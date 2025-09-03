@@ -56,7 +56,7 @@ public class GBT32960Controller {
         request.setEnableTime(now); // 当前时间启用
         request.setExpireTime(now.plusDays(30)); // 30天后失效
         
-        return messageManager.requestR(request, CommonResponse.class);
+        return messageManager.sendVehicleControlCommand(request, CommonResponse.class);
     }
 
 }

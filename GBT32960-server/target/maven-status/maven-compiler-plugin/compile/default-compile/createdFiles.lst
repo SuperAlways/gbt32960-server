@@ -1,3 +1,4 @@
+org\alwayssuper\web\controller\GBT32960Controller.class
 org\alwayssuper\web\endpoint\GBTMessagePushAdapter.class
 org\alwayssuper\web\GBT32960Application.class
 org\alwayssuper\web\model\entity\DeviceDO.class
@@ -9,6 +10,5 @@ org\alwayssuper\web\config\GBTConfig.class
 org\alwayssuper\web\model\enums\SessionKey.class
 org\alwayssuper\web\endpoint\GBT32960Endpoint.class
 org\alwayssuper\web\controller\OtherController.class
-org\alwayssuper\web\endpoint\MessageManager.class
 org\alwayssuper\web\endpoint\GBTSessionListener.class
 org\alwayssuper\web\config\SwaggerConfig.class

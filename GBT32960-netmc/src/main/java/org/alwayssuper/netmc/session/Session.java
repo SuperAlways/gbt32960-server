@@ -253,6 +253,7 @@ public class Session {
         }).timeout(Duration.ofSeconds(30L));
     }
 
+
     /**
      * 消息响应
      */
@@ -283,4 +284,31 @@ public class Session {
         // 因为GBT32960中统一使用CommonResponse作为responseClass，为防止不同类型消息同期下方造成的混淆，特加入Message的MessageId进行标识
         return className+ '.' + response.getMessageId();
     }
+
+    /**
+     * 异步发送消息，接收响应（不设置超时，由上层控制）
+     * 此方法供MessageManager层使用，实现自定义超时和重试逻辑
+     * @param request 请求消息
+     * @param responseClass 响应类型
+     * @return 响应消息的Mono（无超时）
+     */
+    public <T> Mono<T> requestWithoutTimeout(Message request, Class<T> responseClass) {
+        String key = requestKey(request, responseClass);
+        return Mono.<T>create(sink -> {
+            if (subscribers.putIfAbsent(key, sink) != null) {
+                sink.error(new IllegalStateException("等待应答中，请勿重复发送"));
+            } else {
+                sink.onDispose(() -> subscribers.remove(key, sink));
+                requestInterceptor.accept(this, request);
+                Packet packet = Packet.of(this, request);
+
+                channel.writeAndFlush(packet).addListener(future -> {
+                    if (!future.isSuccess()) {
+                        sink.error(future.cause());
+                    }
+                });
+            }
+        }); // 注意：这里没有.timeout()，由上层MessageManager控制超时
+    }
+
 }

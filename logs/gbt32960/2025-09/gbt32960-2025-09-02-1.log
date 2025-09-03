@@ -1,0 +1,777 @@
+[INFO] 16:07:51.408 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 5964 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:07:51.423 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:07:52.204 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:07:52.751 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:07:52.766 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:07:52.767 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:07:52.768 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:07:52.834 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:07:52.835 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1368 ms
+[WARN] 16:07:52.899 [main] context.AnnotationConfigServletWebServerApplicationContext[633]Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'GBT32960Controller' defined in file [D:\work\GBT32960-server\GBT32960-server\target\classes\org\alwayssuper\web\controller\GBT32960Controller.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'messageManager' defined in file [D:\work\GBT32960-server\GBT32960-server\target\classes\org\alwayssuper\web\endpoint\MessageManager.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'sessionManager' defined in class path resource [org/alwayssuper/web/config/GBTConfig.class]: Failed to instantiate [org.alwayssuper.netmc.session.SessionManager]: Factory method 'sessionManager' threw exception with message: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+[INFO] 16:07:52.902 [main] core.StandardService[173]Stopping service [Tomcat]
+[INFO] 16:07:52.917 [main] logging.ConditionEvaluationReportLogger[82]
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[ERROR] 16:07:52.934 [main] boot.SpringApplication[859]Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'GBT32960Controller' defined in file [D:\work\GBT32960-server\GBT32960-server\target\classes\org\alwayssuper\web\controller\GBT32960Controller.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'messageManager' defined in file [D:\work\GBT32960-server\GBT32960-server\target\classes\org\alwayssuper\web\endpoint\MessageManager.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'sessionManager' defined in class path resource [org/alwayssuper/web/config/GBTConfig.class]: Failed to instantiate [org.alwayssuper.netmc.session.SessionManager]: Factory method 'sessionManager' threw exception with message: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:971) ~[spring-context-6.1.18.jar:6.1.18]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625) ~[spring-context-6.1.18.jar:6.1.18]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.10.jar:3.3.10]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) [spring-boot-3.3.10.jar:3.3.10]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) [spring-boot-3.3.10.jar:3.3.10]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) [spring-boot-3.3.10.jar:3.3.10]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) [spring-boot-3.3.10.jar:3.3.10]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) [spring-boot-3.3.10.jar:3.3.10]
+	at org.alwayssuper.web.GBT32960Application.main(GBT32960Application.java:20) [classes/:?]
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'messageManager' defined in file [D:\work\GBT32960-server\GBT32960-server\target\classes\org\alwayssuper\web\endpoint\MessageManager.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'sessionManager' defined in class path resource [org/alwayssuper/web/config/GBTConfig.class]: Failed to instantiate [org.alwayssuper.netmc.session.SessionManager]: Factory method 'sessionManager' threw exception with message: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	... 19 more
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sessionManager' defined in class path resource [org/alwayssuper/web/config/GBTConfig.class]: Failed to instantiate [org.alwayssuper.netmc.session.SessionManager]: Factory method 'sessionManager' threw exception with message: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:648) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:636) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	... 19 more
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.alwayssuper.netmc.session.SessionManager]: Factory method 'sessionManager' threw exception with message: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:178) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:644) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:636) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	... 19 more
+Caused by: java.lang.Error: Unresolved compilation problems: 
+	The constructor SessionManager(Class<SessionKey>, SessionListener) is undefined
+	SessionKey cannot be resolved to a type
+
+	at org.alwayssuper.web.config.GBTConfig.sessionManager(GBTConfig.java:70) ~[classes/:?]
+	at org.alwayssuper.web.config.GBTConfig$$SpringCGLIB$$0.CGLIB$sessionManager$2(<generated>) ~[classes/:?]
+	at org.alwayssuper.web.config.GBTConfig$$SpringCGLIB$$FastClass$$1.invoke(<generated>) ~[classes/:?]
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:258) ~[spring-core-6.1.18.jar:6.1.18]
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:370) ~[spring-context-6.1.18.jar:6.1.18]
+	at org.alwayssuper.web.config.GBTConfig$$SpringCGLIB$$0.sessionManager(<generated>) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:146) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:644) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:636) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1448) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1358) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904) ~[spring-beans-6.1.18.jar:6.1.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782) ~[spring-beans-6.1.18.jar:6.1.18]
+	... 19 more
+[INFO] 16:10:26.415 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 14916 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:10:26.421 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:10:27.208 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:10:27.707 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:10:27.720 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:10:27.721 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:10:27.722 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:10:27.781 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:10:27.781 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1328 ms
+[WARN] 16:10:28.231 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:10:28.410 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:10:28.946 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:10:28.956 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:10:28.967 [main] web.GBT32960Application[56]Started GBT32960Application in 2.85 seconds (process running for 4.16)
+[INFO] 16:10:28.970 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:11:40.129 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:11:40.129 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:11:40.130 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 16:11:40.892 [http-nio-8140-exec-10] api.AbstractOpenApiResource[390]Init duration for springdoc-openapi is: 277 ms
+[INFO] 16:11:55.612 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51543
+[INFO] 16:11:56.465 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:51543/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3],"subsysCodesArray":[]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:11:56.465 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:51543/LFPH2A1B0K1A12345
+[INFO] 16:11:56.467 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:51543/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:11:56","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902100b381e
+[INFO] 16:12:11.263 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51543/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:12:11","expireTime":"2025-10-02 16:12:11","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902100c0b190a02100c0b83
+[WARN] 16:12:41.271 [parallel-1] session.Session[286]请求失败，第1次重试 (最大3次)，间隔60秒，错误: Did not observe any item or terminal signal within 30000ms in 'source(MonoCreate)' (and no fallback has been configured)
+[WARN] 16:12:41.967 [http-nio-8140-exec-7] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:14:56.479 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51543/LFPH2A1B0K1A12345
+[INFO] 16:14:56.482 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51543/LFPH2A1B0K1A12345
+[INFO] 16:15:01.501 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56065
+[WARN] 16:18:01.504 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56065
+[INFO] 16:18:01.505 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56065
+[INFO] 16:18:06.503 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56275
+[INFO] 16:19:53.457 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56275
+[WARN] 16:19:53.458 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:19:59.424 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 484 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:19:59.431 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:20:00.117 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:20:00.598 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:20:00.612 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:20:00.613 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:20:00.613 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:20:00.677 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:20:00.678 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1214 ms
+[WARN] 16:20:01.103 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:20:01.257 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:20:01.674 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:20:01.684 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:20:01.694 [main] web.GBT32960Application[56]Started GBT32960Application in 2.58 seconds (process running for 3.78)
+[INFO] 16:20:01.697 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:20:03.478 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56407
+[INFO] 16:20:08.084 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:56407/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"bmsPackCountsArray":[2,3],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:20:08.085 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:56407/LFPH2A1B0K1A12345
+[INFO] 16:20:08.087 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:56407/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:20:08","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090210140831
+[INFO] 16:20:14.956 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:20:14.956 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:20:14.957 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 16:20:15.017 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:56407/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:20:14","expireTime":"2025-10-02 16:20:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090210140e190a0210140e83
+[WARN] 16:20:25.017 [parallel-1] session.Session[286]请求失败，第1次重试 (最大3次)，间隔20秒，错误: Did not observe any item or terminal signal within 10000ms in 'source(MonoCreate)' (and no fallback has been configured)
+[INFO] 16:20:45.035 [parallel-2] session.Session[281]开始第1次重试发送请求，超时时间10秒
+[INFO] 16:20:45.038 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:56407/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:20:14","expireTime":"2025-10-02 16:20:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090210140e190a0210140e83
+[WARN] 16:20:45.695 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:21:48.834 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:21:48.834 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56407/LFPH2A1B0K1A12345
+[INFO] 16:21:54.949 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 16924 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:21:54.956 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:21:55.627 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:21:56.091 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:21:56.104 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:21:56.106 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:21:56.107 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:21:56.171 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:21:56.172 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1183 ms
+[WARN] 16:21:56.524 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:21:56.678 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:21:57.107 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:21:57.116 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:21:57.126 [main] web.GBT32960Application[56]Started GBT32960Application in 2.48 seconds (process running for 3.423)
+[INFO] 16:21:57.129 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:21:58.849 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56497
+[INFO] 16:22:02.220 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:56497/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"subsysCodesArray":[],"bmsPackCountsArray":[2,3],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:22:02.220 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:56497/LFPH2A1B0K1A12345
+[INFO] 16:22:02.224 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:56497/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:22:02","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090210160239
+[INFO] 16:22:05.697 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:22:05.697 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:22:05.698 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 16:22:05.758 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:56497/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:22:05","expireTime":"2025-10-02 16:22:05","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902101605190a0210160583
+[WARN] 16:22:14.768 [parallel-1] session.Session[286]请求失败，第1次重试 (最大3次)，间隔10秒，错误: Did not observe any item or terminal signal within 9000ms in 'source(MonoCreate)' (and no fallback has been configured)
+[INFO] 16:22:24.784 [parallel-2] session.Session[281]开始第1次重试发送请求，超时时间9秒
+[INFO] 16:22:24.785 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:56497/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:22:05","expireTime":"2025-10-02 16:22:05","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902101605190a0210160583
+[WARN] 16:22:33.794 [parallel-3] session.Session[286]请求失败，第2次重试 (最大3次)，间隔10秒，错误: Did not observe any item or terminal signal within 9000ms in 'source(MonoCreate)' (and no fallback has been configured)
+[WARN] 16:22:36.124 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:25:02.234 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56497/LFPH2A1B0K1A12345
+[INFO] 16:25:02.235 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56497/LFPH2A1B0K1A12345
+[INFO] 16:25:07.242 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56727
+[WARN] 16:28:07.243 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56727
+[INFO] 16:28:07.244 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56727
+[INFO] 16:28:12.261 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51514
+[WARN] 16:31:12.271 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51514
+[INFO] 16:31:12.272 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51514
+[INFO] 16:31:17.269 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54690
+[WARN] 16:34:17.278 [32960-TCP-3-4] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54690
+[INFO] 16:34:17.279 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54690
+[INFO] 16:34:22.296 [32960-TCP-3-5] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54905
+[INFO] 16:35:26.366 [32960-TCP-3-5] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54905
+[WARN] 16:35:26.367 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:35:32.703 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 26908 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:35:32.710 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:35:33.380 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:35:33.836 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:35:33.848 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:35:33.850 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:35:33.850 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:35:33.909 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:35:33.909 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1159 ms
+[WARN] 16:35:34.248 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:35:34.406 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:35:34.822 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:35:34.831 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:35:34.840 [main] web.GBT32960Application[56]Started GBT32960Application in 2.459 seconds (process running for 3.286)
+[INFO] 16:35:34.844 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:35:36.377 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54954
+[INFO] 16:35:52.443 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54954
+[INFO] 16:35:52.859 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54961
+[INFO] 16:35:53.942 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:54961/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:35:53.942 [32960-TCP-3-2] session.Session[83]<<<<< Registered/127.0.0.1:54961/LFPH2A1B0K1A12345
+[INFO] 16:35:53.946 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:54961/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:35:53","serialNo":0},hex:242401014c46504832413142304b314131323334350100061909021023353b
+[INFO] 16:35:57.165 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:35:57.165 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:35:57.166 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 16:35:57.204 [http-nio-8140-exec-1] endpoint.MessageManager[158]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 16:35:57.244 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:54961/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:35:57","expireTime":"2025-10-02 16:35:57","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902102339190a0210233983
+[WARN] 16:36:27.265 [parallel-2] endpoint.MessageManager[173]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 30000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[WARN] 16:36:27.857 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:38:53.955 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:54961/LFPH2A1B0K1A12345
+[INFO] 16:38:53.956 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54961/LFPH2A1B0K1A12345
+[INFO] 16:38:58.963 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:55135
+[WARN] 16:41:58.964 [32960-TCP-3-3] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:55135
+[INFO] 16:41:58.964 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:55135
+[INFO] 16:42:03.977 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51550
+[INFO] 16:44:34.887 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51550
+[WARN] 16:44:34.887 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:46:05.602 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 20512 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:46:05.608 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:46:06.493 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:46:06.971 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:46:06.986 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:46:06.987 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:46:06.988 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:46:07.051 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:46:07.052 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1409 ms
+[WARN] 16:46:07.445 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:46:07.603 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:46:08.042 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:46:08.054 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:46:08.066 [main] web.GBT32960Application[56]Started GBT32960Application in 2.815 seconds (process running for 4.049)
+[INFO] 16:46:08.070 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:46:19.124 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51877
+[INFO] 16:46:22.245 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:51877/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:46:22.246 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:51877/LFPH2A1B0K1A12345
+[INFO] 16:46:22.249 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:51877/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:46:22","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902102e1615
+[INFO] 16:46:26.789 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:46:26.789 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:46:26.790 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 16:46:26.831 [http-nio-8140-exec-1] endpoint.MessageManager[158]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 16:46:26.868 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51877/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:46:26","expireTime":"2025-10-02 16:46:26","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902102e1a190a02102e1a83
+[WARN] 16:46:56.883 [parallel-2] endpoint.MessageManager[172]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 30000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[WARN] 16:46:57.073 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:49:22.259 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:51877/LFPH2A1B0K1A12345
+[INFO] 16:49:22.260 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51877/LFPH2A1B0K1A12345
+[INFO] 16:49:27.258 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52116
+[WARN] 16:52:27.271 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52116
+[INFO] 16:52:27.271 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52116
+[INFO] 16:52:32.273 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52415
+[INFO] 16:54:15.728 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52415
+[WARN] 16:54:15.728 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 16:54:22.852 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 29300 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 16:54:22.859 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 16:54:23.545 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 16:54:24.027 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 16:54:24.042 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 16:54:24.044 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 16:54:24.044 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 16:54:24.108 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 16:54:24.109 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1216 ms
+[WARN] 16:54:24.539 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 16:54:24.697 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 16:54:25.114 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 16:54:25.124 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 16:54:25.134 [main] web.GBT32960Application[56]Started GBT32960Application in 2.577 seconds (process running for 3.959)
+[INFO] 16:54:25.137 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 16:54:25.789 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52543
+[INFO] 16:54:30.237 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:52543/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3],"subsysCodesArray":[]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 16:54:30.238 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:52543/LFPH2A1B0K1A12345
+[INFO] 16:54:30.242 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:52543/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 16:54:30","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090210361e05
+[INFO] 16:54:33.911 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 16:54:33.911 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 16:54:33.912 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 0 ms
+[INFO] 16:54:33.953 [http-nio-8140-exec-1] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=60秒, 最大重试=3次]
+[INFO] 16:54:33.991 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52543/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 16:54:33","expireTime":"2025-10-02 16:54:33","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902103621190a0210362183
+[WARN] 16:55:04.145 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 16:57:30.260 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52543/LFPH2A1B0K1A12345
+[INFO] 16:57:30.262 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52543/LFPH2A1B0K1A12345
+[INFO] 16:57:35.270 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53373
+[WARN] 17:00:35.279 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53373
+[INFO] 17:00:35.280 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53373
+[INFO] 17:00:40.286 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53612
+[INFO] 17:00:58.929 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53612
+[WARN] 17:00:58.930 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:01:04.235 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 6892 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:01:04.242 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:01:04.936 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:01:05.427 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:01:05.441 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:01:05.442 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:01:05.442 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:01:05.511 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:01:05.511 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1236 ms
+[WARN] 17:01:05.890 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:01:05.961 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53624
+[INFO] 17:01:06.042 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:01:06.457 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:01:06.466 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:01:06.475 [main] web.GBT32960Application[56]Started GBT32960Application in 2.543 seconds (process running for 3.609)
+[INFO] 17:01:06.478 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:01:13.121 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:53624/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"subsysCodesArray":[],"bmsPackCountsArray":[2,3],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:01:13.121 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:53624/LFPH2A1B0K1A12345
+[INFO] 17:01:13.124 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:53624/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:01:13","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090211010d20
+[INFO] 17:01:18.581 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:01:18.581 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:01:18.582 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 17:01:18.620 [http-nio-8140-exec-1] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=60秒, 最大重试=3次]
+[INFO] 17:01:18.657 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:53624/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:01:18","expireTime":"2025-10-02 17:01:18","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902110112190a0211011283
+[WARN] 17:02:17.659 [parallel-1] endpoint.MessageManager[258]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:03:41.560 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:53624/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:01:18","expireTime":"2025-10-02 17:01:18","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902110112190a0211011283
+[WARN] 17:04:13.141 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53624/LFPH2A1B0K1A12345
+[INFO] 17:04:13.142 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53624/LFPH2A1B0K1A12345
+[INFO] 17:04:18.143 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53750
+[WARN] 17:04:40.569 [parallel-3] endpoint.MessageManager[258]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[WARN] 17:05:19.488 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 17:07:18.158 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:53750
+[INFO] 17:07:18.158 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53750
+[INFO] 17:07:23.159 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:53931
+[INFO] 17:09:08.830 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:53931
+[WARN] 17:09:08.830 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:09:14.930 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 6520 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:09:14.936 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:09:15.601 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:09:16.082 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:09:16.095 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:09:16.096 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:09:16.097 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:09:16.155 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:09:16.155 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1185 ms
+[WARN] 17:09:16.490 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:09:16.640 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:09:17.059 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:09:17.067 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:09:17.077 [main] web.GBT32960Application[56]Started GBT32960Application in 2.442 seconds (process running for 3.435)
+[INFO] 17:09:17.080 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:09:18.849 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:54010
+[INFO] 17:09:22.106 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:54010/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:09:22.106 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:54010/LFPH2A1B0K1A12345
+[INFO] 17:09:22.109 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:54010/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:09:22","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090211091633
+[INFO] 17:09:26.014 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:09:26.014 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:09:26.015 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 17:09:26.055 [http-nio-8140-exec-1] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=1秒, 最大重试=3次]
+[INFO] 17:09:26.098 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:54010/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:09:26","expireTime":"2025-10-02 17:09:26","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090211091a190a0211091a83
+[WARN] 17:10:25.109 [parallel-1] endpoint.MessageManager[258]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:10:26.328 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:54010/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:09:26","expireTime":"2025-10-02 17:09:26","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090211091a190a0211091a83
+[WARN] 17:11:25.333 [parallel-3] endpoint.MessageManager[258]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:11:27.558 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:54010/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:09:26","expireTime":"2025-10-02 17:09:26","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090211091a190a0211091a83
+[WARN] 17:12:26.558 [parallel-5] endpoint.MessageManager[258]车载终端控制命令第3次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:12:32.300 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:54010/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:09:26","expireTime":"2025-10-02 17:09:26","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b657931323334353637383919090211091a190a0211091a83
+[WARN] 17:13:27.079 [http-nio-8140-exec-4] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 17:14:57.687 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:14:57.687 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:54010/LFPH2A1B0K1A12345
+[INFO] 17:15:03.597 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 11644 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:15:03.604 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:15:04.298 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:15:04.766 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:15:04.779 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:15:04.781 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:15:04.781 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:15:04.842 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:15:04.843 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1207 ms
+[WARN] 17:15:05.196 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:15:05.351 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:15:05.780 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:15:05.790 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:15:05.799 [main] web.GBT32960Application[56]Started GBT32960Application in 2.514 seconds (process running for 3.479)
+[INFO] 17:15:05.802 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:15:07.705 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:51424
+[INFO] 17:15:08.809 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:51424/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3],"subsysCodesArray":[],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:15:08.809 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:51424/LFPH2A1B0K1A12345
+[INFO] 17:15:08.813 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:15:08","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902110f082b
+[INFO] 17:15:11.366 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:15:11.366 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:15:11.370 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 2 ms
+[INFO] 17:15:11.410 [http-nio-8140-exec-1] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=1秒, 最大重试=3次]
+[INFO] 17:15:11.449 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:15:11","expireTime":"2025-10-02 17:15:11","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902110f0b190a02110f0b83
+[INFO] 17:15:24.185 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:15:24.186 [32960-TCP-3-1] endpoint.MessageManager[285]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 尝试次数=1]
+[INFO] 17:15:48.007 [http-nio-8140-exec-3] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=1秒, 最大重试=3次]
+[INFO] 17:15:48.008 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:15:48","expireTime":"2025-10-02 17:15:48","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902110f30190a02110f3083
+[WARN] 17:16:47.017 [parallel-2] endpoint.MessageManager[258]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:16:48.052 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:15:48","expireTime":"2025-10-02 17:15:48","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902110f30190a02110f3083
+[INFO] 17:16:55.770 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:16:55.771 [32960-TCP-3-1] endpoint.MessageManager[285]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 尝试次数=1]
+[INFO] 17:17:23.264 [http-nio-8140-exec-5] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=1秒, 最大重试=3次]
+[INFO] 17:17:23.265 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:17:23","expireTime":"2025-10-02 17:17:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111117190a0211111783
+[WARN] 17:18:22.268 [parallel-5] endpoint.MessageManager[258]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:18:23.531 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:17:23","expireTime":"2025-10-02 17:17:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111117190a0211111783
+[WARN] 17:19:22.537 [parallel-7] endpoint.MessageManager[258]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:19:23.804 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:17:23","expireTime":"2025-10-02 17:17:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111117190a0211111783
+[WARN] 17:20:22.817 [parallel-1] endpoint.MessageManager[258]车载终端控制命令第3次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:20:27.188 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:17:23","expireTime":"2025-10-02 17:17:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111117190a0211111783
+[ERROR] 17:21:26.191 [parallel-3] endpoint.MessageManager[264]车载终端控制命令发送终止：重复3次发送无应答 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:21:31.097 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:21:38.679 [http-nio-8140-exec-7] endpoint.MessageManager[249]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=59秒, 重试间隔=1秒, 最大重试=3次]
+[INFO] 17:21:38.680 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:21:38","expireTime":"2025-10-02 17:21:38","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111526190a0211152683
+[WARN] 17:22:37.688 [parallel-4] endpoint.MessageManager[258]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:22:38.780 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:21:38","expireTime":"2025-10-02 17:21:38","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111526190a0211152683
+[WARN] 17:23:37.788 [parallel-6] endpoint.MessageManager[258]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 59000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:23:39.621 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:21:38","expireTime":"2025-10-02 17:21:38","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111526190a0211152683
+[INFO] 17:23:42.657 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:51424/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:23:42.657 [32960-TCP-3-1] endpoint.MessageManager[285]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 尝试次数=1]
+[WARN] 17:25:48.694 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:25:48.694 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:51424/LFPH2A1B0K1A12345
+[INFO] 17:25:54.836 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 25260 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:25:54.842 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:25:55.517 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:25:55.968 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:25:55.981 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:25:55.982 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:25:55.983 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:25:56.042 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:25:56.043 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1169 ms
+[WARN] 17:25:56.372 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:25:56.531 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:25:56.931 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:25:56.940 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:25:56.949 [main] web.GBT32960Application[56]Started GBT32960Application in 2.413 seconds (process running for 3.439)
+[INFO] 17:25:56.952 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:25:58.705 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52455
+[INFO] 17:26:09.927 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:52455/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"bmsPackCountsArray":[2,3],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:26:09.927 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:52455/LFPH2A1B0K1A12345
+[INFO] 17:26:09.930 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:52455/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:26:09","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902111a093f
+[INFO] 17:26:14.600 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:26:14.601 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:26:14.602 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 0 ms
+[INFO] 17:26:14.639 [http-nio-8140-exec-1] endpoint.MessageManager[143]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=60秒, 重试间隔=0秒, 最大重试=3次]
+[INFO] 17:26:14.681 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52455/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:26:14","expireTime":"2025-10-02 17:26:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111a0e190a02111a0e83
+[WARN] 17:27:14.694 [parallel-1] endpoint.MessageManager[152]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 60000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:27:14.697 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52455/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:26:14","expireTime":"2025-10-02 17:26:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111a0e190a02111a0e83
+[WARN] 17:28:14.698 [parallel-2] endpoint.MessageManager[152]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 60000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:28:14.700 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52455/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:26:14","expireTime":"2025-10-02 17:26:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111a0e190a02111a0e83
+[WARN] 17:29:14.713 [parallel-3] endpoint.MessageManager[152]车载终端控制命令第3次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 60000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:29:14.714 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52455/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:26:14","expireTime":"2025-10-02 17:26:14","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902111a0e190a02111a0e83
+[ERROR] 17:30:14.720 [parallel-4] endpoint.MessageManager[158]车载终端控制命令发送终止：重复3次发送无应答 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 17:31:09.944 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:52455/LFPH2A1B0K1A12345
+[INFO] 17:31:09.945 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52455/LFPH2A1B0K1A12345
+[INFO] 17:31:14.942 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61591
+[INFO] 17:31:47.232 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61591
+[WARN] 17:31:47.233 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:36:43.524 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 18288 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:36:43.530 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:36:44.264 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:36:45.219 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:36:45.232 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:36:45.234 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:36:45.234 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:36:45.298 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:36:45.299 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1735 ms
+[WARN] 17:36:45.657 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:36:45.811 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:36:46.220 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:36:46.230 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:36:46.239 [main] web.GBT32960Application[56]Started GBT32960Application in 3.042 seconds (process running for 4.19)
+[INFO] 17:36:46.243 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:36:50.779 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:61916
+[INFO] 17:36:51.659 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:61916/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"bmsPackCountsArray":[2,3],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:36:51.660 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:61916/LFPH2A1B0K1A12345
+[INFO] 17:36:51.663 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:36:51","serialNo":0},hex:242401014c46504832413142304b314131323334350100061909021124333b
+[INFO] 17:37:07.571 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:37:07.572 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:37:07.572 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 0 ms
+[INFO] 17:37:07.610 [http-nio-8140-exec-1] endpoint.MessageManager[143]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=5秒, 重试间隔=15秒, 最大重试=3次]
+[INFO] 17:37:07.654 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:37:07","expireTime":"2025-10-02 17:37:07","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112507190a0211250783
+[WARN] 17:37:12.659 [parallel-1] endpoint.MessageManager[152]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:37:20.112 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:37:24.616 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:37:24.824 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:37:25.016 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:37:32.774 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:37:07","expireTime":"2025-10-02 17:37:07","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112507190a0211250783
+[WARN] 17:37:37.782 [parallel-3] endpoint.MessageManager[152]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:37:47.328 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:37:47.512 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:38:02.403 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:37:07","expireTime":"2025-10-02 17:37:07","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112507190a0211250783
+[INFO] 17:38:05.184 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:61916/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:38:05.184 [32960-TCP-3-1] endpoint.MessageManager[179]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 尝试次数=1]
+[WARN] 17:39:13.089 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:39:13.089 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:61916/LFPH2A1B0K1A12345
+[INFO] 17:39:19.870 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 22460 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:39:19.876 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:39:20.561 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:39:21.018 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:39:21.031 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:39:21.032 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:39:21.033 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:39:21.091 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:39:21.091 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1180 ms
+[WARN] 17:39:21.430 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:39:21.582 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:39:22.013 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:39:22.022 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:39:22.032 [main] web.GBT32960Application[56]Started GBT32960Application in 2.476 seconds (process running for 3.377)
+[INFO] 17:39:22.035 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:39:23.115 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:52065
+[INFO] 17:39:35.177 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:52065/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"bmsPackCountsArray":[2,3]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:39:35.177 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:52065/LFPH2A1B0K1A12345
+[INFO] 17:39:35.180 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:39:35","serialNo":0},hex:242401014c46504832413142304b3141313233343501000619090211272328
+[INFO] 17:39:40.747 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:39:40.748 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:39:40.749 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 1 ms
+[INFO] 17:39:40.787 [http-nio-8140-exec-1] endpoint.MessageManager[206]开始发送车载终端控制命令（改进版）[sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:39:40.808 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:39:40","expireTime":"2025-10-02 17:39:40","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112728190a0211272883
+[INFO] 17:40:02.119 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:40:02.119 [32960-TCP-3-1] endpoint.MessageManager[227]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:40:06.708 [http-nio-8140-exec-3] endpoint.MessageManager[206]开始发送车载终端控制命令（改进版）[sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:40:06.709 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:40:06","expireTime":"2025-10-02 17:40:06","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112806190a0211280683
+[INFO] 17:42:35.183 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[47]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-设备消息应答：[000b]数据单元加密密钥交换{"messageId":11,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-08-31 17:07:08","serialNo":0},hex:24240b014c46504832413142304b3141313233343501000619081f110708
+[INFO] 17:42:35.184 [32960-TCP-3-1] endpoint.MessageManager[227]车载终端控制命令执行成功，收到应答指令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:42:38.259 [http-nio-8140-exec-5] endpoint.MessageManager[206]开始发送车载终端控制命令（改进版）[sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[INFO] 17:42:38.260 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:52065/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:42:38","expireTime":"2025-10-02 17:42:38","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112a26190a02112a2683
+[WARN] 17:44:58.168 [http-nio-8140-exec-6] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 17:44:58.261 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:44:58.261 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:52065/LFPH2A1B0K1A12345
+[INFO] 17:45:04.973 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 8608 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:45:04.981 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:45:05.720 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:45:06.248 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:45:06.264 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:45:06.266 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:45:06.266 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:45:06.330 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:45:06.330 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1314 ms
+[WARN] 17:45:06.742 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:45:06.921 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:45:07.366 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:45:07.375 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:45:07.384 [main] web.GBT32960Application[56]Started GBT32960Application in 2.713 seconds (process running for 3.794)
+[INFO] 17:45:07.388 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:45:08.276 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62505
+[INFO] 17:45:20.105 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:62505/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"],"subsysCodesArray":[],"bmsPackCountsArray":[2,3],"serialNo":1},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:45:20.106 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:62505/LFPH2A1B0K1A12345
+[INFO] 17:45:20.109 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:62505/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:45:20","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902112d1415
+[INFO] 17:45:23.820 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:45:23.821 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:45:23.821 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 0 ms
+[INFO] 17:45:23.862 [http-nio-8140-exec-1] endpoint.MessageManager[143]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=5秒, 重试间隔=15秒, 最大重试=3次]
+[INFO] 17:45:23.899 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62505/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:45:23","expireTime":"2025-10-02 17:45:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112d17190a02112d1783
+[WARN] 17:45:28.918 [parallel-1] endpoint.MessageManager[152]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:45:48.306 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62505/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:45:23","expireTime":"2025-10-02 17:45:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112d17190a02112d1783
+[WARN] 17:45:53.317 [parallel-3] endpoint.MessageManager[152]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:46:08.463 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62505/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:45:23","expireTime":"2025-10-02 17:45:23","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112d17190a02112d1783
+[WARN] 17:46:13.467 [parallel-5] endpoint.MessageManager[152]车载终端控制命令第3次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[WARN] 17:46:26.982 [http-nio-8140-exec-2] support.DefaultHandlerExceptionResolver[247]Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+[WARN] 17:46:27.061 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:46:27.062 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62505/LFPH2A1B0K1A12345
+[INFO] 17:46:34.092 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 19480 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:46:34.098 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:46:34.799 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:46:35.251 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:46:35.263 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:46:35.264 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:46:35.265 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:46:35.323 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:46:35.323 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1192 ms
+[WARN] 17:46:35.665 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:46:35.821 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:46:36.223 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:46:36.233 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:46:36.243 [main] web.GBT32960Application[56]Started GBT32960Application in 2.454 seconds (process running for 3.271)
+[INFO] 17:46:36.246 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:46:37.077 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:62563
+[INFO] 17:46:40.215 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[49]/127.0.0.1:62563/null
+>>>>>-设备消息上行：[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":151,"verified":true,"protocolVersion":1,"collectTime":"2025-08-31 14:30:00","loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":0,"subsysCodeLen":0,"bmsCount":2,"bmsPackCounts":[{"batteryPackCount":2},{"batteryPackCount":3}],"batteryPackEncodings":[{"batteryPackCode":"PACK00001234567890123456"},{"batteryPackCode":"PACK00002345678901234567"},{"batteryPackCode":"PACK00003456789012345678"},{"batteryPackCode":"PACK00004567890123456789"},{"batteryPackCode":"PACK00005678901234567890"}],"serialNo":1,"bmsPackCountsArray":[2,3],"subsysCodesArray":[],"batteryPackEncodingsArray":["PACK00001234567890123456","PACK00002345678901234567","PACK00003456789012345678","PACK00004567890123456789","PACK00005678901234567890"]},hex:242401fe4c46504832413142304b3141313233343501009719081f0e1e00000138393836303132333435363738393031323334350202035041434b30303030313233343536373839303132333435365041434b30303030323334353637383930313233343536375041434b30303030333435363738393031323334353637385041434b30303030343536373839303132333435363738395041434b3030303035363738393031323334353637383930
+[INFO] 17:46:40.215 [32960-TCP-3-1] session.Session[83]<<<<< Registered/127.0.0.1:62563/LFPH2A1B0K1A12345
+[INFO] 17:46:40.218 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[34]/127.0.0.1:62563/LFPH2A1B0K1A12345
+>>>>>-平台消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"protocolVersion":1,"sendTime":"2025-09-02 17:46:40","serialNo":0},hex:242401014c46504832413142304b31413132333435010006190902112e282a
+[INFO] 17:46:43.234 [http-nio-8140-exec-1] [localhost].[/][173]Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO] 17:46:43.234 [http-nio-8140-exec-1] servlet.DispatcherServlet[532]Initializing Servlet 'dispatcherServlet'
+[INFO] 17:46:43.235 [http-nio-8140-exec-1] servlet.DispatcherServlet[554]Completed initialization in 0 ms
+[INFO] 17:46:43.275 [http-nio-8140-exec-1] endpoint.MessageManager[143]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=5秒, 重试间隔=0秒, 最大重试=3次]
+[INFO] 17:46:43.319 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62563/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:46:43","expireTime":"2025-10-02 17:46:43","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112e2b190a02112e2b83
+[WARN] 17:46:48.329 [parallel-1] endpoint.MessageManager[152]车载终端控制命令第1次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:46:48.332 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62563/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:46:43","expireTime":"2025-10-02 17:46:43","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112e2b190a02112e2b83
+[WARN] 17:46:53.342 [parallel-2] endpoint.MessageManager[152]车载终端控制命令第2次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:46:53.343 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62563/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:46:43","expireTime":"2025-10-02 17:46:43","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112e2b190a02112e2b83
+[WARN] 17:46:58.350 [parallel-3] endpoint.MessageManager[152]车载终端控制命令第3次重试 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 错误=Did not observe any item or terminal signal within 5000ms in 'source(MonoCreate)' (and no fallback has been configured)]
+[INFO] 17:46:58.350 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:62563/LFPH2A1B0K1A12345
+>>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-02 17:46:43","expireTime":"2025-10-02 17:46:43","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b6579313233343536373839190902112e2b190a02112e2b83
+[ERROR] 17:47:03.366 [parallel-4] endpoint.MessageManager[158]车载终端控制命令发送终止：重复3次发送无应答 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 17:48:40.855 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 17:48:40.856 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62563/LFPH2A1B0K1A12345
+[INFO] 17:48:48.346 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 25308 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 17:48:48.356 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 17:48:49.196 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 17:48:49.753 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 17:48:49.769 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 17:48:49.771 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 17:48:49.771 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 17:48:49.837 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 17:48:49.837 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1433 ms
+[WARN] 17:48:50.204 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 17:48:50.369 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 17:48:50.782 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 17:48:50.790 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 17:48:50.801 [main] web.GBT32960Application[56]Started GBT32960Application in 2.941 seconds (process running for 3.905)
+[INFO] 17:48:50.804 [main] web.GBT32960Application[21]***GBT32960协议网关 启动成功***
+[INFO] 17:48:50.883 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64401

@@ -3,6 +3,7 @@ D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\config
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\config\GBTProperties.java
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\config\SwaggerConfig.java
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\config\WebMvcConfig.java
+D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\controller\GBT32960Controller.java
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\controller\OtherController.java
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\endpoint\GBT32960Endpoint.java
 D:\work\GBT32960-server\GBT32960-server\src\main\java\org\alwayssuper\web\endpoint\GBTHandlerInterceptor.java
