@@ -32,8 +32,8 @@
 
 
 # 代码仓库
- * Gitee仓库地址：[https://gitee.com/yezhihao/jt808-server/tree/master](https://gitee.com/yezhihao/jt808-server/tree/master)
- * Github仓库地址：[https://github.com/yezhihao/jt808-server/tree/master](https://github.com/yezhihao/jt808-server/tree/master)
+ * Gitee仓库地址：[https://gitee.com/alwayssuper/gbt32960-server/tree/master)
+ * Github仓库地址：[https://github.com/SuperAlways/gbt32960-server/tree/master](https://github.com/yezhihao/jt808-server/tree/master)
 
 # 演示
  * 设备接入：127.0.0.1:7100

@@ -441,3 +441,56 @@
 [INFO] 13:24:36.973 [32960-TCP-3-3] endpoint.MessageManager[189]车载终端控制命令第3次重试，0秒后执行 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
 [WARN] 13:24:36.974 [32960-TCP-3-3] endpoint.MessageManager[182]车载终端控制命令发送失败 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 下发次数=4, 错误=null]
 [ERROR] 13:24:36.974 [32960-TCP-3-3] endpoint.MessageManager[198]车载终端控制命令发送终止：重复3次发送无应答 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 15:02:08.613 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 15:02:13.961 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 10468 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 15:02:13.968 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 15:02:14.736 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 15:02:15.293 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8100 (http)
+[INFO] 15:02:15.309 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8100"]
+[INFO] 15:02:15.312 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 15:02:15.313 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 15:02:15.384 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 15:02:15.385 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1371 ms
+[ERROR] 15:02:15.819 [main] netmc.Server[42]启动失败
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.bind(Net.java:555) ~[?:?]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337) ~[?:?]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294) ~[?:?]
+	at io.netty.channel.socket.nio.NioServerSocketChannel.doBind(NioServerSocketChannel.java:141) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.bind(AbstractChannel.java:561) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.bind(DefaultChannelPipeline.java:1281) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeBind(AbstractChannelHandlerContext.java:600) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.bind(AbstractChannelHandlerContext.java:579) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.DefaultChannelPipeline.bind(DefaultChannelPipeline.java:922) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.AbstractChannel.bind(AbstractChannel.java:259) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.bootstrap.AbstractBootstrap$2.run(AbstractBootstrap.java:380) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569) ~[netty-transport-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.119.Final.jar:4.1.119.Final]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[?:?]
+[INFO] 15:02:15.987 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 15:02:16.502 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8100"]
+[WARN] 15:02:16.506 [main] context.AnnotationConfigServletWebServerApplicationContext[633]Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+[WARN] 15:02:16.510 [main] netmc.Server[56]===32960-TCP已经停止,port:7100===
+[INFO] 15:02:16.524 [main] logging.ConditionEvaluationReportLogger[82]
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[ERROR] 15:02:16.539 [main] diagnostics.LoggingFailureAnalysisReporter[40]
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8100 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8100 or configure this application to listen on another port.
+
