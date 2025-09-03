@@ -21,7 +21,7 @@ mybatis-plus:
     - classpath:/mapper/*.xml
 
 server:
-  port: 8140
+  port: 8100
   tomcat:
     # 配置Tomcat异步请求超时时间
     connection-timeout: 300000  # 5分钟
@@ -29,6 +29,6 @@ server:
 
 gbt-server:
   gbt32960:
-    tcp-port: 7110
+    tcp-port: 7100
     idle-timeout: 300  # 5分钟心跳超时，确保重试过程中连接不断开
     message-package: org.alwayssuper.protocol

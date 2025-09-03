@@ -1,0 +1,85 @@
+[WARN] 07:42:28.762 [32960-TCP-3-7] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:62220
+[INFO] 07:42:28.776 [32960-TCP-3-7] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:62220
+[INFO] 07:42:33.783 [32960-TCP-3-8] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50155
+[WARN] 07:45:33.794 [32960-TCP-3-8] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50155
+[INFO] 07:45:33.795 [32960-TCP-3-8] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50155
+[INFO] 07:45:38.800 [32960-TCP-3-9] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:50293
+[WARN] 07:48:38.810 [32960-TCP-3-9] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:50293
+[INFO] 07:48:38.811 [32960-TCP-3-9] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50293
+[INFO] 07:48:43.809 [32960-TCP-3-10] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:56604
+[WARN] 07:51:43.812 [32960-TCP-3-10] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:56604
+[INFO] 07:51:43.813 [32960-TCP-3-10] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:56604
+[INFO] 07:51:48.815 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:63847
+[WARN] 07:54:48.828 [32960-TCP-3-1] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:63847
+[INFO] 07:54:48.829 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:63847
+[INFO] 07:54:53.827 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64139
+[WARN] 07:57:53.834 [32960-TCP-3-2] handler.TCPMessageAdapter[79]>>>>>终端心跳超时READER_IDLE /127.0.0.1:64139
+[INFO] 07:57:53.835 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64139
+[INFO] 07:57:58.852 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64436
+[INFO] 07:59:17.010 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64436
+[WARN] 07:59:17.011 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===
+[INFO] 07:59:31.083 [main] web.GBT32960Application[50]Starting GBT32960Application using Java 17.0.13 with PID 29564 (D:\work\GBT32960-server\GBT32960-server\target\classes started by Administrator in D:\work\GBT32960-server)
+[INFO] 07:59:31.089 [main] web.GBT32960Application[654]No active profile set, falling back to 1 default profile: "default"
+[WARN] 07:59:31.849 [main] mapper.ClassPathMapperScanner[44]No MyBatis mapper was found in '[org.alwayssuper.web]' package. Please check your configuration.
+[INFO] 07:59:32.361 [main] tomcat.TomcatWebServer[111]Tomcat initialized with port 8140 (http)
+[INFO] 07:59:32.376 [main] http11.Http11NioProtocol[173]Initializing ProtocolHandler ["http-nio-8140"]
+[INFO] 07:59:32.378 [main] core.StandardService[173]Starting service [Tomcat]
+[INFO] 07:59:32.378 [main] core.StandardEngine[173]Starting Servlet engine: [Apache Tomcat/10.1.39]
+[INFO] 07:59:32.442 [main] [localhost].[/][173]Initializing Spring embedded WebApplicationContext
+[INFO] 07:59:32.442 [main] context.ServletWebServerApplicationContext[301]Root WebApplicationContext: initialization completed in 1316 ms
+[WARN] 07:59:32.827 [main] netmc.Server[45]===32960-TCP启动成功,port:7110===
+[INFO] 07:59:32.992 [main] beanvalidation.OptionalValidatorFactoryBean[48]Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO] 07:59:33.048 [32960-TCP-3-1] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64573
+[INFO] 07:59:33.427 [main] http11.Http11NioProtocol[173]Starting ProtocolHandler ["http-nio-8140"]
+[INFO] 07:59:33.436 [main] tomcat.TomcatWebServer[243]Tomcat started on port 8140 (http) with context path '/'
+[INFO] 07:59:33.447 [main] web.GBT32960Application[56]Started GBT32960Application in 2.702 seconds (process running for 3.757)
+[INFO] 07:59:33.452 [main] web.GBT32960Application[21]***Spring 启动成功***
+[INFO] 07:59:39.732 [32960-TCP-3-1] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64573/null
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0}},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[WARN] 07:59:39.733 [32960-TCP-3-1] endpoint.GBTHandlerInterceptor[47]/127.0.0.1:64573/null未注册的设备<<<<-G02(collectTime=2019-01-12T00:00:57, realTimeData={1=Vehicle(vehicleStatus=1, chargingStatus=4, operationMode=1, speed=0, odometer=8044, totalVoltage=3320, totalCurrent=10000, soc=98, dcDcStatus=1, gearPosition=0, insulationResistance=29952, reserved=0)}, signatureType=0, rValue=null, sValue=null)
+[INFO] 07:59:42.777 [32960-TCP-3-1] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64573/null
+[INFO] 07:59:43.257 [32960-TCP-3-2] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64579
+[INFO] 08:00:08.260 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64579/null
+<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":30,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-08-01 07:31:12","loginSeqNo":1,"iccId":"89860619000016142584","subsysCount":1,"subsysCodeLen":0,"bmsCount":0,"serialNo":1},hex:232301fe4c41395a414c343334483043484430303701001e130801071f0c000138393836303631393030303031363134323538340100
+[INFO] 08:00:08.260 [32960-TCP-3-2] session.Session[83]<<<<< Registered/127.0.0.1:64579/LA9ZAL434H0CHD007
+[INFO] 08:00:08.263 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64579/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:00:08","serialNo":0},hex:232301014c41395a414c343334483043484430303701000619081e08000858
+[INFO] 08:00:27.632 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64579/LA9ZAL434H0CHD007
+<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":30,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-08-01 07:31:12","loginSeqNo":1,"iccId":"89860619000016142584","subsysCount":1,"subsysCodeLen":0,"bmsCount":0,"serialNo":1},hex:232301fe4c41395a414c343334483043484430303701001e130801071f0c000138393836303631393030303031363134323538340100
+[INFO] 08:00:27.633 [32960-TCP-3-2] session.Session[83]<<<<< Registered/127.0.0.1:64579/LA9ZAL434H0CHD007
+[INFO] 08:00:27.633 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64579/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:00:27","serialNo":0},hex:232301014c41395a414c343334483043484430303701000619081e08001b4b
+[INFO] 08:00:27.634 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64579/LA9ZAL434H0CHD007
+<<<<<-[0004]车辆登出{"messageId":4,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":8,"verified":true,"isResponse":false,"protocolVersion":0,"logoutTime":"2019-08-06 15:10:00","logoutSeqNo":1,"serialNo":1},hex:232304fe4c41395a414c34333448304348443030370100081308060f0a000001
+[INFO] 08:00:27.635 [32960-TCP-3-2] endpoint.GBT32960Endpoint[50]/127.0.0.1:64579/LA9ZAL434H0CHD007车辆登出消息处理完成，等待应答发送后断开连接
+[INFO] 08:00:27.635 [32960-TCP-3-2] endpoint.GBTHandlerInterceptor[63]/127.0.0.1:64579/LA9ZAL434H0CHD007车辆登出消息，将在100ms后断开连接
+[INFO] 08:00:27.636 [32960-TCP-3-2] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64579/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0004]车辆登出{"messageId":4,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:00:27","serialNo":0},hex:232304014c41395a414c343334483043484430303701000619081e08001b4e
+[INFO] 08:00:27.749 [pool-2-thread-1] endpoint.GBTHandlerInterceptor[67]/127.0.0.1:64579/LA9ZAL434H0CHD007车辆登出延迟断开连接成功
+[INFO] 08:00:27.750 [32960-TCP-3-2] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64579/LA9ZAL434H0CHD007
+[INFO] 08:00:32.756 [32960-TCP-3-3] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64601
+[INFO] 08:01:00.578 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64601/null
+<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":30,"verified":true,"isResponse":false,"protocolVersion":0,"loginSeqNo":1,"iccId":"89860123456789012345","subsysCount":2,"subsysCodeLen":0,"bmsCount":0,"serialNo":1},hex:232301fe4c46504832413142304b3141313233343501001e250826143045000138393836303132333435363738393031323334350200
+[INFO] 08:01:00.578 [32960-TCP-3-3] session.Session[83]<<<<< Registered/127.0.0.1:64601/LFPH2A1B0K1A12345
+[INFO] 08:01:00.579 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64601/LFPH2A1B0K1A12345
+>>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:01:00","serialNo":0},hex:232301014c46504832413142304b3141313233343501000619081e08010029
+[INFO] 08:01:33.240 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64601/LFPH2A1B0K1A12345
+<<<<<-[0001]车辆登入{"messageId":1,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":30,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-08-01 07:31:12","loginSeqNo":1,"iccId":"89860619000016142584","subsysCount":1,"subsysCodeLen":0,"bmsCount":0,"serialNo":1},hex:232301fe4c41395a414c343334483043484430303701001e130801071f0c000138393836303631393030303031363134323538340100
+[INFO] 08:01:33.240 [32960-TCP-3-3] session.Session[83]<<<<< Registered/127.0.0.1:64601/LA9ZAL434H0CHD007
+[INFO] 08:01:33.241 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64601/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0001]车辆登入{"messageId":1,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:01:33","serialNo":0},hex:232301014c41395a414c343334483043484430303701000619081e08012170
+[INFO] 08:01:33.241 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64601/LA9ZAL434H0CHD007
+<<<<<-[0002]实时信息上报{"messageId":2,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":313,"verified":true,"isResponse":false,"protocolVersion":0,"collectTime":"2019-01-12 00:00:57","realTimeData":{"1":{"vehicleStatus":1,"chargingStatus":4,"operationMode":1,"speed":0,"odometer":8044,"totalVoltage":3320,"totalCurrent":10000,"soc":98,"dcDcStatus":1,"gearPosition":0,"insulationResistance":29952,"reserved":0}},"signatureType":0,"serialNo":0},hex:232302fe4c41395a414c343334483043484430303701013913010c00003901010401000000001f6c0cf8271062010075000000020101012b4e204e20270d1627100801010cf8271000640001640cfa0cfc0cfc0cfc0cfa0cfb0cfc0cfd0cfb0cfc0cfb0cfb0cfb0cfc0cfb0cfb0cfc0cfc0cfc0cfd0cfd0cfd0cfd0cfc0cfd0cfa0cfb0cfc0cfb0cfb0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfe0cfe0cfe0cff0cfe0cff0cff0cfe0cfe0cfd0cfc0cfb0cfc0cfc0cfe0cfd0cfe0cfe0cfd0cfe0cff0d000cff0cfe0cff0cff0cfe0cff0cff0cff0cfe0cff0d000d000cff0cfb0cfc0cfb0cfb0cfc0cfc0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfd0cfe0cfd0cfd0cfd0cfd0cfb0cfd0cfe0cfe0cfe0d0009010100142c2c2b2b2a2a2c2c2d2c2c2c2d2b2b2b2b2b2b2c06013e0d0001010cfa01092d01052a050006ebd27f026183ca07000000000000000000
+[INFO] 08:01:33.241 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64601/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0002]实时信息上报{"messageId":2,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:01:33","serialNo":0},hex:232302014c41395a414c343334483043484430303701000619081e08012173
+[INFO] 08:01:33.242 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[45]/127.0.0.1:64601/LA9ZAL434H0CHD007
+<<<<<-[0004]车辆登出{"messageId":4,"responseType":254,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":8,"verified":true,"isResponse":false,"protocolVersion":0,"logoutTime":"2019-08-06 15:10:00","logoutSeqNo":1,"serialNo":1},hex:232304fe4c41395a414c34333448304348443030370100081308060f0a000001
+[INFO] 08:01:33.242 [32960-TCP-3-3] endpoint.GBT32960Endpoint[50]/127.0.0.1:64601/LA9ZAL434H0CHD007车辆登出消息处理完成，等待应答发送后断开连接
+[INFO] 08:01:33.242 [32960-TCP-3-3] endpoint.GBTHandlerInterceptor[63]/127.0.0.1:64601/LA9ZAL434H0CHD007车辆登出消息，将在100ms后断开连接
+[INFO] 08:01:33.243 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[33]/127.0.0.1:64601/LA9ZAL434H0CHD007
+>>>>>-消息应答：[0004]车辆登出{"messageId":4,"responseType":1,"clientId":"LA9ZAL434H0CHD007","encryptionType":1,"payloadLength":6,"verified":true,"isResponse":true,"protocolVersion":0,"sendTime":"2025-08-30 08:01:33","serialNo":0},hex:232304014c41395a414c343334483043484430303701000619081e08012175
+[INFO] 08:01:33.352 [pool-2-thread-1] endpoint.GBTHandlerInterceptor[67]/127.0.0.1:64601/LA9ZAL434H0CHD007车辆登出延迟断开连接成功
+[INFO] 08:01:33.352 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64601/LA9ZAL434H0CHD007
+[INFO] 08:01:38.370 [32960-TCP-3-4] handler.TCPMessageAdapter[56]<<<<< Connected/127.0.0.1:64637
+[INFO] 08:04:25.732 [32960-TCP-3-4] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:64637
+[WARN] 08:04:25.732 [SpringApplicationShutdownHook] netmc.Server[56]===32960-TCP已经停止,port:7110===

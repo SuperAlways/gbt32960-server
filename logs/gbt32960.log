@@ -432,3 +432,12 @@
 [INFO] 13:23:36.961 [http-nio-8140-exec-9] endpoint.MessageManager[144]开始发送车载终端控制命令 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 超时=60秒, 重试间隔=0秒, 最大重试=3次]
 [INFO] 13:23:36.964 [32960-TCP-3-3] endpoint.GBTMessagePushAdapter[36]/127.0.0.1:50232/LFPH2A1B0K1A12345
 >>>>>-平台指令下行：[000b]数据单元加密密钥交换{"messageId":11,"responseType":254,"clientId":"LFPH2A1B0K1A12345","encryptionType":1,"payloadLength":31,"verified":true,"protocolVersion":1,"keyType":3,"keyLength":16,"encryptionKey":"VGVzdEtleTEyMzQ1Njc4OQ==","enableTime":"2025-09-03 13:23:36","expireTime":"2025-10-03 13:23:36","keyTypeDescription":"AES128算法","serialNo":0},hex:24240bfe4c46504832413142304b3141313233343501001f030010546573744b65793132333435363738391909030d1724190a030d172483
+[INFO] 13:24:16.702 [32960-TCP-3-3] handler.TCPMessageAdapter[64]>>>>> Disconnected/127.0.0.1:50232/LFPH2A1B0K1A12345
+[WARN] 13:24:36.970 [parallel-7] endpoint.MessageManager[178]车载终端控制命令响应超时 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 下发次数=1, 超时=60秒]
+[INFO] 13:24:36.970 [parallel-7] endpoint.MessageManager[189]车载终端控制命令第1次重试，0秒后执行 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 13:24:36.972 [32960-TCP-3-3] endpoint.MessageManager[182]车载终端控制命令发送失败 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 下发次数=2, 错误=null]
+[INFO] 13:24:36.972 [32960-TCP-3-3] endpoint.MessageManager[189]车载终端控制命令第2次重试，0秒后执行 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 13:24:36.973 [32960-TCP-3-3] endpoint.MessageManager[182]车载终端控制命令发送失败 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 下发次数=3, 错误=null]
+[INFO] 13:24:36.973 [32960-TCP-3-3] endpoint.MessageManager[189]车载终端控制命令第3次重试，0秒后执行 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
+[WARN] 13:24:36.974 [32960-TCP-3-3] endpoint.MessageManager[182]车载终端控制命令发送失败 [sessionId=LFPH2A1B0K1A12345, messageId=0xB, 下发次数=4, 错误=null]
+[ERROR] 13:24:36.974 [32960-TCP-3-3] endpoint.MessageManager[198]车载终端控制命令发送终止：重复3次发送无应答 [sessionId=LFPH2A1B0K1A12345, messageId=0xB]
